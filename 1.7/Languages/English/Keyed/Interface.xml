@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CD_LetterLabel>Upgrade available for {0}</CD_LetterLabel>
+  <CD_LetterText>{0} has earned enough domestication points for an upgrade. Choose an upgrade now or view it later from a plant or growing zone.</CD_LetterText>
+  <CD_OpenUpgrades>Upgrade crop</CD_OpenUpgrades>
+  <CD_ViewUpgrades>View cultivar</CD_ViewUpgrades>
+  <CD_ViewUpgradesDescription>View this crop's domestication progress and spend points on upgrades.</CD_ViewUpgradesDescription>
+  <CD_WindowTitle>{0} cultivar</CD_WindowTitle>
+  <CD_Progress>Domestication {0} / {1} ({2})</CD_Progress>
+  <CD_CurrentLevel>{0} level {1}</CD_CurrentLevel>
+  <CD_Upgrade>Upgrade</CD_Upgrade>
+  <CD_ConfirmUpgrade>Spend {0} domestication points to upgrade {1}?</CD_ConfirmUpgrade>
+  <CD_SelectUpgrade>Select an upgrade to compare its effects.</CD_SelectUpgrade>
+  <CD_BaseColumn>Vanilla</CD_BaseColumn>
+  <CD_ListLevel>Lv. {0}</CD_ListLevel>
+  <CD_CurrentColumn>Current (Lv. {0})</CD_CurrentColumn>
+  <CD_NextColumn>Next (Lv. {0})</CD_NextColumn>
+  <CD_UpgradeCost>Upgrade cost: {0} points</CD_UpgradeCost>
+  <CD_PointsShort>{0} more points needed</CD_PointsShort>
+  <CD_Upgrade_Cold>Cold tolerance</CD_Upgrade_Cold>
+  <CD_Upgrade_Heat>Heat tolerance</CD_Upgrade_Heat>
+  <CD_Upgrade_Yield>Yield</CD_Upgrade_Yield>
+  <CD_Upgrade_Lifespan>Longevity</CD_Upgrade_Lifespan>
+  <CD_Upgrade_Shade>Shade tolerance</CD_Upgrade_Shade>
+  <CD_Upgrade_PoorSoil>Poor soil tolerance</CD_Upgrade_PoorSoil>
+  <CD_Upgrade_Blight>Blight resistance</CD_Upgrade_Blight>
+  <CD_Upgrade_Beauty>Beauty</CD_Upgrade_Beauty>
+  <CD_StatMinTemp>Minimum growth temperature</CD_StatMinTemp>
+  <CD_StatMinOptimalTemp>Minimum optimal temperature</CD_StatMinOptimalTemp>
+  <CD_StatMaxTemp>Maximum growth temperature</CD_StatMaxTemp>
+  <CD_StatMaxOptimalTemp>Maximum optimal temperature</CD_StatMaxOptimalTemp>
+  <CD_StatHarvestYield>{0} per harvest</CD_StatHarvestYield>
+  <CD_StatLifespan>Age at deterioration (days)</CD_StatLifespan>
+  <CD_StatMinGlow>Minimum light</CD_StatMinGlow>
+  <CD_StatOptimalGlow>Optimal light</CD_StatOptimalGlow>
+  <CD_StatNightRest>Nighttime growth</CD_StatNightRest>
+  <CD_RestsAtNight>Rests</CD_RestsAtNight>
+  <CD_KeepsGrowing>Grows in light</CD_KeepsGrowing>
+  <CD_StatMinFertility>Minimum soil fertility</CD_StatMinFertility>
+  <CD_StatZeroFertilityGrowth>Growth at zero fertility</CD_StatZeroFertilityGrowth>
+  <CD_StatBlightChance>Blight risk multiplier</CD_StatBlightChance>
+  <CD_Stat_Beauty>Beauty</CD_Stat_Beauty>
+  <CD_Stat_BeautyOutdoors>Outdoor beauty</CD_Stat_BeautyOutdoors>
+  <CD_Description_Cold>Lowers the temperatures for sowing and growth and delays frost damage.</CD_Description_Cold>
+  <CD_Description_Heat>Raises the temperatures at which the crop can be sown and keep growing.</CD_Description_Heat>
+  <CD_Description_Yield>Each level adds whole items based on the previous level's yield, at least 1 each time. Starts from the original yield of each harvest.</CD_Description_Yield>
+  <CD_Description_Lifespan>Each level adds whole days based on the previous level's lifespan, at least 1 day each time.</CD_Description_Lifespan>
+  <CD_Description_Shade>Each level reduces the previous light requirements. Plants grow at night with enough light. Prolonged darkness can still kill them.</CD_Description_Shade>
+  <CD_Description_PoorSoil>Each level lowers minimum fertility by a fixed amount and reduces the remaining growth penalty by a percentage.</CD_Description_PoorSoil>
+  <CD_Description_Blight>Each level reduces the remaining chance of blight by a percentage.</CD_Description_Blight>
+  <CD_Description_Beauty>Each level adds 10% of the previous level's beauty, at least 1 point. Fractional points count.</CD_Description_Beauty>
+</LanguageData>

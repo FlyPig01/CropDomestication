@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>作物驯化 (Crop Domestication)</name>
+  <author>chenyifei</author>
+  <packageId>chenyifei.cropdomestication</packageId>
+  <modVersion>1.0.2</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>vanillaexpanded.vplantse</li>
+    <li>vanillaexpanded.vplantsemore</li>
+    <li>vanillaexpanded.vplantsemushrooms</li>
+    <li>vanillaexpanded.vpeflowers</li>
+  </loadAfter>
+  <description>按作物培养品系。玩家播种的作物每成功收获一株获得 1 点驯化进度。每种作物独立升级，费用从 100 点起，每次增加 50 点，单次最高 1000 点。
+
+可选耐寒、耐热、丰产、长寿、耐阴、耐贫瘠、抗枯萎和美观。百分比效果按上一级的数值计算。美观每级提高 10%，至少增加 1 点，保留小数。点击植株或种植区查看进度，达到升级费用时会收到游戏内信件。驯化进度和品系等级独立保存于各存档。</description>
+</ModMetaData>

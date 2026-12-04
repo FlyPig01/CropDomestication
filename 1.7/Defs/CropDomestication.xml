@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <CropDomestication.DomesticationTuningDef>
+    <defName>CD_Tuning</defName>
+    <initialUpgradeCost>100</initialUpgradeCost>
+    <costIncrease>50</costIncrease>
+    <maximumUpgradeCost>1000</maximumUpgradeCost>
+    <temperaturePerLevel>10</temperaturePerLevel>
+    <yieldPerLevel>0.05</yieldPerLevel>
+    <lifespanPerLevel>0.10</lifespanPerLevel>
+    <lightFactorPerLevel>0.75</lightFactorPerLevel>
+    <minimumFertilityReduction>0.10</minimumFertilityReduction>
+    <fertilityLossFactorPerLevel>0.75</fertilityLossFactorPerLevel>
+    <blightRiskFactorPerLevel>0.75</blightRiskFactorPerLevel>
+    <beautyPerLevel>0.10</beautyPerLevel>
+  </CropDomestication.DomesticationTuningDef>
+  <LetterDef>
+    <defName>CD_CropUpgradeAvailable</defName>
+    <letterClass>CropDomestication.CropUpgradeLetter</letterClass>
+    <color>(120, 176, 216)</color>
+    <flashColor>(106, 179, 231)</flashColor>
+    <arriveSound>LetterArrive_Good</arriveSound>
+    <pauseMode>Never</pauseMode>
+  </LetterDef>
+</Defs>

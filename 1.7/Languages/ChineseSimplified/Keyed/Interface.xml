@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CD_LetterLabel>{0}可以升级品系了</CD_LetterLabel>
+  <CD_LetterText>{0}积攒了足够的驯化点。你可以现在选择一项升级，也可以稍后从植株或种植区打开品系窗口。</CD_LetterText>
+  <CD_OpenUpgrades>升级品系</CD_OpenUpgrades>
+  <CD_ViewUpgrades>查看品系</CD_ViewUpgrades>
+  <CD_ViewUpgradesDescription>查看此作物的驯化进度，并用驯化点升级品系。</CD_ViewUpgradesDescription>
+  <CD_WindowTitle>{0}品系</CD_WindowTitle>
+  <CD_Progress>驯化 {0} / {1}（{2}）</CD_Progress>
+  <CD_CurrentLevel>{0} {1} 级</CD_CurrentLevel>
+  <CD_Upgrade>升级</CD_Upgrade>
+  <CD_ConfirmUpgrade>花费 {0} 点驯化将{1}升 1 级？</CD_ConfirmUpgrade>
+  <CD_SelectUpgrade>选择一项升级，查看效果对比。</CD_SelectUpgrade>
+  <CD_BaseColumn>原版</CD_BaseColumn>
+  <CD_ListLevel>{0} 级</CD_ListLevel>
+  <CD_CurrentColumn>当前（{0} 级）</CD_CurrentColumn>
+  <CD_NextColumn>下一级（{0} 级）</CD_NextColumn>
+  <CD_UpgradeCost>升级消耗 {0} 点</CD_UpgradeCost>
+  <CD_PointsShort>还差 {0} 点</CD_PointsShort>
+  <CD_Upgrade_Cold>耐寒</CD_Upgrade_Cold>
+  <CD_Upgrade_Heat>耐热</CD_Upgrade_Heat>
+  <CD_Upgrade_Yield>丰产</CD_Upgrade_Yield>
+  <CD_Upgrade_Lifespan>长寿</CD_Upgrade_Lifespan>
+  <CD_Upgrade_Shade>耐阴</CD_Upgrade_Shade>
+  <CD_Upgrade_PoorSoil>耐贫瘠</CD_Upgrade_PoorSoil>
+  <CD_Upgrade_Blight>抗枯萎</CD_Upgrade_Blight>
+  <CD_Upgrade_Beauty>美观</CD_Upgrade_Beauty>
+  <CD_StatMinTemp>最低生长温度</CD_StatMinTemp>
+  <CD_StatMinOptimalTemp>最低适宜温度</CD_StatMinOptimalTemp>
+  <CD_StatMaxTemp>最高生长温度</CD_StatMaxTemp>
+  <CD_StatMaxOptimalTemp>最高适宜温度</CD_StatMaxOptimalTemp>
+  <CD_StatHarvestYield>每次收获{0}产量</CD_StatHarvestYield>
+  <CD_StatLifespan>开始衰老的年龄（天）</CD_StatLifespan>
+  <CD_StatMinGlow>最低光照</CD_StatMinGlow>
+  <CD_StatOptimalGlow>满速所需光照</CD_StatOptimalGlow>
+  <CD_StatNightRest>夜间生长</CD_StatNightRest>
+  <CD_RestsAtNight>休眠</CD_RestsAtNight>
+  <CD_KeepsGrowing>光照足时生长</CD_KeepsGrowing>
+  <CD_StatMinFertility>最低播种肥力</CD_StatMinFertility>
+  <CD_StatZeroFertilityGrowth>零肥力生长倍率</CD_StatZeroFertilityGrowth>
+  <CD_StatBlightChance>枯萎病感染概率倍率</CD_StatBlightChance>
+  <CD_Stat_Beauty>美观度</CD_Stat_Beauty>
+  <CD_Stat_BeautyOutdoors>室外美观度</CD_Stat_BeautyOutdoors>
+  <CD_Description_Cold>降低播种和生长的温度下限，也让植株更耐冻。</CD_Description_Cold>
+  <CD_Description_Heat>提高播种和生长的温度上限，让作物在更热的环境中继续生长。</CD_Description_Heat>
+  <CD_Description_Yield>每级按上一级产量计算，增量向下取整，至少 +1 件。实际结算以当次原版收获量为起点。</CD_Description_Yield>
+  <CD_Description_Lifespan>每级按上一级寿命计算，增量向下取整，至少 +1 天。延后衰老受损的时间。</CD_Description_Lifespan>
+  <CD_Description_Shade>每级按上一级降低光照要求。夜间光照充足时也能生长。长期缺光仍可能枯死。</CD_Description_Shade>
+  <CD_Description_PoorSoil>每级降低固定的最低肥力要求，并按比例减轻剩余的贫瘠生长惩罚。</CD_Description_PoorSoil>
+  <CD_Description_Blight>每级按比例降低剩余的枯萎病感染概率。</CD_Description_Blight>
+  <CD_Description_Beauty>每级按上一级美观度的 10% 增加，至少 +1 点，保留小数。</CD_Description_Beauty>
+</LanguageData>

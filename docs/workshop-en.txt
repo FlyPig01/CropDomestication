@@ -1,0 +1,33 @@
+Develop a cultivar for each crop you grow. To keep rice growing through winter, start with Cold Tolerance and add Shade Tolerance. To harvest more from the same field, keep upgrading Yield. Each crop type tracks its own points and upgrade levels, and its cultivar applies across all your colony maps in the same save.
+
+[h2]Earning domestication points[/h2]
+[list]
+[*]Every successful harvest of a player-sown plant earns 1 point for that crop, regardless of how many items the harvest yields. Harvests count as soon as the game allows the plant to be harvested, even before 100% growth.
+[*]All upgrades for a crop share the same cost progression. The first costs 100 points, then 150, 200, 250, and so on, up to 1,000 points per upgrade. You can keep upgrading at that price, and any surplus points carry over.
+[*]An in-game letter arrives when you have enough points to upgrade. You can also select a plant you sowed, a growing zone, or a hydroponics basin and click View cultivar. Select an upgrade to compare the vanilla, current, and next-level values side by side.
+[/list]
+
+[h2]Eight ways to upgrade each crop[/h2]
+[list]
+[*][b]Cold Tolerance[/b] lowers the minimum growth temperature, the lower end of the optimal temperature range, and the cold leaf-loss threshold by 10°C per level. A crop with a 0°C minimum can grow down to −20°C after two levels, provided its other growing conditions are met.
+[*][b]Heat Tolerance[/b] raises the maximum growth temperature and the upper end of the optimal temperature range by 10°C per level.
+[*][b]Yield[/b] adds 5% of the previous level's yield, rounded down to whole items, with at least 1 extra item per level. For example, 39 → 40 → 42. The window previews the crop's base yield. Each harvest starts from the amount you would have gathered under vanilla rules.
+[*][b]Longevity[/b] adds 10% to the previous level's lifespan, rounded down to whole days, with a minimum gain of 1 day per level. For example, 100 → 110 → 121 days. Lifespan here is the age at which the plant starts to deteriorate from age.
+[*][b]Shade Tolerance[/b] multiplies both the minimum light requirement and the light needed for full-speed growth by 0.75 per level. The first level removes nighttime rest, so plants can grow at night with enough light. Prolonged darkness can still harm them.
+[*][b]Poor Soil Tolerance[/b] lowers the minimum fertility for sowing by 10 percentage points per level, down to 0%. It also multiplies the remaining growth penalty from low fertility by 0.75 per level. A crop growing at 40% speed on a given tile reaches 66.25% after two levels.
+[*][b]Blight Resistance[/b] multiplies the remaining chance of catching blight by 0.75 per level. After two levels, the chance is 56.25% of the original.
+[*][b]Beauty[/b] adds 10% of the previous level's beauty, with at least 1 extra point per level. Fractional beauty is retained. Examples include 14 → 15.4 → 16.94, 0 → 1, and −8 → −7. This bonus contributes to environmental beauty. Crops with a separate outdoor beauty stat show both values in the preview.
+[/list]
+
+[h2]Version, compatibility, and saves[/h2]
+For RimWorld 1.7. Requires Harmony. No DLC required. Supports the aquatic, sandy-soil, flower, and mushroom growing zones from Vanilla Plants Expanded. Their terrain and planting rules still apply. The upgrade window shows only the options applicable to the selected crop.
+
+You can add the mod to an existing save. Points start with crops sown after you enable the mod. Wild plants and crops already planted at that point do not earn points. Each save stores its own domestication points, cultivar levels, and sowing records.
+
+[h2]Inspiration and credits[/h2]
+Crop Domestication was inspired by Adamas's [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3049746470]Plant genetics[/url]. Thanks to JamEstHamEst for maintaining [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3537990347]Plant genetics (Continued)[/url].
+
+If you enjoy crop breeding, you can also support Adamas and JamEstHamEst by rating or favoriting their Workshop items, or leaving a comment to thank them.
+
+[h2]Source code and license[/h2]
+Crop Domestication is open source under GNU GPL v3.0. The source code, full license, and build instructions are available in the [url=https://github.com/FlyPig01/CropDomestication]GitHub repository[/url].

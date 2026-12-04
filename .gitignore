@@ -1,0 +1,6 @@
+**/bin/
+**/obj/
+/.vs/
+/1.7/Assemblies/
+/1.7/Assets.zip
+/About/PublishedFileId.txt
