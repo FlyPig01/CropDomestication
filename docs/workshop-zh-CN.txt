@@ -30,4 +30,4 @@
 如果你喜欢作物育种玩法，也欢迎前往原版和续更版页面，为 Adamas 和 JamEstHamEst 点赞、收藏或留言致谢。
 
 [h2]源码与许可证[/h2]
-作物驯化按 GNU GPL v3.0 开源。源码、许可证全文和构建说明见 [url=https://github.com/FlyPig01/CropDomestication]GitHub 仓库[/url]。
+作物驯化采用 MIT 许可证。源码、许可证全文和构建说明见 [url=https://github.com/FlyPig01/CropDomestication]GitHub 仓库[/url]。

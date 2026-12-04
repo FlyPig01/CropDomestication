@@ -35,8 +35,8 @@ Developed and maintained by chenyifei. The crop-breeding concept was inspired by
 
 ## 许可证 · License
 
-作物驯化源码和随本项目发布的原创内容采用 GNU GPL v3.0（`GPL-3.0-only`）。RimWorld 和 Harmony 为外部依赖，各自适用其许可证。
+作物驯化当前源码和本项目的原创内容采用 MIT 许可证。RimWorld 和 Harmony 为外部依赖，各自适用其许可证。
 
-Crop Domestication's source and original project content are licensed under GNU GPL v3.0 (`GPL-3.0-only`). RimWorld and Harmony are external dependencies under their own licenses.
+The current Crop Domestication source and original project content are licensed under the MIT License. RimWorld and Harmony are external dependencies under their own licenses.
 
 Copyright © 2026 chenyifei. [许可证全文 · Full license](LICENSE)

@@ -30,4 +30,4 @@ Crop Domestication was inspired by Adamas's [url=https://steamcommunity.com/shar
 If you enjoy crop breeding, you can also support Adamas and JamEstHamEst by rating or favoriting their Workshop items, or leaving a comment to thank them.
 
 [h2]Source code and license[/h2]
-Crop Domestication is open source under GNU GPL v3.0. The source code, full license, and build instructions are available in the [url=https://github.com/FlyPig01/CropDomestication]GitHub repository[/url].
+Crop Domestication is open source under the MIT License. The source code, full license, and build instructions are available in the [url=https://github.com/FlyPig01/CropDomestication]GitHub repository[/url].
