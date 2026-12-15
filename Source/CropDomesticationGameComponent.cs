@@ -16,6 +16,8 @@ internal static class Bootstrap
     {
         var harmony = new Harmony("personal.cropdomestication");
         harmony.PatchAll(typeof(Bootstrap).Assembly);
+        BlightLetterPatch.Apply(harmony);
+        OptionalCompatibility.Apply(harmony);
     }
 }
 
@@ -50,6 +52,39 @@ public sealed class CropDomesticationGameComponent : GameComponent
         playerSownPlants.Remove(plant.thingIDNumber);
     }
 
+    internal void ForgetPlayerSownOnMap(Map map)
+    {
+        if (map?.listerThings == null)
+        {
+            return;
+        }
+
+        foreach (Thing thing in map.listerThings.ThingsInGroup(ThingRequestGroup.Plant))
+        {
+            if (thing is Plant plant)
+            {
+                playerSownPlants.Remove(plant.thingIDNumber);
+            }
+        }
+    }
+
+    private void PruneMissingPlayerSown()
+    {
+        var present = new HashSet<int>();
+        foreach (Map map in Find.Maps)
+        {
+            foreach (Thing thing in map.listerThings.ThingsInGroup(ThingRequestGroup.Plant))
+            {
+                if (thing is Plant plant)
+                {
+                    present.Add(plant.thingIDNumber);
+                }
+            }
+        }
+
+        playerSownPlants.RemoveWhere(id => !present.Contains(id));
+    }
+
     internal long GetPoints(ThingDef crop) => FindProgress(crop)?.Points ?? 0;
     internal int GetLevel(ThingDef crop, UpgradeKind kind) => FindProgress(crop)?.GetLevel(kind) ?? 0;
 
@@ -68,17 +103,42 @@ public sealed class CropDomesticationGameComponent : GameComponent
             return;
         }
 
-        int cost = GetNextCost(plant.def);
         CropProgress cropProgress = GetOrCreateProgress(plant.def);
-        bool wasEligible = cropProgress.Points >= cost;
         if (cropProgress.Points < long.MaxValue)
         {
             cropProgress.Points++;
         }
 
-        if (!wasEligible && cropProgress.Points >= cost)
+        NotifyAffordable(plant.def, cropProgress);
+    }
+
+    private void NotifyAffordable(ThingDef crop, CropProgress cropProgress = null)
+    {
+        cropProgress ??= FindProgress(crop);
+        if (crop == null || cropProgress == null)
         {
-            CropUpgradeLetter.Send(plant.def);
+            return;
+        }
+
+        int cost = GetNextCost(crop);
+        if (cropProgress.Points < cost || cropProgress.NotifiedCost == cost)
+        {
+            return;
+        }
+
+        CropUpgradeLetter.Send(crop);
+        cropProgress.NotifiedCost = cost;
+    }
+
+    public override void LoadedGame()
+    {
+        foreach (string key in new List<string>(progress.Keys))
+        {
+            ThingDef crop = DefDatabase<ThingDef>.GetNamedSilentFail(key);
+            if (crop != null)
+            {
+                NotifyAffordable(crop, progress[key]);
+            }
         }
     }
 
@@ -96,7 +156,7 @@ public sealed class CropDomesticationGameComponent : GameComponent
         }
 
         int level = cropProgress.GetLevel(kind);
-        if (level >= UpgradeEffects.MaxLevel(kind))
+        if (level >= UpgradeEffects.MaxLevel(crop, kind))
         {
             return false;
         }
@@ -111,7 +171,8 @@ public sealed class CropDomesticationGameComponent : GameComponent
         int newLevel = level + 1;
         CropDefinitionState.Apply(this, crop);
 
-        if (UpgradeEffects.IsHazardImmune(newLevel) && !UpgradeEffects.IsHazardImmune(level))
+        if (kind == UpgradeKind.Hazard
+            && UpgradeEffects.IsHazardImmune(newLevel) && !UpgradeEffects.IsHazardImmune(level))
         {
             CropDefinitionState.ClearExistingBlight(crop);
         }
@@ -127,7 +188,6 @@ public sealed class CropDomesticationGameComponent : GameComponent
 
     public override void FinalizeInit()
     {
-        CropDefinitionState.ResetAllToBaseline();
         CropDefinitionState.ApplyAll(this);
 
         foreach (CropBaseline baseline in CropDefinitionState.AllBaselines)
@@ -142,6 +202,8 @@ public sealed class CropDomesticationGameComponent : GameComponent
                 PlantBeautyPatch.RefreshForCrop(baseline.Crop);
             }
         }
+
+        PruneMissingPlayerSown();
     }
 
     private void NotifyCapabilityUnlocked(ThingDef crop, UpgradeKind kind, int oldLevel, int newLevel)
@@ -207,6 +269,11 @@ public sealed class CropDomesticationGameComponent : GameComponent
             {
                 entry.MigrateAfterLoad();
             }
+
+            // Apply before maps load and Plant.PostMapInit runs. Otherwise cold
+            // leaf loss and pollution can kill upgraded crops while their
+            // definitions are still at vanilla values.
+            CropDefinitionState.ApplyAll(this);
         }
     }
 
@@ -214,6 +281,7 @@ public sealed class CropDomesticationGameComponent : GameComponent
     {
         private Dictionary<UpgradeKind, int> levels = new();
         public long Points;
+        public long NotifiedCost;
 
         public long TotalLevels
         {
@@ -286,6 +354,7 @@ public sealed class CropDomesticationGameComponent : GameComponent
         public void ExposeData()
         {
             Scribe_Values.Look(ref Points, "points", 0L);
+            Scribe_Values.Look(ref NotifiedCost, "notifiedCost", 0L);
             Scribe_Collections.Look(ref levels, "levels", LookMode.Value, LookMode.Value);
             levels ??= new Dictionary<UpgradeKind, int>();
         }
@@ -301,5 +370,14 @@ internal static class ForgetDestroyedPlantPatch
         {
             CropDomesticationGameComponent.Current?.ForgetPlayerSown(plant);
         }
+    }
+}
+
+[HarmonyPatch(typeof(Game), nameof(Game.DeinitAndRemoveMap))]
+internal static class ForgetRemovedMapPlantsPatch
+{
+    private static void Prefix(Map map)
+    {
+        CropDomesticationGameComponent.Current?.ForgetPlayerSownOnMap(map);
     }
 }

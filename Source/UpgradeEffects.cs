@@ -58,9 +58,25 @@ internal static class UpgradeEffects
 
     internal static bool IsHazardImmune(int level) => level >= HazardImmunityLevel;
 
-    internal static int MaxLevel(UpgradeKind kind)
+    internal static int MaxLevel(ThingDef crop, UpgradeKind kind)
     {
-        return kind == UpgradeKind.Hazard ? HazardImmunityLevel : int.MaxValue;
+        if (kind == UpgradeKind.Hazard)
+        {
+            return HazardImmunityLevel;
+        }
+
+        if (kind == UpgradeKind.Shade)
+        {
+            CropBaseline baseline = CropDefinitionState.Get(crop);
+            if (baseline != null && baseline.GrowMinGlow <= 0f && baseline.GrowOptimalGlow <= 0f)
+            {
+                // Level 1 removes resting at night. These plants already accept
+                // darkness, so reducing zero light requirements further has no effect.
+                return 1;
+            }
+        }
+
+        return int.MaxValue;
     }
 
     internal static bool IsAvailable(ThingDef crop, UpgradeKind kind)

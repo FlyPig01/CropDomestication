@@ -21,6 +21,8 @@ internal sealed class CropBaseline
     public float LifespanDaysPerGrowDays;
     public float GrowMinGlow;
     public float GrowOptimalGlow;
+    public float Beauty;
+    public float BeautyOutdoors;
     public float FertilityMin;
     public float FertilitySensitivity;
     public float HarvestAfterGrowth;
@@ -155,6 +157,10 @@ internal static class CropDefinitionState
             LifespanDaysPerGrowDays = plant.lifespanDaysPerGrowDays,
             GrowMinGlow = plant.growMinGlow,
             GrowOptimalGlow = plant.growOptimalGlow,
+            Beauty = PlantBeautyPatch.GetUnmodifiedAbstractStat(def, StatDefOf.Beauty),
+            BeautyOutdoors = def.StatBaseDefined(StatDefOf.BeautyOutdoors)
+                ? PlantBeautyPatch.GetUnmodifiedAbstractStat(def, StatDefOf.BeautyOutdoors)
+                : 0f,
             FertilityMin = plant.fertilityMin,
             FertilitySensitivity = plant.fertilitySensitivity,
             HarvestAfterGrowth = plant.harvestAfterGrowth,

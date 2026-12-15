@@ -128,7 +128,7 @@ internal sealed class CropUpgradeWindow : Window
         foreach (UpgradeKind kind in available)
         {
             int level = state.GetLevel(crop, kind);
-            int max = UpgradeEffects.MaxLevel(kind);
+            int max = UpgradeEffects.MaxLevel(crop, kind);
             Rect row = new(list.x, y, list.width, 44f);
             bool isSelected = selected == kind;
             Widgets.DrawBoxSolid(row, isSelected ? SelectedColor : RowColor);
@@ -155,7 +155,7 @@ internal sealed class CropUpgradeWindow : Window
 
     private void DrawPreview(Rect area, UpgradeKind kind, int level, int cost, long points)
     {
-        int max = UpgradeEffects.MaxLevel(kind);
+        int max = UpgradeEffects.MaxLevel(crop, kind);
         bool complete = level >= max;
         int next = complete ? level : level + 1;
         string name = DomesticationUi.UpgradeLabel(kind);
@@ -281,8 +281,8 @@ internal sealed class CropUpgradeWindow : Window
             ],
             UpgradeKind.Hazard => HazardRows(baseline),
             UpgradeKind.Beauty => crop.StatBaseDefined(StatDefOf.BeautyOutdoors)
-                ? [BeautyRow(StatDefOf.Beauty, "CD_Stat_Beauty"), BeautyRow(StatDefOf.BeautyOutdoors, "CD_Stat_BeautyOutdoors")]
-                : [BeautyRow(StatDefOf.Beauty, "CD_Stat_Beauty")],
+                ? [BeautyRow("CD_Stat_Beauty", baseline.Beauty), BeautyRow("CD_Stat_BeautyOutdoors", baseline.BeautyOutdoors)]
+                : [BeautyRow("CD_Stat_Beauty", baseline.Beauty)],
             _ => []
         };
     }
@@ -310,9 +310,8 @@ internal sealed class CropUpgradeWindow : Window
             : Percent(UpgradeEffects.HazardRisk(level));
     }
 
-    private ComparisonRow BeautyRow(StatDef stat, string labelKey)
+    private static ComparisonRow BeautyRow(string labelKey, float original)
     {
-        float original = crop.GetStatValueAbstract(stat);
         return new(labelKey.Translate(), level => UpgradeEffects.Beauty(original, level).ToString("0.##"));
     }
 

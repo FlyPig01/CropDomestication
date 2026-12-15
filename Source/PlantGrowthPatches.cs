@@ -85,17 +85,26 @@ internal static class PlantGrowthPatches
         private static bool Prefix(Plant __instance)
         {
             int level = CropDomesticationGameComponent.Current?.GetLevel(__instance.def, UpgradeKind.Hazard) ?? 0;
+            bool infected;
             if (level <= 0)
             {
-                return true;
+                infected = true;
             }
-
-            if (UpgradeEffects.IsHazardImmune(level))
+            else if (UpgradeEffects.IsHazardImmune(level))
             {
-                return false;
+                infected = false;
+            }
+            else
+            {
+                infected = __instance.Blighted || Rand.Chance(UpgradeEffects.HazardRisk(level));
             }
 
-            return __instance.Blighted || Rand.Chance(UpgradeEffects.HazardRisk(level));
+            if (infected && !__instance.Blighted)
+            {
+                BlightIncidentGuard.RecordInfection();
+            }
+
+            return infected;
         }
     }
 
