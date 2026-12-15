@@ -16,6 +16,7 @@ On the rim, a harvest is survival. Crop Domestication turns every field into a l
 [*]Only Hazard Resistance reaching level 5 clears blight. A blight incident that infects nothing no longer sends an empty letter.
 [*]Loading a save now reminds you about crops you can already afford to upgrade, without repeating the same cost on every load. Crops that already need no light finish Shade Tolerance at level 1 instead of offering further levels with no effect.
 [*]VPE beet, eggplant, water chestnut, and cabbage now follow Temperature Tolerance and Hazard Resistance. Nice Plants Menu's cold forecast and outdoor beauty also include the upgrades. Sow records left behind by abandoned maps are cleaned up.
+[*]A bell pepper that matures into a yellow bell pepper now stays in the same cultivar: it keeps earning domestication points and inherits levels, yield, regrowth, and other upgrades.
 [/list]
 
 [h2]How it works[/h2]

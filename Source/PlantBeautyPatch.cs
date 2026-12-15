@@ -78,13 +78,16 @@ internal static class PlantBeautyPatch
             return;
         }
 
-        foreach (Map map in Find.Maps)
+        foreach (ThingDef cultivarDef in CultivarAliases.CultivarDefs(crop))
         {
-            foreach (Thing thing in map.listerThings.ThingsOfDef(crop))
+            foreach (Map map in Find.Maps)
             {
-                if (thing is Plant plant)
+                foreach (Thing thing in map.listerThings.ThingsOfDef(cultivarDef))
                 {
-                    NotifyChanged(plant);
+                    if (thing is Plant plant)
+                    {
+                        NotifyChanged(plant);
+                    }
                 }
             }
         }

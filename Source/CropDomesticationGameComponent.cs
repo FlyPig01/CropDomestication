@@ -98,22 +98,24 @@ public sealed class CropDomesticationGameComponent : GameComponent
 
     internal void OnSuccessfulHarvest(Plant plant)
     {
-        if (!IsPlayerSown(plant) || !plant.def.plant.Sowable)
+        ThingDef crop = CultivarAliases.Resolve(plant.def);
+        if (!IsPlayerSown(plant) || crop?.plant?.Sowable != true)
         {
             return;
         }
 
-        CropProgress cropProgress = GetOrCreateProgress(plant.def);
+        CropProgress cropProgress = GetOrCreateProgress(crop);
         if (cropProgress.Points < long.MaxValue)
         {
             cropProgress.Points++;
         }
 
-        NotifyAffordable(plant.def, cropProgress);
+        NotifyAffordable(crop, cropProgress);
     }
 
     private void NotifyAffordable(ThingDef crop, CropProgress cropProgress = null)
     {
+        crop = CultivarAliases.Resolve(crop);
         cropProgress ??= FindProgress(crop);
         if (crop == null || cropProgress == null)
         {
@@ -144,6 +146,7 @@ public sealed class CropDomesticationGameComponent : GameComponent
 
     internal bool TryUpgrade(ThingDef crop, UpgradeKind kind)
     {
+        crop = CultivarAliases.Resolve(crop);
         if (crop == null || !UpgradeEffects.IsAvailable(crop, kind))
         {
             return false;
@@ -243,11 +246,13 @@ public sealed class CropDomesticationGameComponent : GameComponent
 
     private CropProgress FindProgress(ThingDef crop)
     {
+        crop = CultivarAliases.Resolve(crop);
         return crop != null && progress.TryGetValue(crop.defName, out CropProgress entry) ? entry : null;
     }
 
     private CropProgress GetOrCreateProgress(ThingDef crop)
     {
+        crop = CultivarAliases.Resolve(crop);
         if (!progress.TryGetValue(crop.defName, out CropProgress entry))
         {
             entry = new CropProgress();

@@ -76,8 +76,8 @@ internal sealed class CropUpgradeWindow : Window
 
     internal CropUpgradeWindow(ThingDef crop)
     {
-        this.crop = crop;
-        available = DomesticationUi.Kinds.Where(kind => UpgradeEffects.IsAvailable(crop, kind)).ToArray();
+        this.crop = CultivarAliases.Resolve(crop);
+        available = DomesticationUi.Kinds.Where(kind => UpgradeEffects.IsAvailable(this.crop, kind)).ToArray();
         doCloseX = true;
         absorbInputAroundWindow = true;
     }

@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: MIT
 
 using System;
+using System.Collections.Generic;
 using System.Reflection;
 using HarmonyLib;
 using RimWorld;
@@ -26,6 +27,112 @@ internal static class VpeCompatibility
             "GrowthRateFactor_TemperatureCold", nameof(WinterPostfix));
         PatchPostfix(harmony, "VanillaPlantsExpanded.Plant_StopsGrowingInToxins",
             "GrowthRateFactor_Toxins", nameof(ToxinsPostfix));
+        PatchBellPepperTransform(harmony);
+    }
+
+    private static void PatchBellPepperTransform(Harmony harmony)
+    {
+        Type transformType = AccessTools.TypeByName("VanillaPlantsExpandedMorePlants.Plant_TransformOnMaturity");
+        if (transformType == null)
+        {
+            return;
+        }
+
+        MethodInfo tick = AccessTools.DeclaredMethod(transformType, "TickLong");
+        if (tick == null)
+        {
+            Log.Warning("[CropDomestication] Could not find Plant_TransformOnMaturity.TickLong.");
+            return;
+        }
+
+        try
+        {
+            MethodInfo prefix = AccessTools.Method(typeof(VpeCompatibility), nameof(TransformPrefix));
+            MethodInfo postfix = AccessTools.Method(typeof(VpeCompatibility), nameof(TransformPostfix));
+            harmony.Patch(tick,
+                prefix: new HarmonyMethod(prefix),
+                postfix: new HarmonyMethod(postfix));
+        }
+        catch (Exception exception)
+        {
+            Log.Warning("[CropDomestication] Could not patch bell pepper transformation: " + exception);
+        }
+    }
+
+    private sealed class TransformOrigin
+    {
+        public Map Map;
+        public IntVec3 Center;
+        public HashSet<int> PlantIds;
+        public bool WasPlayerSown;
+        public bool WasSown;
+    }
+
+    private static void TransformPrefix(object __instance, out TransformOrigin __state)
+    {
+        __state = null;
+        if (__instance is not Plant plant || plant.Map == null)
+        {
+            return;
+        }
+
+        bool wasPlayerSown = CropDomesticationGameComponent.Current?.IsPlayerSown(plant) == true;
+        if (!plant.sown && !wasPlayerSown)
+        {
+            return;
+        }
+
+        var ids = new HashSet<int>();
+        foreach (IntVec3 cell in CellRect.CenteredOn(plant.Position, 1).ClipInsideMap(plant.Map))
+        {
+            foreach (Thing thing in cell.GetThingList(plant.Map))
+            {
+                if (thing is Plant nearby)
+                {
+                    ids.Add(nearby.thingIDNumber);
+                }
+            }
+        }
+
+        __state = new TransformOrigin
+        {
+            Map = plant.Map,
+            Center = plant.Position,
+            PlantIds = ids,
+            WasPlayerSown = wasPlayerSown,
+            WasSown = plant.sown
+        };
+    }
+
+    private static void TransformPostfix(object __instance, TransformOrigin __state)
+    {
+        if (__state == null)
+        {
+            return;
+        }
+
+        foreach (IntVec3 cell in CellRect.CenteredOn(__state.Center, 1).ClipInsideMap(__state.Map))
+        {
+            foreach (Thing thing in cell.GetThingList(__state.Map))
+            {
+                if (thing is Plant plant && plant.Spawned
+                    && !__state.PlantIds.Contains(plant.thingIDNumber)
+                    && CultivarAliases.IsVariant(plant.def))
+                {
+                    if (__state.WasSown || __state.WasPlayerSown)
+                    {
+                        plant.sown = true;
+                    }
+
+                    if (__state.WasPlayerSown)
+                    {
+                        CropDomesticationGameComponent.Current?.MarkPlayerSown(plant);
+                    }
+
+                    return;
+                }
+            }
+        }
     }
 
     private static void PatchPostfix(Harmony harmony, string typeName, string propertyName, string postfixName)

@@ -26,6 +26,7 @@ internal sealed class CropBaseline
     public float FertilityMin;
     public float FertilitySensitivity;
     public float HarvestAfterGrowth;
+    public bool Sowable;
     public Pollution Pollution;
     public bool Blightable;
     public bool DieFromToxicFallout;
@@ -62,7 +63,7 @@ internal static class CropDefinitionState
         baselines = new Dictionary<ThingDef, CropBaseline>();
         foreach (ThingDef def in DefDatabase<ThingDef>.AllDefsListForReading)
         {
-            if (def.plant?.Sowable == true)
+            if (def.plant?.Sowable == true || CultivarAliases.IsVariant(def))
             {
                 baselines[def] = Capture(def);
             }
@@ -72,7 +73,7 @@ internal static class CropDefinitionState
     internal static CropBaseline Get(ThingDef crop)
     {
         EnsureInitialized();
-        if (crop?.plant?.Sowable != true)
+        if (crop?.plant == null || (crop.plant.Sowable != true && !CultivarAliases.IsVariant(crop)))
         {
             return null;
         }
@@ -106,10 +107,13 @@ internal static class CropDefinitionState
 
     internal static void Apply(CropDomesticationGameComponent state, ThingDef crop)
     {
-        CropBaseline baseline = Get(crop);
-        if (baseline != null)
+        foreach (ThingDef cultivarDef in CultivarAliases.CultivarDefs(crop))
         {
-            ApplyFields(baseline, state);
+            CropBaseline baseline = Get(cultivarDef);
+            if (baseline != null)
+            {
+                ApplyFields(baseline, state);
+            }
         }
     }
 
@@ -120,6 +124,14 @@ internal static class CropDefinitionState
             return;
         }
 
+        foreach (ThingDef cultivarDef in CultivarAliases.CultivarDefs(crop))
+        {
+            ClearExistingBlightForDef(cultivarDef);
+        }
+    }
+
+    private static void ClearExistingBlightForDef(ThingDef crop)
+    {
         foreach (Map map in Find.Maps)
         {
             foreach (Thing thing in map.listerThings.ThingsOfDef(crop))
@@ -164,6 +176,7 @@ internal static class CropDefinitionState
             FertilityMin = plant.fertilityMin,
             FertilitySensitivity = plant.fertilitySensitivity,
             HarvestAfterGrowth = plant.harvestAfterGrowth,
+            Sowable = plant.Sowable,
             Pollution = plant.pollution,
             Blightable = plant.Blightable,
             DieFromToxicFallout = plant.dieFromToxicFallout,
@@ -225,7 +238,7 @@ internal static class CropDefinitionState
             ? new List<string>(baseline.SowTags)
             : new List<string>();
         if (tuning.hydroponicUnlockLevel > 0 && poorSoilLevel >= tuning.hydroponicUnlockLevel
-            && !baseline.IsTree && !sowTags.Contains(UpgradeEffects.HydroponicSowTag))
+            && baseline.Sowable && !baseline.IsTree && !sowTags.Contains(UpgradeEffects.HydroponicSowTag))
         {
             sowTags.Add(UpgradeEffects.HydroponicSowTag);
         }
