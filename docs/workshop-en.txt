@@ -1,31 +1,51 @@
-Develop a cultivar for each crop you grow. To keep rice growing through winter, start with Cold Tolerance and add Shade Tolerance. To harvest more from the same field, keep upgrading Yield. Each crop type tracks its own points and upgrade levels, and its cultivar applies across all your colony maps in the same save.
+On the rim, a harvest is survival. Crop Domestication turns every field into a long-running breeding project: grow a crop, harvest it, and its cultivar grows stronger — and so do the wild plants of the same species.
 
-[h2]Earning domestication points[/h2]
+[h2]1.1.0 update[/h2]
 [list]
-[*]Every successful harvest of a player-sown plant earns 1 point for that crop, regardless of how many items the harvest yields. Harvests count as soon as the game allows the plant to be harvested, even before 100% growth.
-[*]All upgrades for a crop share the same cost progression. The first costs 100 points, then 150, 200, 250, and so on, up to 1,000 points per upgrade. You can keep upgrading at that price, and any surplus points carry over.
-[*]An in-game letter arrives when you have enough points to upgrade. You can also select a plant you sowed, a growing zone, or a hydroponics basin and click View cultivar. Select an upgrade to compare the vanilla, current, and next-level values side by side.
+[*]Added Growth Speed. Cold and heat tolerance are now one Temperature Tolerance upgrade, and blight and toxic fallout resistance are now one Hazard Resistance upgrade. The first upgrade now costs 50 points.
+[*]At Hazard Resistance level 5, a crop becomes fully immune to blight and toxic fallout, clears existing blight, and can grow on polluted terrain. The upgrade is complete at level 5.
+[*]At Growth Speed level 5, harvesting no longer pulls the plant out. At Poor Soil Tolerance level 5, any crop except trees can be grown in hydroponics.
+[*]Yield now improves by 20% per level, with partial items rounded up to at least 1.
+[*]Upgraded growth time, temperatures, yield, and other values now appear directly in the game's plant info and growing menus; Nice Plants Menu picks them up too.
+[*]Wild crops of the same species now share the improvements. See the section below for why.
 [/list]
 
-[h2]Eight ways to upgrade each crop[/h2]
+[h2]How it works[/h2]
 [list]
-[*][b]Cold Tolerance[/b] lowers the minimum growth temperature, the lower end of the optimal temperature range, and the cold leaf-loss threshold by 10°C per level. A crop with a 0°C minimum can grow down to −20°C after two levels, provided its other growing conditions are met.
-[*][b]Heat Tolerance[/b] raises the maximum growth temperature and the upper end of the optimal temperature range by 10°C per level.
-[*][b]Yield[/b] adds 5% of the previous level's yield, rounded down to whole items, with at least 1 extra item per level. For example, 39 → 40 → 42. The window previews the crop's base yield. Each harvest starts from the amount you would have gathered under vanilla rules.
-[*][b]Longevity[/b] adds 10% to the previous level's lifespan, rounded down to whole days, with a minimum gain of 1 day per level. For example, 100 → 110 → 121 days. Lifespan here is the age at which the plant starts to deteriorate from age.
-[*][b]Shade Tolerance[/b] multiplies both the minimum light requirement and the light needed for full-speed growth by 0.75 per level. The first level removes nighttime rest, so plants can grow at night with enough light. Prolonged darkness can still harm them.
-[*][b]Poor Soil Tolerance[/b] lowers the minimum fertility for sowing by 10 percentage points per level, down to 0%. It also multiplies the remaining growth penalty from low fertility by 0.75 per level. A crop growing at 40% speed on a given tile reaches 66.25% after two levels.
-[*][b]Blight Resistance[/b] multiplies the remaining chance of catching blight by 0.75 per level. After two levels, the chance is 56.25% of the original.
-[*][b]Beauty[/b] adds 10% of the previous level's beauty, with at least 1 extra point per level. Fractional beauty is retained. Examples include 14 → 15.4 → 16.94, 0 → 1, and −8 → −7. This bonus contributes to environmental beauty. Crops with a separate outdoor beauty stat show both values in the preview.
+[*]Every successful harvest of a player-sown plant earns 1 domestication point for that crop, no matter how many items the harvest yields.
+[*]Each crop has its own cultivar, shared by all maps in the same save. All upgrades share one price ladder: 50 points for the first, then 100, 150, 200, and so on, up to 1,000 points per upgrade. Hazard Resistance is complete at level 5; the other upgrades can keep climbing.
+[*]An in-game letter arrives when a crop can afford an upgrade. You can also select a plant you sowed, a growing zone, or a hydroponics basin and click View cultivar. The window compares the initial, current, and next-level values side by side.
 [/list]
 
-[h2]Version, compatibility, and saves[/h2]
-For RimWorld 1.7. Requires Harmony. No DLC required. Supports the aquatic, sandy-soil, flower, and mushroom growing zones from Vanilla Plants Expanded. Their terrain and planting rules still apply. The upgrade window shows only the options applicable to the selected crop.
+[h2]Eight ways to improve a crop[/h2]
+[list]
+[*][b]Temperature Tolerance[/b] makes a crop both cold-hardy and heat-tolerant. Each level lowers minimum growth and optimal temperatures by 10°C and raises maximum growth and optimal temperatures by 10°C. Sowing, growth, and frost leaf loss all follow these values.
+[*][b]Yield[/b] makes the crop yield 20% more than the previous level, with partial items rounded up to at least 1. The final harvest still depends on growth, plant health, difficulty, and the harvester's Plants skill.
+[*][b]Growth Speed[/b] shortens the current growth time by 10% per level. At level 5 it gains regrowth: harvesting no longer pulls the plant out, and it regrows from at least 20% growth for repeated harvests. Faster growth never shortens lifespan.
+[*][b]Longevity[/b] adds 10% of the current lifespan per level, ignoring partial days but adding at least 1 day. The plant starts to age later.
+[*][b]Shade Tolerance[/b] lowers the light requirement each level. With enough light, a crop keeps growing at night; prolonged darkness can still kill it.
+[*][b]Poor Soil Tolerance[/b] lowers the minimum soil fertility requirement and reduces the slowdown from poor soil. At level 5 it gains hydroponic adaptation: any crop except trees can be grown in hydroponics.
+[*][b]Hazard Resistance[/b] lowers the chance of catching blight and being killed by toxic fallout at every level before 5. At level 5 the crop is fully immune to both, existing blight is cleared, and it can grow on polluted terrain. The upgrade is complete at level 5.
+[*][b]Beauty[/b] improves current beauty by 10% per level, with at least 1 extra point. Crops with a separate outdoor beauty value improve it too.
+[/list]
 
-You can add the mod to an existing save. Points start with crops sown after you enable the mod. Wild plants and crops already planted at that point do not earn points. Each save stores its own domestication points, cultivar levels, and sowing records.
+[h2]Why do wild crops of the same species get stronger?[/h2]
+On the rim, improving a crop means more than saving the biggest seeds. Gene-editing, crossbreeding, and generations of selection all play a part. Each domestication level fixes useful traits — heat and cold tolerance, higher yield, disease resistance, and so on — into the crop's hereditary line.
+
+But fences cannot hold pollen and seed. Wind, insects, and animals carry them from cultivated plants to wild relatives of the same species; cultivated plants that escape into the wild cross with their wild cousins. Generation after generation, those traits work their way into the wild population. In the real world, people worry that genetically modified crops might cross with wild relatives and let modified genes spread. On the rim, that is good news.
+
+So when you upgrade one crop, wild plants of the same species receive the same improvements: in game, they share a single cultivar. The wild plants are only hitching a ride, though. They do not do the breeding for you and never add domestication points. Only crops you sow and harvest yourself fill the cultivar's progress.
+
+[h2]Values and compatibility[/h2]
+Upgraded growth time, temperatures, yield, light requirement, and soil fertility requirement show up directly in the game's plant info and growing menus. If you use Nice Plants Menu, its temperature and maturity estimates follow along too. Optimal temperatures can be seen in the cultivar window and in Nice Plants Menu.
+
+For RimWorld 1.7. Requires Harmony. No DLC required. Supports the aquatic, sandy-soil, flower, and mushroom growing zones from Vanilla Plants Expanded; their terrain and planting rules still apply. The upgrade window only shows options that apply to the selected crop.
+
+[h2]Old saves[/h2]
+You can add the mod to an existing save. Only crops sown after you enable it earn points; crops already in the ground and wild plants do not. Old Cold and Heat levels merge into Temperature Tolerance using the higher value. Old Blight levels become Hazard Resistance, and anything above level 5 counts as level 5. Points are kept. Progress and cultivar levels are stored per save.
 
 [h2]Inspiration and credits[/h2]
-Crop Domestication was inspired by Adamas's [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3049746470]Plant genetics[/url]. Thanks to JamEstHamEst for maintaining [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3537990347]Plant genetics (Continued)[/url].
+Crop Domestication was inspired by Adamas's [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3049746470]Plant genetics[/url]. Thanks to JamEstHamEst for maintaining the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3537990347]Plant genetics (Continued)[/url].
 
 If you enjoy crop breeding, you can also support Adamas and JamEstHamEst by rating or favoriting their Workshop items, or leaving a comment to thank them.
 

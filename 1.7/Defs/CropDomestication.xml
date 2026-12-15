@@ -2,16 +2,21 @@
 <Defs>
   <CropDomestication.DomesticationTuningDef>
     <defName>CD_Tuning</defName>
-    <initialUpgradeCost>100</initialUpgradeCost>
+    <initialUpgradeCost>50</initialUpgradeCost>
     <costIncrease>50</costIncrease>
     <maximumUpgradeCost>1000</maximumUpgradeCost>
     <temperaturePerLevel>10</temperaturePerLevel>
-    <yieldPerLevel>0.05</yieldPerLevel>
+    <yieldPerLevel>0.20</yieldPerLevel>
+    <growthTimeFactorPerLevel>0.90</growthTimeFactorPerLevel>
     <lifespanPerLevel>0.10</lifespanPerLevel>
     <lightFactorPerLevel>0.75</lightFactorPerLevel>
     <minimumFertilityReduction>0.10</minimumFertilityReduction>
     <fertilityLossFactorPerLevel>0.75</fertilityLossFactorPerLevel>
-    <blightRiskFactorPerLevel>0.75</blightRiskFactorPerLevel>
+    <hazardRiskFactorPerLevel>0.75</hazardRiskFactorPerLevel>
+    <hazardImmunityLevel>5</hazardImmunityLevel>
+    <regrowthUnlockLevel>5</regrowthUnlockLevel>
+    <regrowthFraction>0.20</regrowthFraction>
+    <hydroponicUnlockLevel>5</hydroponicUnlockLevel>
     <beautyPerLevel>0.10</beautyPerLevel>
   </CropDomestication.DomesticationTuningDef>
   <LetterDef>

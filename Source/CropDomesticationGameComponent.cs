@@ -14,7 +14,8 @@ internal static class Bootstrap
 {
     static Bootstrap()
     {
-        new Harmony("personal.cropdomestication").PatchAll(typeof(Bootstrap).Assembly);
+        var harmony = new Harmony("personal.cropdomestication");
+        harmony.PatchAll(typeof(Bootstrap).Assembly);
     }
 }
 
@@ -27,6 +28,9 @@ public sealed class CropDomesticationGameComponent : GameComponent
 
     public CropDomesticationGameComponent(Game game)
     {
+        // Definitions are shared by the process. Clear any effects left by the
+        // previously loaded save before the new save's levels are applied.
+        CropDefinitionState.ResetAllToBaseline();
     }
 
     internal static CropDomesticationGameComponent Current => Verse.Current.Game?.GetComponent<CropDomesticationGameComponent>();
@@ -35,9 +39,9 @@ public sealed class CropDomesticationGameComponent : GameComponent
 
     internal void MarkPlayerSown(Plant plant)
     {
-        if (playerSownPlants.Add(plant.thingIDNumber) && GetLevel(plant.def, UpgradeKind.Beauty) > 0)
+        if (plant != null)
         {
-            PlantBeautyPatch.NotifyChanged(plant);
+            playerSownPlants.Add(plant.thingIDNumber);
         }
     }
 
@@ -80,8 +84,19 @@ public sealed class CropDomesticationGameComponent : GameComponent
 
     internal bool TryUpgrade(ThingDef crop, UpgradeKind kind)
     {
+        if (crop == null || !UpgradeEffects.IsAvailable(crop, kind))
+        {
+            return false;
+        }
+
         CropProgress cropProgress = FindProgress(crop);
-        if (cropProgress == null || !UpgradeEffects.IsAvailable(crop, kind))
+        if (cropProgress == null)
+        {
+            return false;
+        }
+
+        int level = cropProgress.GetLevel(kind);
+        if (level >= UpgradeEffects.MaxLevel(kind))
         {
             return false;
         }
@@ -93,21 +108,75 @@ public sealed class CropDomesticationGameComponent : GameComponent
         }
 
         cropProgress.Points -= cost;
-        if (kind == UpgradeKind.Beauty)
+        int newLevel = level + 1;
+        CropDefinitionState.Apply(this, crop);
+
+        if (UpgradeEffects.IsHazardImmune(newLevel) && !UpgradeEffects.IsHazardImmune(level))
         {
-            foreach (Map map in Find.Maps)
-            {
-                foreach (Thing thing in map.listerThings.ThingsOfDef(crop))
-                {
-                    if (thing is Plant plant && IsPlayerSown(plant))
-                    {
-                        PlantBeautyPatch.NotifyChanged(plant);
-                    }
-                }
-            }
+            CropDefinitionState.ClearExistingBlight(crop);
         }
 
+        if (kind == UpgradeKind.Beauty)
+        {
+            PlantBeautyPatch.RefreshForCrop(crop);
+        }
+
+        NotifyCapabilityUnlocked(crop, kind, level, newLevel);
         return true;
+    }
+
+    public override void FinalizeInit()
+    {
+        CropDefinitionState.ResetAllToBaseline();
+        CropDefinitionState.ApplyAll(this);
+
+        foreach (CropBaseline baseline in CropDefinitionState.AllBaselines)
+        {
+            if (UpgradeEffects.IsHazardImmune(GetLevel(baseline.Crop, UpgradeKind.Hazard)))
+            {
+                CropDefinitionState.ClearExistingBlight(baseline.Crop);
+            }
+
+            if (GetLevel(baseline.Crop, UpgradeKind.Beauty) > 0)
+            {
+                PlantBeautyPatch.RefreshForCrop(baseline.Crop);
+            }
+        }
+    }
+
+    private void NotifyCapabilityUnlocked(ThingDef crop, UpgradeKind kind, int oldLevel, int newLevel)
+    {
+        DomesticationTuningDef tuning = UpgradeEffects.Tuning;
+        CropBaseline baseline = CropDefinitionState.Get(crop);
+        if (baseline == null)
+        {
+            return;
+        }
+
+        string message = null;
+        if (kind == UpgradeKind.Growth
+            && tuning.regrowthUnlockLevel > 0 && oldLevel < tuning.regrowthUnlockLevel && newLevel >= tuning.regrowthUnlockLevel
+            && Math.Max(baseline.HarvestAfterGrowth, tuning.regrowthFraction) > baseline.HarvestAfterGrowth)
+        {
+            message = "CD_UnlockedRegrowth".Translate(crop.LabelCap, tuning.regrowthUnlockLevel,
+                tuning.regrowthFraction.ToStringPercent());
+        }
+        else if (kind == UpgradeKind.PoorSoil
+            && tuning.hydroponicUnlockLevel > 0 && oldLevel < tuning.hydroponicUnlockLevel && newLevel >= tuning.hydroponicUnlockLevel
+            && !baseline.IsTree && !baseline.SowTags.Contains(UpgradeEffects.HydroponicSowTag))
+        {
+            message = "CD_UnlockedHydroponic".Translate(crop.LabelCap, tuning.hydroponicUnlockLevel);
+        }
+        else if (kind == UpgradeKind.Hazard
+            && oldLevel < UpgradeEffects.HazardImmunityLevel && newLevel >= UpgradeEffects.HazardImmunityLevel)
+        {
+            message = "CD_UnlockedHazardImmunity".Translate(crop.LabelCap, UpgradeEffects.HazardImmunityLevel);
+        }
+
+        if (message != null)
+        {
+            Messages.Message(message, MessageTypeDefOf.PositiveEvent);
+        }
     }
 
     private CropProgress FindProgress(ThingDef crop)
@@ -132,6 +201,13 @@ public sealed class CropDomesticationGameComponent : GameComponent
         Scribe_Collections.Look(ref playerSownPlants, "playerSownPlants", LookMode.Value);
         progress ??= new Dictionary<string, CropProgress>();
         playerSownPlants ??= new HashSet<int>();
+        if (Scribe.mode == LoadSaveMode.LoadingVars)
+        {
+            foreach (CropProgress entry in progress.Values)
+            {
+                entry.MigrateAfterLoad();
+            }
+        }
     }
 
     private sealed class CropProgress : IExposable
@@ -165,6 +241,46 @@ public sealed class CropDomesticationGameComponent : GameComponent
 
             levels[kind] = level + 1;
             return true;
+        }
+
+        public void MigrateAfterLoad()
+        {
+            int temperature = TakeLevel(UpgradeKind.Cold);
+            temperature = Math.Max(temperature, TakeLevel(UpgradeKind.Heat));
+            if (levels.TryGetValue(UpgradeKind.Temperature, out int existingTemperature))
+            {
+                temperature = Math.Max(temperature, existingTemperature);
+            }
+
+            if (temperature > 0)
+            {
+                levels[UpgradeKind.Temperature] = temperature;
+            }
+            else
+            {
+                levels.Remove(UpgradeKind.Temperature);
+            }
+
+            int hazard = TakeLevel(UpgradeKind.Blight);
+            if (levels.TryGetValue(UpgradeKind.Hazard, out int existingHazard))
+            {
+                hazard = Math.Max(hazard, existingHazard);
+            }
+
+            hazard = Math.Min(hazard, UpgradeEffects.HazardImmunityLevel);
+            if (hazard > 0)
+            {
+                levels[UpgradeKind.Hazard] = hazard;
+            }
+            else
+            {
+                levels.Remove(UpgradeKind.Hazard);
+            }
+        }
+
+        private int TakeLevel(UpgradeKind kind)
+        {
+            return levels.TryGetValue(kind, out int level) && levels.Remove(kind) ? level : 0;
         }
 
         public void ExposeData()

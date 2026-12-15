@@ -13,7 +13,7 @@ internal static class PlantBeautyPatch
     private static void Postfix(StatRequest req, ref float val, StatDef ___stat)
     {
         if (req.Thing is not Plant plant || (___stat != StatDefOf.Beauty && ___stat != StatDefOf.BeautyOutdoors)
-            || CropDomesticationGameComponent.Current is not { } state || !state.IsPlayerSown(plant))
+            || CropDomesticationGameComponent.Current is not { } state)
         {
             return;
         }
@@ -35,5 +35,24 @@ internal static class PlantBeautyPatch
         }
 
         plant.GetRoom()?.Notify_ContainedThingSpawnedOrDespawned(plant);
+    }
+
+    internal static void RefreshForCrop(ThingDef crop)
+    {
+        if (crop == null)
+        {
+            return;
+        }
+
+        foreach (Map map in Find.Maps)
+        {
+            foreach (Thing thing in map.listerThings.ThingsOfDef(crop))
+            {
+                if (thing is Plant plant)
+                {
+                    NotifyChanged(plant);
+                }
+            }
+        }
     }
 }

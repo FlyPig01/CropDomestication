@@ -82,7 +82,7 @@ internal sealed class CropUpgradeWindow : Window
         absorbInputAroundWindow = true;
     }
 
-    public override Vector2 InitialSize => new(820f, 540f);
+    public override Vector2 InitialSize => new(820f, 600f);
 
     public override void DoWindowContents(Rect inRect)
     {
@@ -97,15 +97,17 @@ internal sealed class CropUpgradeWindow : Window
         Widgets.DefIcon(new Rect(0f, 4f, 42f, 42f), crop);
         Label(new Rect(54f, 0f, inRect.width - 84f, 36f), "CD_WindowTitle".Translate(crop.LabelCap), Color.white, GameFont.Medium);
         Label(new Rect(55f, 37f, inRect.width - 85f, 24f), DomesticationUi.Progress(crop, state), MutedColor);
-        Widgets.DrawBoxSolid(new Rect(0f, 72f, inRect.width, 3f), DividerColor);
+        Label(new Rect(55f, 62f, inRect.width - 85f, 38f), "CD_ScopeNote".Translate(), MutedColor, GameFont.Tiny,
+            TextAnchor.UpperLeft);
+        Widgets.DrawBoxSolid(new Rect(0f, 102f, inRect.width, 3f), DividerColor);
         float progressWidth = inRect.width * (float)Math.Clamp(points / (double)cost, 0d, 1d);
         if (progressWidth > 0f)
         {
-            Widgets.DrawBoxSolid(new Rect(0f, 72f, progressWidth, 3f), AccentColor);
+            Widgets.DrawBoxSolid(new Rect(0f, 102f, progressWidth, 3f), AccentColor);
         }
 
-        const float bodyTop = 94f;
-        float listWidth = inRect.width * 0.27f;
+        const float bodyTop = 114f;
+        float listWidth = inRect.width * 0.30f;
         DrawChoices(new Rect(0f, bodyTop, listWidth, inRect.height - bodyTop), state);
         Rect details = new(listWidth + 16f, bodyTop, inRect.width - listWidth - 16f, inRect.height - bodyTop);
         Widgets.DrawBoxSolid(details, PanelColor);
@@ -125,6 +127,8 @@ internal sealed class CropUpgradeWindow : Window
         float y = list.y;
         foreach (UpgradeKind kind in available)
         {
+            int level = state.GetLevel(crop, kind);
+            int max = UpgradeEffects.MaxLevel(kind);
             Rect row = new(list.x, y, list.width, 44f);
             bool isSelected = selected == kind;
             Widgets.DrawBoxSolid(row, isSelected ? SelectedColor : RowColor);
@@ -134,10 +138,12 @@ internal sealed class CropUpgradeWindow : Window
                 Widgets.DrawBoxSolid(new Rect(row.x, row.y, 3f, row.height), AccentColor);
             }
 
-            Label(new Rect(row.x + 12f, row.y, row.width - 80f, row.height), DomesticationUi.UpgradeLabel(kind),
+            Label(new Rect(row.x + 12f, row.y, row.width - 96f, row.height), DomesticationUi.UpgradeLabel(kind),
                 isSelected ? AccentColor : Color.white);
-            Label(new Rect(row.xMax - 66f, row.y, 56f, row.height), "CD_ListLevel".Translate(state.GetLevel(crop, kind)),
-                MutedColor, GameFont.Tiny, TextAnchor.MiddleRight);
+            string levelText = max == int.MaxValue
+                ? (string)"CD_ListLevel".Translate(level)
+                : (string)"CD_ListLevelCapped".Translate(level, max);
+            Label(new Rect(row.xMax - 80f, row.y, 70f, row.height), levelText, MutedColor, GameFont.Tiny, TextAnchor.MiddleRight);
             if (Widgets.ButtonInvisible(row))
             {
                 selected = kind;
@@ -149,32 +155,41 @@ internal sealed class CropUpgradeWindow : Window
 
     private void DrawPreview(Rect area, UpgradeKind kind, int level, int cost, long points)
     {
-        int next = level == int.MaxValue ? level : level + 1;
+        int max = UpgradeEffects.MaxLevel(kind);
+        bool complete = level >= max;
+        int next = complete ? level : level + 1;
         string name = DomesticationUi.UpgradeLabel(kind);
         Label(new Rect(area.x, area.y, area.width, 34f), name, Color.white, GameFont.Medium);
-        Label(new Rect(area.x, area.y + 39f, area.width, 52f), ("CD_Description_" + kind).Translate(), MutedColor,
+        Label(new Rect(area.x, area.y + 39f, area.width, 80f), DomesticationUi.Description(kind), MutedColor,
             anchor: TextAnchor.UpperLeft);
 
         ComparisonRow[] metrics = ComparisonRows(kind);
         const float rowHeight = 38f;
-        Rect comparison = new(area.x, area.y + 100f, area.width, rowHeight * (1 + metrics.Length));
-        DrawComparison(comparison, metrics, level, next);
+        Rect comparison = new(area.x, area.y + 122f, area.width, rowHeight * (1 + metrics.Length));
+        DrawComparison(comparison, metrics, level, next, complete);
 
         float footerY = area.yMax - 35f;
         Widgets.DrawBoxSolid(new Rect(area.x, footerY - 10f, area.width, 1f), DividerColor);
-        Label(new Rect(area.x, footerY, area.width * 0.38f, 34f), "CD_UpgradeCost".Translate(cost.ToString("N0")), Color.white);
-        if (points < cost)
+        if (complete)
         {
-            Label(new Rect(area.x + area.width * 0.40f, footerY, area.width * 0.60f, 34f),
-                "CD_PointsShort".Translate((cost - points).ToString("N0")), MutedColor, anchor: TextAnchor.MiddleRight);
+            Label(new Rect(area.x, footerY, area.width, 34f), "CD_UpgradeComplete".Translate(), MutedColor);
         }
-        else if (next > level && Widgets.ButtonText(new Rect(area.xMax - 124f, footerY, 124f, 34f), "CD_Upgrade".Translate()))
+        else
         {
-            Confirm(kind, name, cost);
+            Label(new Rect(area.x, footerY, area.width * 0.38f, 34f), "CD_UpgradeCost".Translate(cost.ToString("N0")), Color.white);
+            if (points < cost)
+            {
+                Label(new Rect(area.x + area.width * 0.40f, footerY, area.width * 0.60f, 34f),
+                    "CD_PointsShort".Translate((cost - points).ToString("N0")), MutedColor, anchor: TextAnchor.MiddleRight);
+            }
+            else if (Widgets.ButtonText(new Rect(area.xMax - 124f, footerY, 124f, 34f), "CD_Upgrade".Translate()))
+            {
+                Confirm(kind, name, cost);
+            }
         }
     }
 
-    private static void DrawComparison(Rect table, ComparisonRow[] metrics, int level, int next)
+    private static void DrawComparison(Rect table, ComparisonRow[] metrics, int level, int next, bool complete)
     {
         float labelWidth = table.width * 0.34f;
         float rowHeight = table.height / (1 + metrics.Length);
@@ -192,7 +207,10 @@ internal sealed class CropUpgradeWindow : Window
         DrawColumn(new Rect(x, table.y, columnWidth - 5f, table.height), rowHeight, "CD_CurrentColumn".Translate(level),
             level, metrics, CurrentColumnColor, Color.white);
         x += columnWidth;
-        DrawColumn(new Rect(x, table.y, columnWidth - 5f, table.height), rowHeight, "CD_NextColumn".Translate(next),
+        string nextHeading = complete
+            ? (string)"CD_MaxColumn".Translate()
+            : (string)"CD_NextColumn".Translate(next);
+        DrawColumn(new Rect(x, table.y, columnWidth - 5f, table.height), rowHeight, nextHeading,
             next, metrics, SelectedColor, AccentColor);
     }
 
@@ -220,53 +238,85 @@ internal sealed class CropUpgradeWindow : Window
         }));
     }
 
-    private ComparisonRow[] ComparisonRows(UpgradeKind kind) => kind switch
+    private ComparisonRow[] ComparisonRows(UpgradeKind kind)
     {
-        UpgradeKind.Cold =>
-        [
-            new("CD_StatMinTemp".Translate(), level => UpgradeEffects.MinTemperature(crop, level).ToStringTemperature()),
-            new("CD_StatMinOptimalTemp".Translate(), level => UpgradeEffects.MinOptimalTemperature(crop, level).ToStringTemperature())
-        ],
-        UpgradeKind.Heat =>
-        [
-            new("CD_StatMaxTemp".Translate(), level => UpgradeEffects.MaxTemperature(crop, level).ToStringTemperature()),
-            new("CD_StatMaxOptimalTemp".Translate(), level => UpgradeEffects.MaxOptimalTemperature(crop, level).ToStringTemperature())
-        ],
-        UpgradeKind.Yield =>
-        [
-            new("CD_StatHarvestYield".Translate(crop.plant.harvestedThingDef.LabelCap),
-                level => UpgradeEffects.HarvestYield(crop.plant.harvestYield, level).ToString("0.##"))
-        ],
-        UpgradeKind.Lifespan =>
-        [
-            new("CD_StatLifespan".Translate(), level => UpgradeEffects.LifespanDays(crop, level).ToString("0.##"))
-        ],
-        UpgradeKind.Shade =>
-        [
-            new("CD_StatMinGlow".Translate(), level => Percent(UpgradeEffects.MinimumGlow(crop, level))),
-            new("CD_StatOptimalGlow".Translate(), level => Percent(UpgradeEffects.OptimalGlow(crop, level))),
-            new("CD_StatNightRest".Translate(), level => (level > 0 ? "CD_KeepsGrowing" : "CD_RestsAtNight").Translate())
-        ],
-        UpgradeKind.PoorSoil =>
-        [
-            new("CD_StatMinFertility".Translate(), level => Percent(UpgradeEffects.MinimumFertility(crop, level))),
-            new("CD_StatZeroFertilityGrowth".Translate(), level => Percent(UpgradeEffects.FertilityMultiplier(crop, 0f, level)))
-        ],
-        UpgradeKind.Blight =>
-        [
-            new("CD_StatBlightChance".Translate(), level => Percent(UpgradeEffects.BlightRisk(level)))
-        ],
-        UpgradeKind.Beauty => crop.StatBaseDefined(StatDefOf.BeautyOutdoors)
-            ? [BeautyRow(StatDefOf.Beauty, "CD_Stat_Beauty"), BeautyRow(StatDefOf.BeautyOutdoors, "CD_Stat_BeautyOutdoors")]
-            : [BeautyRow(StatDefOf.Beauty, "CD_Stat_Beauty")],
-        _ => []
-    };
+        CropBaseline baseline = CropDefinitionState.Get(crop);
+        if (baseline == null)
+        {
+            return [];
+        }
+
+        return kind switch
+        {
+            UpgradeKind.Temperature =>
+            [
+                new("CD_StatMinTemp".Translate(), level => UpgradeEffects.MinTemperature(baseline.MinGrowthTemperature, level).ToStringTemperature()),
+                new("CD_StatMinOptimalTemp".Translate(), level => UpgradeEffects.MinOptimalTemperature(baseline.MinOptimalGrowthTemperature, level).ToStringTemperature()),
+                new("CD_StatMaxOptimalTemp".Translate(), level => UpgradeEffects.MaxOptimalTemperature(baseline.MaxOptimalGrowthTemperature, level).ToStringTemperature()),
+                new("CD_StatMaxTemp".Translate(), level => UpgradeEffects.MaxTemperature(baseline.MaxGrowthTemperature, level).ToStringTemperature())
+            ],
+            UpgradeKind.Yield =>
+            [
+                new("CD_StatHarvestYield".Translate(crop.plant.harvestedThingDef.LabelCap),
+                    level => UpgradeEffects.HarvestYield(baseline.HarvestYield, level).ToString("0.##"))
+            ],
+            UpgradeKind.Growth =>
+            [
+                new("CD_StatGrowthTime".Translate(), level => UpgradeEffects.GrowthDays(baseline.GrowDays, level).ToString("0.##"))
+            ],
+            UpgradeKind.Lifespan =>
+            [
+                new("CD_StatLifespan".Translate(), level => UpgradeEffects.LifespanDays(baseline.LifespanDays, level).ToString("0.##"))
+            ],
+            UpgradeKind.Shade =>
+            [
+                new("CD_StatMinGlow".Translate(), level => Percent(UpgradeEffects.MinimumGlow(baseline.GrowMinGlow, level))),
+                new("CD_StatOptimalGlow".Translate(), level => Percent(UpgradeEffects.OptimalGlow(baseline.GrowOptimalGlow, level))),
+                new("CD_StatNightRest".Translate(), level => (level > 0 ? "CD_KeepsGrowing" : "CD_RestsAtNight").Translate())
+            ],
+            UpgradeKind.PoorSoil =>
+            [
+                new("CD_StatMinFertility".Translate(), level => Percent(UpgradeEffects.MinimumFertility(baseline.FertilityMin, level))),
+                new("CD_StatZeroFertilityGrowth".Translate(), level => Percent(UpgradeEffects.FertilityMultiplier(crop, 0f, level)))
+            ],
+            UpgradeKind.Hazard => HazardRows(baseline),
+            UpgradeKind.Beauty => crop.StatBaseDefined(StatDefOf.BeautyOutdoors)
+                ? [BeautyRow(StatDefOf.Beauty, "CD_Stat_Beauty"), BeautyRow(StatDefOf.BeautyOutdoors, "CD_Stat_BeautyOutdoors")]
+                : [BeautyRow(StatDefOf.Beauty, "CD_Stat_Beauty")],
+            _ => []
+        };
+    }
+
+    private static ComparisonRow[] HazardRows(CropBaseline baseline)
+    {
+        var rows = new List<ComparisonRow>();
+        if (baseline.Blightable)
+        {
+            rows.Add(new ComparisonRow("CD_StatBlightChance".Translate(), HazardRiskText));
+        }
+
+        if (baseline.DieFromToxicFallout)
+        {
+            rows.Add(new ComparisonRow("CD_StatToxicChance".Translate(), HazardRiskText));
+        }
+
+        return rows.ToArray();
+    }
+
+    private static string HazardRiskText(int level)
+    {
+        return UpgradeEffects.IsHazardImmune(level)
+            ? (string)"CD_FullyImmune".Translate()
+            : Percent(UpgradeEffects.HazardRisk(level));
+    }
 
     private ComparisonRow BeautyRow(StatDef stat, string labelKey)
     {
         float original = crop.GetStatValueAbstract(stat);
         return new(labelKey.Translate(), level => UpgradeEffects.Beauty(original, level).ToString("0.##"));
     }
+
+    private static string Percent(float value) => value.ToStringPercent("0.#");
 
     private static void Label(Rect rect, string text, Color ink, GameFont font = GameFont.Small, TextAnchor anchor = TextAnchor.MiddleLeft)
     {
@@ -282,8 +332,6 @@ internal sealed class CropUpgradeWindow : Window
         GUI.color = previousColor;
     }
 
-    private static string Percent(float value) => value.ToStringPercent("0.#");
-
     private sealed record ComparisonRow(string Label, Func<int, string> Value);
 }
 
@@ -292,9 +340,32 @@ internal static class DomesticationUi
 {
     private static readonly Texture2D ViewCultivarIcon = ContentFinder<Texture2D>.Get("UI/Commands/CropDomestication/ViewCultivar");
 
-    internal static readonly UpgradeKind[] Kinds = Enum.GetValues<UpgradeKind>();
+    internal static readonly UpgradeKind[] Kinds =
+    {
+        UpgradeKind.Temperature,
+        UpgradeKind.Yield,
+        UpgradeKind.Growth,
+        UpgradeKind.Lifespan,
+        UpgradeKind.Shade,
+        UpgradeKind.PoorSoil,
+        UpgradeKind.Hazard,
+        UpgradeKind.Beauty
+    };
 
     internal static string UpgradeLabel(UpgradeKind kind) => ("CD_Upgrade_" + kind).Translate();
+
+    internal static string Description(UpgradeKind kind)
+    {
+        DomesticationTuningDef tuning = UpgradeEffects.Tuning;
+        return kind switch
+        {
+            UpgradeKind.Growth => (string)"CD_Description_Growth".Translate(tuning.regrowthUnlockLevel,
+                tuning.regrowthFraction.ToStringPercent()),
+            UpgradeKind.PoorSoil => (string)"CD_Description_PoorSoil".Translate(tuning.hydroponicUnlockLevel),
+            UpgradeKind.Hazard => (string)"CD_Description_Hazard".Translate(tuning.hazardImmunityLevel),
+            _ => (string)("CD_Description_" + kind).Translate()
+        };
+    }
 
     internal static string Progress(ThingDef crop, CropDomesticationGameComponent state)
     {
