@@ -41,8 +41,6 @@ public sealed class DomesticationTuningDef : Def
     public float fertilityLossFactorPerLevel = 0.75f;
     public float hazardRiskFactorPerLevel = 0.75f;
     public int hazardImmunityLevel = 5;
-    public int regrowthUnlockLevel = 5;
-    public float regrowthFraction = 0.20f;
     public int hydroponicUnlockLevel = 5;
     public double beautyPerLevel = 0.10;
 }

@@ -19,6 +19,9 @@ namespace CropDomestication;
 /// </summary>
 internal static class VpeCompatibility
 {
+    private const string WinterResistantType = "VanillaPlantsExpanded.Plant_WinterResistant";
+    private const string HighTempAffectedType = "VanillaPlantsExpanded.Plant_HighTempAffected";
+
     internal static void Apply(Harmony harmony)
     {
         PatchPostfix(harmony, "VanillaPlantsExpanded.Plant_HighTempAffected",
@@ -247,5 +250,57 @@ internal static class VpeCompatibility
         }
 
         return 1f;
+    }
+
+    internal static float PreviewMinTemperature(CropBaseline baseline, int level)
+    {
+        if (!IsClass(baseline, WinterResistantType))
+        {
+            return UpgradeEffects.MinTemperature(baseline.MinGrowthTemperature, level);
+        }
+
+        // VPE's winter-resistant curve starts growing at -5 °C.
+        return -5f - TemperatureShift(level);
+    }
+
+    internal static float PreviewMinOptimalTemperature(CropBaseline baseline, int level)
+    {
+        if (IsClass(baseline, WinterResistantType) || IsClass(baseline, HighTempAffectedType))
+        {
+            // Both custom curves reach full growth at 10 °C, not at the
+            // generic optimum field (6 °C).
+            return 10f - TemperatureShift(level);
+        }
+
+        return UpgradeEffects.MinOptimalTemperature(baseline.MinOptimalGrowthTemperature, level);
+    }
+
+    internal static float PreviewMaxOptimalTemperature(CropBaseline baseline, int level)
+    {
+        if (IsClass(baseline, HighTempAffectedType))
+        {
+            // VPE's heat bonus continues until its seasonal growth limit.
+            return UpgradeEffects.MaxTemperature(baseline.MaxGrowthTemperature, level);
+        }
+
+        return UpgradeEffects.MaxOptimalTemperature(baseline.MaxOptimalGrowthTemperature, level);
+    }
+
+    internal static float PreviewMaxTemperature(CropBaseline baseline, int level)
+    {
+        return UpgradeEffects.MaxTemperature(baseline.MaxGrowthTemperature, level);
+    }
+
+    private static bool IsClass(CropBaseline baseline, string fullName)
+    {
+        for (Type type = baseline.Crop?.thingClass; type != null; type = type.BaseType)
+        {
+            if (type.FullName == fullName)
+            {
+                return true;
+            }
+        }
+
+        return false;
     }
 }

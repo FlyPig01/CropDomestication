@@ -7,7 +7,7 @@
   <CD_ViewUpgradesDescription>Bu bitkinin evcilleştirme ilerlemesini gör ve puan harcayarak daha güçlü yap.</CD_ViewUpgradesDescription>
   <CD_WindowTitle>Çeşit: {0}</CD_WindowTitle>
   <CD_Progress>Evcilleştirme ilerlemesi: {0} / {1} ({2})</CD_Progress>
-  <CD_ScopeNote>Evcilleştirme, bir bitkinin kalıtsal özelliklerini değiştirir. Polen ve tohum bu özellikleri yabani akrabalara taşır; bu yüzden aynı tür doğada da güçlenir. Evcilleştirme puanı yalnızca kendi ektiğin ve hasat ettiğin bitkilerden kazanılır.</CD_ScopeNote>
+  <CD_ScopeNote>Mod, bütün kültivarı doğrudan değiştirdiğinden değerler oyunun bilgi ekranlarıyla eşleşir ve aynı türün yabani bitkileri de geliştirmeleri alır. Evcilleştirme puanı yalnızca kendi ektiğin ve hasat ettiğin bitkilerden kazanılır.</CD_ScopeNote>
   <CD_CurrentLevel>{0}: seviye {1}</CD_CurrentLevel>
   <CD_Upgrade>Geliştir</CD_Upgrade>
   <CD_ConfirmUpgrade>{1} özelliğini 1 seviye yükseltmek için {0} evcilleştirme puanı harcansın mı?</CD_ConfirmUpgrade>
@@ -50,13 +50,12 @@
   <CD_Stat_BeautyOutdoors>Dış güzellik</CD_Stat_BeautyOutdoors>
   <CD_Description_Temperature>Bitkiyi hem soğuğa hem sıcağa dayanıklı yapar. Her seviye minimum büyüme ve minimum ideal sıcaklığı 10 °C düşürür; maksimum büyüme ve maksimum ideal sıcaklığı 10 °C yükseltir. Ekim, büyüme ve donda yaprak kaybı bu değerlere göre işler.</CD_Description_Temperature>
   <CD_Description_Yield>Her seviye, önceki seviyeye göre verimi %20 artırır; artan miktarın kesirli kısmı yukarı yuvarlanır ve en az 1 eklenir. Son hasat; büyüme, bitki sağlığı, zorluk ve toplayıcının Tarım becerisine de bağlıdır.</CD_Description_Yield>
-  <CD_Description_Growth>Bitkinin daha hızlı büyümesini sağlar: her seviye mevcut büyüme süresini %10 kısaltır. {0}. seviyede yeniden büyüme kazanır — hasat bitkiyi artık sökmez, bitki en az {1} büyümeden yeniden büyür ve tekrar tekrar hasat edilebilir.</CD_Description_Growth>
+  <CD_Description_Growth>Bitkinin daha hızlı büyümesini sağlar: her seviye mevcut büyüme süresini %10 kısaltır.</CD_Description_Growth>
   <CD_Description_Lifespan>Bitkinin ömrünü uzatır: her seviye mevcut ömrü %10 uzatır; tamamlanmamış günler yok sayılır ama en az 1 gün eklenir. Bitki daha geç yaşlanmaya başlar ve daha hızlı büyüme bu ömrü kısaltmaz.</CD_Description_Lifespan>
   <CD_Description_Shade>Bitkinin gölgeye dayanıklılığını artırır: her seviye ışık ihtiyacını düşürür. Yeterli ışıkla gece de büyümeye devam eder; uzun süren karanlık onu yine de öldürebilir.</CD_Description_Shade>
   <CD_Description_PoorSoil>Bitkiyi toprak seçmeyen hale getirir: her seviye minimum verimlilik ihtiyacını düşürür ve verimsiz toprakta büyüme yavaşlamasını hafifletir. {0}. seviyede hidroponik uyum kazanır; böylece ağaçlar dışındaki her bitki hidroponikte de yetiştirilebilir.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Bitkinin zorlu koşullara dayanmasına yardımcı olur: {0}. seviyeden önce her seviye ekin hastalığına yakalanma ve toksik serpintiden ölme olasılığını düşürür. {0}. seviyede bitki ikisine de bağışıklık kazanır, mevcut ekin hastalığı temizlenir ve kirlenmiş toprakta büyüyebilir.</CD_Description_Hazard>
   <CD_Description_Beauty>Bitkiyi bakması daha hoş hale getirir: her seviye mevcut güzelliği %10 artırır, en az 1 puan ekler. Ayrı dış güzellik değeri olan bitkiler de güzelleşir.</CD_Description_Beauty>
-  <CD_UnlockedRegrowth>{0}, Büyüme Hızı {1}. seviyeye ulaştı ve yeniden büyüme kazandı: hasat artık bitkiyi sökmez ve bitki en az {2} büyümeden yeniden büyür.</CD_UnlockedRegrowth>
   <CD_UnlockedHydroponic>{0}, Verimsiz Toprak Toleransı {1}. seviyeye ulaştı ve hidroponik uyum kazandı: artık hidroponikte büyüyebilir (ağaçlar hariç).</CD_UnlockedHydroponic>
   <CD_UnlockedHazardImmunity>{0}, Çevresel Direnç {1}. seviyeye ulaştı: ekin hastalığı ve toksik serpinti artık ona zarar veremez, mevcut ekin hastalığı temizlenir ve kirlenmiş toprakta büyüyebilir.</CD_UnlockedHazardImmunity>
 </LanguageData>

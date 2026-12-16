@@ -7,7 +7,7 @@
   <CD_ViewUpgradesDescription>View this crop's domestication progress and spend points to make it stronger.</CD_ViewUpgradesDescription>
   <CD_WindowTitle>{0} cultivar</CD_WindowTitle>
   <CD_Progress>Domestication progress: {0} / {1} ({2})</CD_Progress>
-  <CD_ScopeNote>Domestication changes a crop's inherited traits. Pollen and seed carry those traits to wild relatives, so the same species improves in the wild too. Only crops you sow and harvest earn domestication points.</CD_ScopeNote>
+  <CD_ScopeNote>The mod changes the whole cultivar directly, so the game's own info displays stay in sync and wild plants of the same species get the upgrades too. Only crops you sow and harvest earn domestication points.</CD_ScopeNote>
   <CD_CurrentLevel>{0} level {1}</CD_CurrentLevel>
   <CD_Upgrade>Upgrade</CD_Upgrade>
   <CD_ConfirmUpgrade>Spend {0} domestication points to raise {1} by 1 level?</CD_ConfirmUpgrade>
@@ -50,13 +50,12 @@
   <CD_Stat_BeautyOutdoors>Outdoor beauty</CD_Stat_BeautyOutdoors>
   <CD_Description_Temperature>Makes a crop both cold-hardy and heat-tolerant. Each level lowers minimum growth and optimal temperatures by 10°C and raises maximum growth and optimal temperatures by 10°C. Sowing, growth, and frost leaf loss all follow these values.</CD_Description_Temperature>
   <CD_Description_Yield>Each level makes the crop yield 20% more than the previous level, with partial items rounded up to at least 1. The final harvest still depends on growth, plant health, difficulty, and the harvester's Plants skill.</CD_Description_Yield>
-  <CD_Description_Growth>Makes the crop grow faster: each level shortens the current growth time by 10%. At level {0} it gains regrowth — harvesting no longer pulls the plant out, and it regrows from at least {1} growth for repeated harvests.</CD_Description_Growth>
+  <CD_Description_Growth>Makes the crop grow faster: each level shortens the current growth time by 10%.</CD_Description_Growth>
   <CD_Description_Lifespan>Lets the crop live longer: each level adds 10% of the current lifespan, ignoring partial days but adding at least 1 day. The plant starts to age later, and faster growth never shortens that lifespan.</CD_Description_Lifespan>
   <CD_Description_Shade>Makes the crop more shade-tolerant: each level lowers its light requirement. With enough light it keeps growing at night; prolonged darkness can still kill it.</CD_Description_Shade>
   <CD_Description_PoorSoil>Makes the crop less picky about soil: each level lowers the minimum fertility requirement and reduces the slowdown from poor soil. At level {0} it gains hydroponic adaptation, so any crop except trees can also be grown in hydroponics.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Helps the crop endure harsh conditions: before level {0}, each level lowers the chance of catching blight and being killed by toxic fallout. At level {0}, the crop is immune to both, existing blight is cleared, and it can grow on polluted terrain.</CD_Description_Hazard>
   <CD_Description_Beauty>Makes the crop more pleasant to be around: each level improves current beauty by 10%, with at least 1 extra point. Crops with a separate outdoor beauty value improve it too.</CD_Description_Beauty>
-  <CD_UnlockedRegrowth>{0} reached Growth Speed level {1} and gained regrowth: harvesting no longer pulls it out, and it regrows from at least {2} growth.</CD_UnlockedRegrowth>
   <CD_UnlockedHydroponic>{0} reached Poor Soil Tolerance level {1} and gained hydroponic adaptation: it can now grow in hydroponics (trees excluded).</CD_UnlockedHydroponic>
   <CD_UnlockedHazardImmunity>{0} reached Hazard Resistance level {1}: blight and toxic fallout can no longer harm it, existing blight is cleared, and it can grow on polluted terrain.</CD_UnlockedHazardImmunity>
 </LanguageData>

@@ -68,23 +68,6 @@ public sealed class CropDomesticationGameComponent : GameComponent
         }
     }
 
-    private void PruneMissingPlayerSown()
-    {
-        var present = new HashSet<int>();
-        foreach (Map map in Find.Maps)
-        {
-            foreach (Thing thing in map.listerThings.ThingsInGroup(ThingRequestGroup.Plant))
-            {
-                if (thing is Plant plant)
-                {
-                    present.Add(plant.thingIDNumber);
-                }
-            }
-        }
-
-        playerSownPlants.RemoveWhere(id => !present.Contains(id));
-    }
-
     internal long GetPoints(ThingDef crop) => FindProgress(crop)?.Points ?? 0;
     internal int GetLevel(ThingDef crop, UpgradeKind kind) => FindProgress(crop)?.GetLevel(kind) ?? 0;
 
@@ -171,6 +154,9 @@ public sealed class CropDomesticationGameComponent : GameComponent
         }
 
         cropProgress.Points -= cost;
+        // The price cap can keep the next cost unchanged. Clearing the reminder
+        // marker for this purchase ensures the next affordable level notifies again.
+        cropProgress.NotifiedCost = 0;
         int newLevel = level + 1;
         CropDefinitionState.Apply(this, crop);
 
@@ -206,7 +192,6 @@ public sealed class CropDomesticationGameComponent : GameComponent
             }
         }
 
-        PruneMissingPlayerSown();
     }
 
     private void NotifyCapabilityUnlocked(ThingDef crop, UpgradeKind kind, int oldLevel, int newLevel)
@@ -219,14 +204,7 @@ public sealed class CropDomesticationGameComponent : GameComponent
         }
 
         string message = null;
-        if (kind == UpgradeKind.Growth
-            && tuning.regrowthUnlockLevel > 0 && oldLevel < tuning.regrowthUnlockLevel && newLevel >= tuning.regrowthUnlockLevel
-            && Math.Max(baseline.HarvestAfterGrowth, tuning.regrowthFraction) > baseline.HarvestAfterGrowth)
-        {
-            message = "CD_UnlockedRegrowth".Translate(crop.LabelCap, tuning.regrowthUnlockLevel,
-                tuning.regrowthFraction.ToStringPercent());
-        }
-        else if (kind == UpgradeKind.PoorSoil
+        if (kind == UpgradeKind.PoorSoil
             && tuning.hydroponicUnlockLevel > 0 && oldLevel < tuning.hydroponicUnlockLevel && newLevel >= tuning.hydroponicUnlockLevel
             && !baseline.IsTree && !baseline.SowTags.Contains(UpgradeEffects.HydroponicSowTag))
         {

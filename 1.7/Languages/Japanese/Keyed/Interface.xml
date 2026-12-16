@@ -7,7 +7,7 @@
   <CD_ViewUpgradesDescription>この作物の栽培化の進み具合を確認し、ポイントを使って強くします。</CD_ViewUpgradesDescription>
   <CD_WindowTitle>{0}の品種</CD_WindowTitle>
   <CD_Progress>栽培化の進捗: {0} / {1} ({2})</CD_Progress>
-  <CD_ScopeNote>栽培化は作物の遺伝形質を変えます。花粉や種子がその形質を野生の近縁種に伝えるため、同じ種が野生にも強くなります。栽培化ポイントは、自分で種をまき収穫した作物からしか得られません。</CD_ScopeNote>
+  <CD_ScopeNote>このMODは品種の定義を直接書き換えるので、ゲーム本来の情報表示と一致したまま、同じ種の野生の作物も強化されます。栽培化ポイントは自分で種をまき収穫した作物からしか得られません。</CD_ScopeNote>
   <CD_CurrentLevel>{0} Lv.{1}</CD_CurrentLevel>
   <CD_Upgrade>強化</CD_Upgrade>
   <CD_ConfirmUpgrade>栽培化ポイントを{0}使って、{1}を1レベル上げますか？</CD_ConfirmUpgrade>
@@ -50,13 +50,12 @@
   <CD_Stat_BeautyOutdoors>屋外の美しさ</CD_Stat_BeautyOutdoors>
   <CD_Description_Temperature>作物を寒さと暑さの両方に強くします。レベルごとに最低成長温度と最低適温を10°C下げ、最高成長温度と最高適温を10°C上げます。種まき、成長、霜による落葉はすべてこの値に従います。</CD_Description_Temperature>
   <CD_Description_Yield>レベルごとに収量が前のレベルより20%増えます。端数は切り上げ、最低1個は増えます。最終的な収量は成長状態、植物の健康、難易度、収穫者の栽培スキルにも影響されます。</CD_Description_Yield>
-  <CD_Description_Growth>作物の成長を速くします。レベルごとに現在の成長時間が10%短くなります。レベル{0}で再生能力を獲得します。収穫しても株を抜かず、成長度{1}以上から再び伸びるので、繰り返し収穫できます。</CD_Description_Growth>
+  <CD_Description_Growth>作物の成長を速くします。レベルごとに現在の成長時間が10%短くなります。</CD_Description_Growth>
   <CD_Description_Lifespan>作物の寿命を延ばします。レベルごとに現在の寿命が10%伸びます。端数日は切り捨てますが、最低1日は伸びます。植物が老化を始めるのが遅くなり、成長が速くなっても寿命は縮まりません。</CD_Description_Lifespan>
   <CD_Description_Shade>作物をより日陰に強くします。レベルごとに必要光量が下がります。光が十分なら夜も成長を続けますが、長く暗い状態が続くと枯れることがあります。</CD_Description_Shade>
   <CD_Description_PoorSoil>作物が土壌をあまり選ばなくなります。レベルごとに最低肥沃度が下がり、痩せた土壌での成長低下が和らぎます。レベル{0}で水耕栽培に適応し、木を除くあらゆる作物を水耕栽培でも育てられるようになります。</CD_Description_PoorSoil>
   <CD_Description_Hazard>作物が過酷な環境に耐えるのを助けます。レベル{0}未満の間は、レベルごとに枯病にかかる確率と死の灰で枯れる確率が下がります。レベル{0}で両方への免疫を得て、既存の枯病は取り除かれ、汚染された土壌でも成長できるようになります。</CD_Description_Hazard>
   <CD_Description_Beauty>作物をより見栄えよくします。レベルごとに現在の美しさが10%上がり、最低1ポイント増えます。屋外の美しさを別に持つ作物も一緒に上がります。</CD_Description_Beauty>
-  <CD_UnlockedRegrowth>{0}が成長速度レベル{1}に到達し、再生能力を獲得しました。収穫しても株は抜かれず、成長度{2}以上から再び伸びます。</CD_UnlockedRegrowth>
   <CD_UnlockedHydroponic>{0}が痩せ地耐性レベル{1}に到達し、水耕栽培適応を獲得しました。水耕栽培でも育てられます（木を除く）。</CD_UnlockedHydroponic>
   <CD_UnlockedHazardImmunity>{0}が環境耐性レベル{1}に到達しました。枯病と死の灰に傷つけられなくなり、既存の枯病は取り除かれ、汚染された土壌でも成長できます。</CD_UnlockedHazardImmunity>
 </LanguageData>

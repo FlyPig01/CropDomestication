@@ -1,24 +1,3 @@
-Am Rand der Welt ist eine Ernte das Überleben. Crop Domestication verwandelt jedes Feld in ein langfristiges Zuchtprojekt: Eine Nutzpflanze anbauen, ernten – und ihre Sorte wird stärker. Die wilden Pflanzen derselben Art werden ebenfalls stärker.
-
-[h2]Update 1.1.0[/h2]
-[list]
-[*]Wachstumsgeschwindigkeit hinzugefügt. Kälte- und Hitzetoleranz sind jetzt eine Temperaturtoleranz, und Widerstand gegen Fäule und giftigen Fallout ist jetzt eine Umweltresistenz. Die erste Verbesserung kostet jetzt 50 Punkte.
-[*]Ab Umweltresistenz Stufe 5 ist eine Nutzpflanze vollständig immun gegen Fäule und giftigen Fallout, sie entfernt bestehende Fäule und kann auf verschmutztem Boden wachsen. Die Verbesserung ist auf Stufe 5 abgeschlossen.
-[*]Ab Wachstumsgeschwindigkeit Stufe 5 wird die Pflanze bei der Ernte nicht mehr herausgezogen. Ab Anpassung an kargen Boden Stufe 5 kann jede Nutzpflanze außer Bäumen in Hydrokultur wachsen.
-[*]Der Ertrag steigt jetzt um 20 % pro Stufe; Bruchteile werden aufgerundet, aber mindestens 1 zusätzlich geerntet.
-[*]Verbesserte Wachstumszeit, Temperaturen, Erträge und andere Werte erscheinen jetzt direkt in den Pflanzeninfos und Anbaumenüs des Spiels; Nice Plants Menu übernimmt sie ebenfalls.
-[*]Wilde Pflanzen derselben Art erhalten jetzt dieselben Verbesserungen. Warum, steht weiter unten.
-[/list]
-
-[h3]Korrekturen in 1.1.0[/h3]
-[list]
-[*]Nach dem Laden eines Spielstands erhalten Nutzpflanzen mit Temperaturtoleranz oder Umweltresistenz sofort ihren Schutz, statt zu erfrieren oder an Verschmutzung oder giftigem Fallout zu sterben.
-[*]Nur wenn Umweltresistenz Stufe 5 erreicht, wird Fäule entfernt. Ein Fäulevorfall, der keine Pflanze infiziert, sendet keinen leeren Brief mehr.
-[*]Beim Laden eines Spielstands erinnert das Spiel jetzt an Nutzpflanzen, die du bereits verbessern kannst; dieselben Kosten werden nicht bei jedem Laden erneut gemeldet. Nutzpflanzen, die bereits kein Licht mehr brauchen, schließen die Schattentoleranz auf Stufe 1 ab und bieten keine wirkungslosen Stufen mehr an.
-[*]VPE-Rote Bete, Aubergine, Wasserkastanie und Kohl folgen jetzt Temperaturtoleranz und Umweltresistenz. Die Kälteprognose und die Schönheit im Freien in Nice Plants Menu berücksichtigen die Verbesserungen ebenfalls. Alte Aussaatnachweise von verlassenen Karten werden bereinigt.
-[*]Eine Paprika, die bei der Reife zu einer gelben Paprika wird, bleibt jetzt Teil derselben Sorte: Sie verdient weiterhin Domestizierungspunkte und übernimmt Stufen, Ertrag, Wiederaustrieb und andere Verbesserungen.
-[/list]
-
 [h2]So funktioniert es[/h2]
 [list]
 [*]Jede erfolgreiche Ernte einer selbst angebauten Pflanze bringt dieser Nutzpflanze 1 Domestizierungspunkt ein – unabhängig davon, wie viele Einheiten die Ernte liefert.
@@ -30,7 +9,7 @@ Am Rand der Welt ist eine Ernte das Überleben. Crop Domestication verwandelt je
 [list]
 [*][b]Temperaturtoleranz[/b] macht eine Nutzpflanze sowohl kältefest als auch hitzebeständig. Jede Stufe senkt die minimale Wachstumstemperatur und die minimale Optimaltemperatur um 10 °C und erhöht die maximale Wachstumstemperatur und die maximale Optimaltemperatur um 10 °C. Aussaat, Wachstum und Frostschäden an den Blättern richten sich nach diesen Werten.
 [*][b]Ertrag[/b] bringt 20 % mehr als die vorherige Stufe; Bruchteile werden aufgerundet, wobei mindestens 1 zusätzlich geerntet wird. Die endgültige Ernte hängt außerdem vom Wachstum, der Pflanzengesundheit, der Schwierigkeit und der Fähigkeit „Pflanzen“ des Erntenden ab.
-[*][b]Wachstumsgeschwindigkeit[/b] verkürzt die aktuelle Wachstumszeit pro Stufe um 10 %. Ab Stufe 5 gibt es Wiederaustrieb: Bei der Ernte wird die Pflanze nicht mehr herausgezogen und wächst ab mindestens 20 % Wachstum erneut, sodass du wiederholt ernten kannst. Schnelleres Wachstum verkürzt niemals die Lebensdauer.
+[*][b]Wachstumsgeschwindigkeit[/b] verkürzt die aktuelle Wachstumszeit pro Stufe um 10 %. Schnelleres Wachstum verkürzt niemals die Lebensdauer.
 [*][b]Langlebigkeit[/b] fügt pro Stufe 10 % der aktuellen Lebensdauer hinzu; angebrochene Tage werden abgerundet, aber mindestens 1 Tag kommt hinzu. Die Pflanze beginnt später zu altern.
 [*][b]Schattentoleranz[/b] senkt den Lichtbedarf pro Stufe. Bei genügend Licht wächst die Nutzpflanze nachts weiter; dauerhafte Dunkelheit kann sie noch töten. Nutzpflanzen, die bereits kein Licht brauchen (etwa der Nährpilz), schließen diese Verbesserung auf Stufe 1 ab.
 [*][b]Anpassung an kargen Boden[/b] senkt den Mindestfruchtbarkeitsbedarf und mildert die Wachstumsbremse auf kargem Boden. Ab Stufe 5 gibt es Hydrokultur-Anpassung: Jede Nutzpflanze außer Bäumen kann in Hydrokultur wachsen.
@@ -39,11 +18,7 @@ Am Rand der Welt ist eine Ernte das Überleben. Crop Domestication verwandelt je
 [/list]
 
 [h2]Warum werden wilde Pflanzen derselben Art stärker?[/h2]
-Am Rand der Welt bedeutet eine Nutzpflanze zu verbessern mehr, als nur die größten Samen aufzuheben. Gentechnik, Kreuzung und Selektion über Generationen spielen zusammen. Jede Stufe der Domestizierung verankert nützliche Eigenschaften – Hitze- und Kältetoleranz, höheren Ertrag, Krankheitsresistenz und so weiter – in der Erblinie der Nutzpflanze.
-
-Doch Zäune halten Pollen und Samen nicht auf. Wind, Insekten und Tiere tragen sie von Kulturpflanzen zu wilden Verwandten derselben Art; entkommene Kulturpflanzen kreuzen sich mit ihren wilden Verwandten. Über Generationen hinweg gelangen diese Eigenschaften in die Wildpopulation. In der realen Welt sorgen sich Menschen, dass gentechnisch veränderte Nutzpflanzen sich mit wilden Verwandten kreuzen und veränderte Gene weitergeben könnten. Am Rand der Welt ist das eine gute Nachricht.
-
-Wenn du also eine Nutzpflanze verbesserst, erhalten wilde Pflanzen derselben Art dieselben Verbesserungen: Im Spiel teilen sie sich eine Sorte. Die wilden Pflanzen profitieren jedoch nur davon. Sie züchten nicht für dich und bringen niemals Domestizierungspunkte. Nur Nutzpflanzen, die du selbst säst und erntest, füllen den Fortschritt der Sorte.
+Einfach gesagt: aus Kompatibilität und Bequemlichkeit. Die Mod ändert die Definition des ganzen Kultivars direkt. Dadurch lesen die vorhandenen Informationsanzeigen des Spiels die verbesserten Werte, statt dass wir sie pro Pflanze in einem fehleranfälligen Zustand pflegen müssen. Wilde Pflanzen derselben Art nutzen dieselbe Kultivar-Definition und werden deshalb auch stärker. Domestizierungspunkte gibt es nur für Pflanzen, die du selbst säst und erntest.
 
 [h2]Werte und Kompatibilität[/h2]
 Verbesserte Wachstumszeit, Temperaturen, Ertrag, Lichtbedarf und Bodenfruchtbarkeitsbedarf erscheinen direkt in den Pflanzeninfos und Anbaumenüs des Spiels. Wenn du Nice Plants Menu nutzt, folgen auch dessen Temperatur- und Reifeeinschätzungen. Optimaltemperaturen stehen im Sortenfenster und in Nice Plants Menu.

@@ -1,24 +1,3 @@
-Sur le Rim, une récolte, c'est la survie. Crop Domestication transforme chaque champ en un projet de sélection au long cours : faites pousser une culture, récoltez-la, et sa variété devient plus forte — tout comme les plantes sauvages de la même espèce.
-
-[h2]Mise à jour 1.1.0[/h2]
-[list]
-[*]Ajout de la Vitesse de croissance. La résistance au froid et à la chaleur est désormais une seule amélioration Température, et la résistance au mildiou et à la pluie toxique une seule amélioration Résistance environnementale. La première amélioration coûte maintenant 50 points.
-[*]Au niveau 5 de Résistance environnementale, une culture devient totalement immunisée contre le mildiou et la pluie toxique, le mildiou existant est éliminé et elle peut pousser sur un sol pollué. L'amélioration est complète au niveau 5.
-[*]Au niveau 5 de Vitesse de croissance, la récolte ne déracine plus la plante. Au niveau 5 de Sols pauvres, toute culture sauf les arbres peut pousser en culture hydroponique.
-[*]Le rendement augmente maintenant de 20 % par niveau, les quantités fractionnaires étant arrondies à l'unité supérieure avec au moins 1 de plus.
-[*]Le temps de croissance, les températures, le rendement et d'autres valeurs améliorés apparaissent désormais directement dans les informations des plantes et les menus de culture du jeu ; Nice Plants Menu les reprend aussi.
-[*]Les plantes sauvages de la même espèce partagent désormais les améliorations. Voir plus bas pour comprendre pourquoi.
-[/list]
-
-[h3]Corrections de la 1.1.0[/h3]
-[list]
-[*]Après le chargement d'une sauvegarde, les cultures disposant de Température ou de Résistance environnementale reçoivent immédiatement leur protection au lieu de geler ou de mourir de pollution ou de pluie toxique.
-[*]Seul le niveau 5 de Résistance environnementale élimine le mildiou. Un événement de mildiou qui n'infecte aucune plante n'envoie plus de lettre vide.
-[*]Le chargement d'une sauvegarde rappelle désormais les cultures que vous pouvez déjà améliorer, sans répéter le même coût à chaque chargement. Les cultures qui n'ont plus besoin de lumière terminent la Tolérance à l'ombre au niveau 1 au lieu de proposer des niveaux sans effet.
-[*]La betterave, l'aubergine, la châtaigne d'eau et le chou de VPE suivent désormais Température et Résistance environnementale. Les prévisions de froid et la beauté extérieure de Nice Plants Menu tiennent aussi compte des améliorations. Les anciennes informations de semis laissées sur des cartes abandonnées sont nettoyées.
-[*]Un poivron qui mûrit en poivron jaune reste désormais dans la même variété : il continue de rapporter des points de domestication et hérite des niveaux, du rendement, de la repousse et des autres améliorations.
-[/list]
-
 [h2]Comment ça marche[/h2]
 [list]
 [*]Chaque récolte réussie d'une plante que vous avez semée rapporte 1 point de domestication à cette culture, quel que soit le nombre d'objets récoltés.
@@ -30,7 +9,7 @@ Sur le Rim, une récolte, c'est la survie. Crop Domestication transforme chaque 
 [list]
 [*][b]Température[/b] rend une culture résistante au froid comme à la chaleur. Chaque niveau abaisse de 10 °C la température minimale de croissance et la température optimale minimale, et élève de 10 °C la température maximale de croissance et la température optimale maximale. Le semis, la croissance et la chute des feuilles due au gel dépendent de ces valeurs.
 [*][b]Rendement[/b] augmente de 20 % par niveau par rapport au niveau précédent ; les quantités fractionnaires sont arrondies à l'unité supérieure, avec au moins 1 de plus. La récolte finale dépend aussi de la croissance, de la santé de la plante, de la difficulté et de la compétence Agriculture du récolteur.
-[*][b]Vitesse de croissance[/b] réduit de 10 % le temps de croissance actuel par niveau. Au niveau 5, la plante gagne la repousse : la récolte ne l'arrache plus, et elle repousse à partir d'au moins 20 % de croissance pour des récoltes répétées. Une croissance plus rapide ne réduit jamais la durée de vie.
+[*][b]Vitesse de croissance[/b] réduit de 10 % le temps de croissance actuel par niveau. Une croissance plus rapide ne réduit jamais la durée de vie.
 [*][b]Longévité[/b] ajoute 10 % de la durée de vie actuelle par niveau, en ignorant les jours incomplets mais en ajoutant au moins 1 jour. La plante commence à vieillir plus tard.
 [*][b]Tolérance à l'ombre[/b] réduit le besoin en lumière à chaque niveau. Avec assez de lumière, la culture continue de pousser la nuit ; une obscurité prolongée peut encore la tuer. Les cultures qui n'ont plus besoin de lumière (comme le nutrifungus) terminent cette amélioration au niveau 1.
 [*][b]Sols pauvres[/b] réduisent la fertilité minimale requise et atténuent le ralentissement dû à un sol pauvre. Au niveau 5, la culture gagne l'adaptation à la culture hydroponique : toute culture sauf les arbres peut pousser en hydroponie.
@@ -39,11 +18,7 @@ Sur le Rim, une récolte, c'est la survie. Crop Domestication transforme chaque 
 [/list]
 
 [h2]Pourquoi les plantes sauvages de la même espèce deviennent-elles plus fortes ?[/h2]
-Sur le Rim, améliorer une culture ne se résume pas à garder les plus grosses graines. Le génie génétique, les croisements et des générations de sélection y contribuent tous. Chaque niveau de domestication fixe des caractères utiles — tolérance à la chaleur et au froid, meilleur rendement, résistance aux maladies, etc. — dans la lignée héréditaire de la culture.
-
-Mais les clôtures n'arrêtent ni le pollen ni les graines. Le vent, les insectes et les animaux les transportent des plantes cultivées vers leurs parents sauvages de la même espèce ; les plantes cultivées qui s'échappent dans la nature se croisent avec leurs cousines sauvages. Génération après génération, ces caractères s'installent dans la population sauvage. Dans le monde réel, on s'inquiète que les cultures génétiquement modifiées s'hybrident avec des parents sauvages et laissent leurs gènes modifiés se répandre. Sur le Rim, c'est une bonne nouvelle.
-
-Ainsi, lorsque vous améliorez une culture, les plantes sauvages de la même espèce reçoivent les mêmes améliorations : dans le jeu, elles partagent une seule variété. Mais les plantes sauvages en profitent seulement. Elles ne font pas la sélection à votre place et ne rapportent jamais de points de domestication. Seules les cultures que vous semez et récoltez vous-même alimentent la progression de la variété.
+En clair : pour la compatibilité et par simplicité. Le mod modifie directement la définition du cultivar entier. Ainsi, les valeurs améliorées sont lues par les affichages d'information existants du jeu, sans devoir tenir un état par plante qui devient facilement source d'erreurs. Les plantes sauvages de la même espèce utilisent cette même définition de cultivar et deviennent donc plus fortes elles aussi. Seules les cultures que vous semez et récoltez vous-même rapportent des points de domestication.
 
 [h2]Valeurs et compatibilité[/h2]
 Le temps de croissance, les températures, le rendement, les besoins en lumière et en fertilité du sol améliorés apparaissent directement dans les informations des plantes et les menus de culture du jeu. Si vous utilisez Nice Plants Menu, ses estimations de température et de maturité suivent aussi. Les températures optimales sont visibles dans la fenêtre de cultivar et dans Nice Plants Menu.

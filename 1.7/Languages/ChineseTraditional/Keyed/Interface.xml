@@ -7,7 +7,7 @@
   <CD_ViewUpgradesDescription>查看這種作物的馴化進度，並用馴化點讓它變得更強。</CD_ViewUpgradesDescription>
   <CD_WindowTitle>{0}品系</CD_WindowTitle>
   <CD_Progress>馴化進度 {0} / {1}（{2}）</CD_Progress>
-  <CD_ScopeNote>馴化會改變作物的遺傳特性。花粉和種子會把改良性狀帶給同種的野生近親，所以野外的同種作物也會跟著變強；不過只有你親手播種並收穫的作物才會累積馴化點。</CD_ScopeNote>
+  <CD_ScopeNote>為了與遊戲原有的資訊顯示保持相容，模組直接修改整個作物品系。同種的野生作物也會一起變強；馴化點只來自你親手播種並收穫的作物。</CD_ScopeNote>
   <CD_CurrentLevel>{0} {1} 級</CD_CurrentLevel>
   <CD_Upgrade>升級</CD_Upgrade>
   <CD_ConfirmUpgrade>花費 {0} 點馴化點，把{1}提升 1 級？</CD_ConfirmUpgrade>
@@ -50,13 +50,12 @@
   <CD_Stat_BeautyOutdoors>室外美觀度</CD_Stat_BeautyOutdoors>
   <CD_Description_Temperature>讓作物同時更耐寒、更耐熱。每級把最低生長溫度和最低適宜溫度降低 10°C，把最高生長溫度和最高適宜溫度提高 10°C；播種、生長和霜凍落葉都會隨之變化。</CD_Description_Temperature>
   <CD_Description_Yield>每級讓這種作物比上一級多收 20%，零頭按整件算，至少多收 1 件。最終收穫還會受長勢、植株健康、難度和收穫者的種植技能影響。</CD_Description_Yield>
-  <CD_Description_Growth>讓作物長得更快：每級把目前生長時間縮短 10%；達到 {0} 級後獲得宿根——收穫時不再把植株連根拔掉，它會從至少 {1} 的生長進度重新長起來，可以反覆採收。</CD_Description_Growth>
+  <CD_Description_Growth>讓作物長得更快：每級把目前生長時間縮短 10%。</CD_Description_Growth>
   <CD_Description_Lifespan>讓作物活得更久：每級在目前壽命的基礎上增加 10%，不足 1 天的零頭不算，但至少多活 1 天。作物會更晚開始老化，速生帶來的生長加快也不會縮短它。</CD_Description_Lifespan>
   <CD_Description_Shade>讓作物更耐陰：每級降低所需光照，夜間只要光照足夠也能繼續生長；長期太暗仍然會枯死。</CD_Description_Shade>
   <CD_Description_PoorSoil>讓作物不挑地：每級降低最低土壤肥力要求，並減輕貧瘠土壤造成的生長減速；達到 {0} 級後獲得水耕適應，除了樹木，作物還能種進水耕盆。</CD_Description_PoorSoil>
   <CD_Description_Hazard>讓作物更能熬過惡劣環境：在達到 {0} 級之前，每級都會降低感染枯萎病和被毒霧霾殺死的機率；達到 {0} 級後，作物完全不受枯萎病和毒霧霾傷害，已有的枯萎病會被清除，還能在污染土地上生長。</CD_Description_Hazard>
   <CD_Description_Beauty>讓作物更賞心悅目：每級把目前美觀度提高 10%，至少提高 1 點；有獨立室外美觀度的作物也會一併提升。</CD_Description_Beauty>
-  <CD_UnlockedRegrowth>{0}的速生達到 {1} 級，獲得宿根：收穫後不再連根拔掉，植株會從至少 {2} 的生長進度重新長起來。</CD_UnlockedRegrowth>
   <CD_UnlockedHydroponic>{0}的耐貧瘠達到 {1} 級，獲得水耕適應：現在可以種進水耕盆了（樹木除外）。</CD_UnlockedHydroponic>
   <CD_UnlockedHazardImmunity>{0}的環境抗性達到 {1} 級：枯萎病和毒霧霾再也傷不到它，已經染上的枯萎病會被清除，今後還能在污染土地上生長。</CD_UnlockedHazardImmunity>
 </LanguageData>

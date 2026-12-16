@@ -1,24 +1,3 @@
-En el borde del mundo, una cosecha es supervivencia. Crop Domestication convierte cada campo en un proyecto de cría a largo plazo: cultiva una planta, recógela y su variedad se vuelve más fuerte, igual que las plantas silvestres de la misma especie.
-
-[h2]Actualización 1.1.0[/h2]
-[list]
-[*]Se añadió Velocidad de crecimiento. La tolerancia al frío y al calor ahora es una sola mejora, Temperatura, y la resistencia a la plaga agrícola y a la lluvia tóxica, una sola mejora, Resistencia ambiental. La primera mejora cuesta ahora 50 puntos.
-[*]Con Resistencia ambiental en nivel 5, el cultivo es totalmente inmune a la plaga agrícola y a la lluvia tóxica, elimina la plaga agrícola existente y puede crecer en terreno contaminado. La mejora se completa en el nivel 5.
-[*]Con Velocidad de crecimiento en nivel 5, la cosecha ya no arranca la planta. Con Suelo pobre en nivel 5, cualquier cultivo salvo los árboles puede crecer en hidroponía.
-[*]El rendimiento ahora aumenta un 20 % por nivel, redondeando las fracciones hacia arriba y añadiendo como mínimo 1.
-[*]El tiempo de crecimiento, las temperaturas, el rendimiento y otros valores mejorados ahora aparecen directamente en la información de plantas y menús de cultivo del juego; Nice Plants Menu también los recoge.
-[*]Las plantas silvestres de la misma especie ahora comparten las mejoras. Consulta más abajo por qué.
-[/list]
-
-[h3]Correcciones de la 1.1.0[/h3]
-[list]
-[*]Tras cargar una partida, los cultivos con Temperatura o Resistencia ambiental reciben su protección de inmediato, en lugar de congelarse o morir por contaminación o lluvia tóxica.
-[*]Solo Resistencia ambiental en nivel 5 elimina la plaga agrícola. Un evento de plaga agrícola que no infecta nada ya no envía una carta vacía.
-[*]Al cargar una partida se recuerdan los cultivos que ya puedes mejorar, sin repetir el mismo coste en cada carga. Los cultivos que ya no necesitan luz completan la mejora Sombra en el nivel 1 en vez de ofrecer niveles sin efecto.
-[*]La remolacha, la berenjena, la castaña de agua y la col de VPE ahora siguen Temperatura y Resistencia ambiental. El pronóstico de frío y la belleza exterior de Nice Plants Menu también incluyen las mejoras. Se limpian los registros de siembra que quedaban en mapas abandonados.
-[*]Un pimiento que madura como pimiento amarillo ahora sigue en la misma variedad: sigue ganando puntos de domesticación y hereda niveles, rendimiento, rebrote y otras mejoras.
-[/list]
-
 [h2]Cómo funciona[/h2]
 [list]
 [*]Cada cosecha exitosa de una planta que sembraste da 1 punto de domesticación a ese cultivo, sin importar cuántas unidades produzca la cosecha.
@@ -30,7 +9,7 @@ En el borde del mundo, una cosecha es supervivencia. Crop Domestication conviert
 [list]
 [*][b]Temperatura[/b] hace que un cultivo resista tanto el frío como el calor. Cada nivel baja 10 °C la temperatura mínima de crecimiento y la temperatura óptima mínima, y sube 10 °C la temperatura máxima de crecimiento y la temperatura óptima máxima. La siembra, el crecimiento y la pérdida de hojas por escarcha siguen estos valores.
 [*][b]Rendimiento[/b] aumenta un 20 % por nivel respecto al anterior; las fracciones se redondean hacia arriba y se añade como mínimo 1. La cosecha final también depende del crecimiento, la salud de la planta, la dificultad y la habilidad Agricultura de quien cosecha.
-[*][b]Crecimiento[/b] reduce el tiempo de crecimiento actual un 10 % por nivel. En el nivel 5 obtiene rebrote: la cosecha ya no arranca la planta y vuelve a crecer desde al menos 20 % de crecimiento para cosechas repetidas. Un crecimiento más rápido nunca acorta la vida útil.
+[*][b]Crecimiento[/b] reduce el tiempo de crecimiento actual un 10 % por nivel. Un crecimiento más rápido nunca acorta la vida útil.
 [*][b]Longevidad[/b] añade un 10 % de la vida útil actual por nivel, ignorando los días incompletos pero sumando al menos 1 día. La planta empieza a envejecer más tarde.
 [*][b]Sombra[/b] reduce la necesidad de luz por nivel. Con luz suficiente, el cultivo sigue creciendo de noche; la oscuridad prolongada aún puede matarlo. Los cultivos que ya no necesitan luz (como el nutrifungus) completan esta mejora en el nivel 1.
 [*][b]Suelo pobre[/b] reduce la fertilidad mínima requerida y suaviza la ralentización por suelo pobre. En el nivel 5 obtiene adaptación a la hidroponía: cualquier cultivo salvo los árboles puede crecer en hidroponía.
@@ -39,11 +18,7 @@ En el borde del mundo, una cosecha es supervivencia. Crop Domestication conviert
 [/list]
 
 [h2]¿Por qué las plantas silvestres de la misma especie se vuelven más fuertes?[/h2]
-En el borde del mundo, mejorar un cultivo es más que guardar las semillas más grandes. La edición genética, el cruce y generaciones de selección forman parte del proceso. Cada nivel de domesticación fija rasgos útiles —tolerancia al calor y al frío, más rendimiento, resistencia a enfermedades, etcétera— en la línea hereditaria del cultivo.
-
-Pero las cercas no contienen el polen ni las semillas. El viento, los insectos y los animales los llevan de las plantas cultivadas a sus parientes silvestres de la misma especie; las plantas cultivadas que escapan a la naturaleza se cruzan con sus primos silvestres. Generación tras generación, esos rasgos se filtran en la población silvestre. En el mundo real preocupa que los cultivos modificados genéticamente se crucen con parientes silvestres y propaguen genes modificados. En el borde del mundo, eso es una buena noticia.
-
-Por eso, cuando mejoras un cultivo, las plantas silvestres de la misma especie reciben las mismas mejoras: en el juego comparten una sola variedad. Pero las plantas silvestres solo se benefician de rebote. No crían por ti ni aportan nunca puntos de domesticación. Solo llenan el progreso de la variedad los cultivos que tú mismo siembras y cosechas.
+En pocas palabras: por compatibilidad y comodidad. El mod modifica directamente la definición del cultivar completo. Así, los valores mejorados los leen las propias pantallas de información del juego, sin tener que mantener un estado por planta que es fácil que falle. Las plantas silvestres de la misma especie usan esa misma definición de cultivar, por eso también mejoran. Solo los cultivos que siembras y cosechas tú mismo otorgan puntos de domesticación.
 
 [h2]Valores y compatibilidad[/h2]
 El tiempo de crecimiento, las temperaturas, el rendimiento, la luz necesaria y la fertilidad del suelo mejorados aparecen directamente en la información de plantas y menús de cultivo del juego. Si usas Nice Plants Menu, sus estimaciones de temperatura y madurez también lo hacen. Las temperaturas óptimas se ven en la ventana de variedad y en Nice Plants Menu.

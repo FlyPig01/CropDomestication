@@ -1,24 +1,3 @@
-Rim'in sınırlarında bir hasat, hayatta kalmaktır. Crop Domestication her tarlayı uzun soluklu bir ıslah projesine dönüştürür: bir bitki yetiştir, hasat et; çeşidi güçlensin — aynı türün yabani bitkileri de güçlenir.
-
-[h2]1.1.0 güncellemesi[/h2]
-[list]
-[*]Büyüme Hızı eklendi. Soğuğa ve sıcağa dayanıklılık artık tek bir Sıcaklık geliştirmesi, ekin hastalığına ve toksik serpintiye dayanıklılık ise tek bir Çevresel direnç geliştirmesidir. İlk geliştirme artık 50 puan.
-[*]Çevresel direnç 5. seviyede bitki ekin hastalığına ve toksik serpintiye tamamen bağışık olur, mevcut ekin hastalığı temizlenir ve kirlenmiş toprakta büyüyebilir. Geliştirme 5. seviyede tamamlanır.
-[*]Büyüme Hızı 5. seviyede hasat artık bitkiyi sökmez. Verimsiz toprak 5. seviyede ağaçlar dışındaki her bitki hidroponikte yetiştirilebilir.
-[*]Verim artık her seviyede %20 artar; kesirli miktarlar yukarı yuvarlanır ve en az 1 eklenir.
-[*]Geliştirilmiş büyüme süresi, sıcaklıklar, verim ve diğer değerler artık doğrudan oyunun bitki bilgilerinde ve ekim menülerinde görünür; Nice Plants Menu de bunları alır.
-[*]Aynı türün yabani bitkileri artık aynı geliştirmeleri paylaşır. Nedenini aşağıda görebilirsiniz.
-[/list]
-
-[h3]1.1.0 düzeltmeleri[/h3]
-[list]
-[*]Bir kaydı yükledikten sonra Sıcaklık veya Çevresel direnç geliştirmesi olan bitkiler korumalarını anında alır; donmaz veya kirlilik ya da toksik serpinti yüzünden ölmez.
-[*]Ekin hastalığını yalnızca Çevresel direncin 5. seviyeye ulaşması temizler. Hiçbir bitkiyi enfekte etmeyen ekin hastalığı olayı artık boş bir mektup göndermez.
-[*]Kayıt yüklenirken zaten geliştirebileceğiniz bitkiler hatırlatılır; aynı maliyet her yüklemede tekrar bildirilmez. Artık ışığa ihtiyaç duymayan bitkiler Gölge geliştirmesini 1. seviyede tamamlar ve etkisiz seviyeler sunmaz.
-[*]VPE'nin pancarı, patlıcanı, su kestanesi ve lahanası artık Sıcaklık ve Çevresel dirence uyar. Nice Plants Menu'nün soğuk tahmini ve dış güzelliği de geliştirmeleri hesaba katar. Terk edilen haritalardan kalan eski ekim kayıtları temizlenir.
-[*]Olgunlaşınca sarı bibere dönüşen biber artık aynı çeşitte kalır: evcilleştirme puanı kazanmayı sürdürür ve seviyeleri, verimi, yeniden büyümeyi ve diğer geliştirmeleri devralır.
-[/list]
-
 [h2]Nasıl çalışır[/h2]
 [list]
 [*]Kendi ektiğiniz bir bitkinin başarılı her hasadı o bitkiye 1 evcilleştirme puanı kazandırır; hasadın kaç ürün verdiği önemli değildir.
@@ -30,7 +9,7 @@ Rim'in sınırlarında bir hasat, hayatta kalmaktır. Crop Domestication her tar
 [list]
 [*][b]Sıcaklık[/b] bitkiyi hem soğuğa hem sıcağa dayanıklı yapar. Her seviye minimum büyüme sıcaklığını ve minimum ideal sıcaklığı 10°C düşürür, maksimum büyüme sıcaklığını ve maksimum ideal sıcaklığı 10°C yükseltir. Ekim, büyüme ve donda yaprak kaybı bu değerlere uyar.
 [*][b]Verim[/b] önceki seviyeye göre %20 artar; kesirli miktarlar yukarı yuvarlanır ve en az 1 eklenir. Son hasat ayrıca büyümeye, bitki sağlığına, zorluğa ve toplayıcının Tarım becerisine bağlıdır.
-[*][b]Büyüme[/b] mevcut büyüme süresini her seviyede %10 kısaltır. 5. seviyede yeniden büyüme kazanır: hasat bitkiyi sökmez ve bitki en az %20 büyümeden yeniden büyür; tekrar tekrar hasat edilebilir. Daha hızlı büyüme ömrü asla kısaltmaz.
+[*][b]Büyüme[/b] mevcut büyüme süresini her seviyede %10 kısaltır. Daha hızlı büyüme ömrü asla kısaltmaz.
 [*][b]Uzun ömür[/b] her seviyede mevcut ömrün %10'unu ekler; tamamlanmamış günler sayılmaz ama en az 1 gün eklenir. Bitki daha geç yaşlanmaya başlar.
 [*][b]Gölge[/b] her seviyede gereken ışığı azaltır. Yeterli ışıkla bitki gece de büyümeye devam eder; uzun süren karanlık onu hâlâ öldürebilir. Işığa artık ihtiyaç duymayan bitkiler (ör. nutrifungus) bu geliştirmeyi 1. seviyede tamamlar.
 [*][b]Verimsiz toprak[/b] gereken en düşük toprak verimliliğini azaltır ve verimsiz toprakta büyüme yavaşlamasını hafifletir. 5. seviyede hidroponik uyum kazanır: ağaçlar dışındaki her bitki hidroponikte yetiştirilebilir.
@@ -39,11 +18,7 @@ Rim'in sınırlarında bir hasat, hayatta kalmaktır. Crop Domestication her tar
 [/list]
 
 [h2]Aynı türün yabani bitkileri neden güçlenir?[/h2]
-Rim'in sınırlarında bir bitkiyi geliştirmek, yalnızca en büyük tohumları saklamak değildir. Gen düzenleme, melezleme ve nesiller boyu seleksiyon bu işin parçalarıdır. Her evcilleştirme seviyesi; sıcağa ve soğuğa dayanıklılık, daha yüksek verim, hastalığa direnç gibi faydalı özellikleri bitkinin kalıtım hattına yerleştirir.
-
-Ama çitler poleni ve tohumları alıkoyamaz. Rüzgâr, böcekler ve hayvanlar bunları kültür bitkilerinden aynı türün yabani akrabalarına taşır; doğaya kaçan kültür bitkileri de yabani kuzenleriyle melezlenir. Bu özellikler nesiller boyunca yabani popülasyona karışır. Gerçek dünyada insanlar genetiği değiştirilmiş bitkilerin yabani akrabalarla melezlenip değiştirilmiş genleri yaymasından endişe eder. Rim'in sınırlarında bu iyi bir haberdir.
-
-Bu yüzden bir bitkiyi geliştirdiğinizde aynı türün yabani bitkileri de aynı geliştirmeleri alır: oyunda tek bir çeşidi paylaşırlar. Ancak yabani bitkiler yalnızca yan gelir. Sizin yerinize ıslah yapmazlar ve asla evcilleştirme puanı eklemezler. Çeşidin ilerlemesini yalnızca kendi ektiğiniz ve hasat ettiğiniz bitkiler doldurur.
+Kısacası: uyumluluk ve kolaylık için. Mod, bütün kültivar tanımını doğrudan değiştirir. Böylece yükseltilmiş değerleri oyunun kendi bilgi ekranları okur; her bitki için ayrı durum tutup bilgilerin hatalı görünmesiyle uğraşmayız. Aynı türün yabani bitkileri de aynı kültivar tanımını kullandığından onlar da güçlenir. Evcilleştirme puanı yine yalnızca kendi ektiğin ve hasat ettiğin bitkilerden kazanılır.
 
 [h2]Değerler ve uyumluluk[/h2]
 Geliştirilmiş büyüme süresi, sıcaklıklar, verim, ışık ihtiyacı ve toprak verimliliği gereksinimleri doğrudan oyunun bitki bilgilerinde ve ekim menülerinde görünür. Nice Plants Menu kullanıyorsanız sıcaklık ve olgunlaşma tahminleri de buna uyar. İdeal sıcaklıklar Çeşit penceresinde ve Nice Plants Menu'de görülebilir.

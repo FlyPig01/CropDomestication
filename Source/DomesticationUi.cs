@@ -164,7 +164,7 @@ internal sealed class CropUpgradeWindow : Window
             anchor: TextAnchor.UpperLeft);
 
         ComparisonRow[] metrics = ComparisonRows(kind);
-        const float rowHeight = 38f;
+        const float rowHeight = 42f;
         Rect comparison = new(area.x, area.y + 147f, area.width, rowHeight * (1 + metrics.Length));
         DrawComparison(comparison, metrics, level, next, complete);
 
@@ -198,7 +198,7 @@ internal sealed class CropUpgradeWindow : Window
         for (int i = 0; i < metrics.Length; i++)
         {
             Rect name = new(table.x, table.y + (i + 1) * rowHeight, labelWidth - 7f, rowHeight);
-            Label(name, metrics[i].Label, MutedColor);
+            Label(name, metrics[i].Label, MutedColor, GameFont.Tiny);
         }
 
         DrawColumn(new Rect(x, table.y, columnWidth - 5f, table.height), rowHeight, "CD_BaseColumn".Translate(),
@@ -223,7 +223,7 @@ internal sealed class CropUpgradeWindow : Window
             float y = column.y + (i + 1) * rowHeight;
             Widgets.DrawBoxSolid(new Rect(column.x, y, column.width, 1f), DividerColor);
             Label(new Rect(column.x + 4f, y, column.width - 8f, rowHeight), metrics[i].Value(level), ink,
-                anchor: TextAnchor.MiddleCenter);
+                GameFont.Tiny, TextAnchor.MiddleCenter);
         }
     }
 
@@ -250,10 +250,10 @@ internal sealed class CropUpgradeWindow : Window
         {
             UpgradeKind.Temperature =>
             [
-                new("CD_StatMinTemp".Translate(), level => UpgradeEffects.MinTemperature(baseline.MinGrowthTemperature, level).ToStringTemperature()),
-                new("CD_StatMinOptimalTemp".Translate(), level => UpgradeEffects.MinOptimalTemperature(baseline.MinOptimalGrowthTemperature, level).ToStringTemperature()),
-                new("CD_StatMaxOptimalTemp".Translate(), level => UpgradeEffects.MaxOptimalTemperature(baseline.MaxOptimalGrowthTemperature, level).ToStringTemperature()),
-                new("CD_StatMaxTemp".Translate(), level => UpgradeEffects.MaxTemperature(baseline.MaxGrowthTemperature, level).ToStringTemperature())
+                new("CD_StatMinTemp".Translate(), level => VpeCompatibility.PreviewMinTemperature(baseline, level).ToStringTemperature()),
+                new("CD_StatMinOptimalTemp".Translate(), level => VpeCompatibility.PreviewMinOptimalTemperature(baseline, level).ToStringTemperature()),
+                new("CD_StatMaxOptimalTemp".Translate(), level => VpeCompatibility.PreviewMaxOptimalTemperature(baseline, level).ToStringTemperature()),
+                new("CD_StatMaxTemp".Translate(), level => VpeCompatibility.PreviewMaxTemperature(baseline, level).ToStringTemperature())
             ],
             UpgradeKind.Yield =>
             [
@@ -358,8 +358,6 @@ internal static class DomesticationUi
         DomesticationTuningDef tuning = UpgradeEffects.Tuning;
         return kind switch
         {
-            UpgradeKind.Growth => (string)"CD_Description_Growth".Translate(tuning.regrowthUnlockLevel,
-                tuning.regrowthFraction.ToStringPercent()),
             UpgradeKind.PoorSoil => (string)"CD_Description_PoorSoil".Translate(tuning.hydroponicUnlockLevel),
             UpgradeKind.Hazard => (string)"CD_Description_Hazard".Translate(tuning.hazardImmunityLevel),
             _ => (string)("CD_Description_" + kind).Translate()

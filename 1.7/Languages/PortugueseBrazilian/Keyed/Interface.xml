@@ -7,7 +7,7 @@
   <CD_ViewUpgradesDescription>Veja o progresso de domesticação desta cultura e gaste pontos para deixá-la mais forte.</CD_ViewUpgradesDescription>
   <CD_WindowTitle>Variedade de {0}</CD_WindowTitle>
   <CD_Progress>Progresso de domesticação: {0} / {1} ({2})</CD_Progress>
-  <CD_ScopeNote>A domesticação altera os traços hereditários de uma cultura. O pólen e as sementes transmitem esses traços aos parentes silvestres, por isso a mesma espécie também fica mais forte na natureza. Só rendem pontos de domesticação as culturas que você mesmo semeia e colhe.</CD_ScopeNote>
+  <CD_ScopeNote>O mod altera diretamente o cultivar inteiro, para que as telas de informação do jogo continuem batendo e as plantas silvestres da mesma espécie também recebam as melhorias. Só rendem pontos de domesticação as culturas que você mesmo semeia e colhe.</CD_ScopeNote>
   <CD_CurrentLevel>{0}: nível {1}</CD_CurrentLevel>
   <CD_Upgrade>Melhorar</CD_Upgrade>
   <CD_ConfirmUpgrade>Gastar {0} pontos de domesticação para aumentar {1} em 1 nível?</CD_ConfirmUpgrade>
@@ -50,13 +50,12 @@
   <CD_Stat_BeautyOutdoors>Beleza externa</CD_Stat_BeautyOutdoors>
   <CD_Description_Temperature>Torna uma cultura resistente tanto ao frio quanto ao calor. Cada nível reduz em 10 °C a temperatura mínima de crescimento e a temperatura mínima ideal e aumenta em 10 °C a temperatura máxima de crescimento e a temperatura máxima ideal. O plantio, o crescimento e a perda de folhas pelo frio seguem esses valores.</CD_Description_Temperature>
   <CD_Description_Yield>Cada nível aumenta o rendimento da cultura em 20% em relação ao nível anterior; frações de unidade são arredondadas para cima, com pelo menos 1 a mais. A colheita final também depende do crescimento, da saúde da planta, da dificuldade e da habilidade Cultivo de quem colhe.</CD_Description_Yield>
-  <CD_Description_Growth>Faz a cultura crescer mais rápido: cada nível encurta o tempo de crescimento atual em 10%. No nível {0}, a planta ganha rebrota: a colheita não a arranca mais do solo e ela volta a crescer a partir de pelo menos {1} de crescimento, permitindo colheitas repetidas.</CD_Description_Growth>
+  <CD_Description_Growth>Faz a cultura crescer mais rápido: cada nível encurta o tempo de crescimento atual em 10%.</CD_Description_Growth>
   <CD_Description_Lifespan>Prolonga a vida da cultura: cada nível adiciona 10% à vida útil atual, ignorando dias incompletos mas acrescentando pelo menos 1 dia. A planta começa a envelhecer mais tarde, e um crescimento mais rápido nunca encurta essa vida útil.</CD_Description_Lifespan>
   <CD_Description_Shade>Torna a cultura mais tolerante à sombra: cada nível reduz sua necessidade de luz. Com luz suficiente, continua crescendo à noite; escuridão prolongada ainda pode matá-la.</CD_Description_Shade>
   <CD_Description_PoorSoil>Torna a cultura menos exigente com o solo: cada nível reduz a fertilidade mínima exigida e suaviza a redução de crescimento em solo pobre. No nível {0}, ganha adaptação à hidroponia, então qualquer cultura exceto árvores também pode crescer em hidroponia.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Ajuda a cultura a suportar condições severas: antes do nível {0}, cada nível reduz a chance de pegar praga das plantações e de morrer por chuva tóxica. No nível {0}, a cultura fica imune às duas coisas, a praga das plantações existente é removida e ela pode crescer em solo poluído.</CD_Description_Hazard>
   <CD_Description_Beauty>Deixa a cultura mais agradável de se olhar: cada nível aumenta a beleza atual em 10%, com pelo menos 1 ponto a mais. Culturas com uma beleza externa separada também melhoram.</CD_Description_Beauty>
-  <CD_UnlockedRegrowth>{0} alcançou o nível {1} de velocidade de crescimento e ganhou rebrota: a colheita já não arranca a planta do solo e ela volta a crescer a partir de pelo menos {2} de crescimento.</CD_UnlockedRegrowth>
   <CD_UnlockedHydroponic>{0} alcançou o nível {1} de tolerância a solo pobre e ganhou adaptação à hidroponia: agora pode crescer em hidroponia (exceto árvores).</CD_UnlockedHydroponic>
   <CD_UnlockedHazardImmunity>{0} alcançou o nível {1} de resistência ambiental: praga das plantações e chuva tóxica não podem mais feri-la, a praga das plantações existente é removida e ela pode crescer em solo poluído.</CD_UnlockedHazardImmunity>
 </LanguageData>

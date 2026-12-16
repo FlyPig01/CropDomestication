@@ -7,7 +7,7 @@
   <CD_ViewUpgradesDescription>查看这种作物的驯化进度，并用驯化点让它变得更强。</CD_ViewUpgradesDescription>
   <CD_WindowTitle>{0}品系</CD_WindowTitle>
   <CD_Progress>驯化进度 {0} / {1}（{2}）</CD_Progress>
-  <CD_ScopeNote>驯化会改变作物的遗传特性。花粉和种子会把改良性状带给同种的野生近亲，所以野外的同种作物也会跟着变强；不过只有你亲手播种并收获的作物才会积累驯化点。</CD_ScopeNote>
+  <CD_ScopeNote>为了与游戏原有的信息显示保持兼容，模组直接修改整个作物品系。同种的野生作物也会一起变强；驯化点只来自你亲手播种并收获的作物。</CD_ScopeNote>
   <CD_CurrentLevel>{0} {1} 级</CD_CurrentLevel>
   <CD_Upgrade>升级</CD_Upgrade>
   <CD_ConfirmUpgrade>花费 {0} 点驯化点，把{1}提升 1 级？</CD_ConfirmUpgrade>
@@ -50,13 +50,12 @@
   <CD_Stat_BeautyOutdoors>室外美观度</CD_Stat_BeautyOutdoors>
   <CD_Description_Temperature>让作物同时更耐寒、更耐热。每级把最低生长温度和最低适宜温度降低 10°C，把最高生长温度和最高适宜温度提高 10°C；播种、生长和霜冻落叶都会随之变化。</CD_Description_Temperature>
   <CD_Description_Yield>每级让这种作物比上一级多收 20%，零头按整件算，至少多收 1 件。最终收成还会受长势、植株健康、难度和收获者的种植技能影响。</CD_Description_Yield>
-  <CD_Description_Growth>让作物长得更快：每级把当前生长时间缩短 10%；达到 {0} 级后获得宿根——收获时不再把植株连根拔掉，它会从至少 {1} 的生长进度重新长起来，可以反复采收。</CD_Description_Growth>
+  <CD_Description_Growth>让作物长得更快：每级把当前生长时间缩短 10%。</CD_Description_Growth>
   <CD_Description_Lifespan>让作物活得更久：每级在当前寿命的基础上增加 10%，不足 1 天的零头不算，但至少多活 1 天。作物会更晚开始衰老，速生带来的生长加快也不会缩短它。</CD_Description_Lifespan>
   <CD_Description_Shade>让作物更耐阴：每级降低所需光照，夜间只要光照足够也能继续生长；长期太暗仍然会枯死。</CD_Description_Shade>
   <CD_Description_PoorSoil>让作物不挑地：每级降低最低土壤肥力要求，并减轻贫瘠土壤造成的生长减速；达到 {0} 级后获得水培适应，除了树木，作物还能种进水培盆。</CD_Description_PoorSoil>
   <CD_Description_Hazard>让作物更能熬过恶劣环境：在达到 {0} 级之前，每级都会降低感染枯萎病和被有毒尘埃杀死的概率；达到 {0} 级后，作物完全不受枯萎病和有毒尘埃伤害，已有的枯萎病会被清除，还能在污染土地上生长。</CD_Description_Hazard>
   <CD_Description_Beauty>让作物更赏心悦目：每级把当前美观度提高 10%，至少提高 1 点；有独立室外美观度的作物也会一并提升。</CD_Description_Beauty>
-  <CD_UnlockedRegrowth>{0}的速生达到 {1} 级，获得宿根：收获后不再连根拔掉，植株会从至少 {2} 的生长进度重新长起来。</CD_UnlockedRegrowth>
   <CD_UnlockedHydroponic>{0}的耐贫瘠达到 {1} 级，获得水培适应：现在可以种进水培盆了（树木除外）。</CD_UnlockedHydroponic>
   <CD_UnlockedHazardImmunity>{0}的环境抗性达到 {1} 级：枯萎病和有毒尘埃再也伤不到它，已经染上的枯萎病会被清除，今后还能在污染土地上生长。</CD_UnlockedHazardImmunity>
 </LanguageData>

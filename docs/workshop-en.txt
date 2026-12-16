@@ -1,24 +1,3 @@
-On the rim, a harvest is survival. Crop Domestication turns every field into a long-running breeding project: grow a crop, harvest it, and its cultivar grows stronger — and so do the wild plants of the same species.
-
-[h2]1.1.0 update[/h2]
-[list]
-[*]Added Growth Speed. Cold and heat tolerance are now one Temperature Tolerance upgrade, and blight and toxic fallout resistance are now one Hazard Resistance upgrade. The first upgrade now costs 50 points.
-[*]At Hazard Resistance level 5, a crop becomes fully immune to blight and toxic fallout, clears existing blight, and can grow on polluted terrain. The upgrade is complete at level 5.
-[*]At Growth Speed level 5, harvesting no longer pulls the plant out. At Poor Soil Tolerance level 5, any crop except trees can be grown in hydroponics.
-[*]Yield now improves by 20% per level, with partial items rounded up to at least 1.
-[*]Upgraded growth time, temperatures, yield, and other values now appear directly in the game's plant info and growing menus; Nice Plants Menu picks them up too.
-[*]Wild crops of the same species now share the improvements. See the section below for why.
-[/list]
-
-[h3]1.1.0 fixes[/h3]
-[list]
-[*]After loading a save, crops with Temperature Tolerance or Hazard Resistance receive their protection immediately, instead of freezing or dying from pollution or toxic fallout.
-[*]Only Hazard Resistance reaching level 5 clears blight. A blight incident that infects nothing no longer sends an empty letter.
-[*]Loading a save now reminds you about crops you can already afford to upgrade, without repeating the same cost on every load. Crops that already need no light finish Shade Tolerance at level 1 instead of offering further levels with no effect.
-[*]VPE beet, eggplant, water chestnut, and cabbage now follow Temperature Tolerance and Hazard Resistance. Nice Plants Menu's cold forecast and outdoor beauty also include the upgrades. Sow records left behind by abandoned maps are cleaned up.
-[*]A bell pepper that matures into a yellow bell pepper now stays in the same cultivar: it keeps earning domestication points and inherits levels, yield, regrowth, and other upgrades.
-[/list]
-
 [h2]How it works[/h2]
 [list]
 [*]Every successful harvest of a player-sown plant earns 1 domestication point for that crop, no matter how many items the harvest yields.
@@ -30,7 +9,7 @@ On the rim, a harvest is survival. Crop Domestication turns every field into a l
 [list]
 [*][b]Temperature Tolerance[/b] makes a crop both cold-hardy and heat-tolerant. Each level lowers minimum growth and optimal temperatures by 10°C and raises maximum growth and optimal temperatures by 10°C. Sowing, growth, and frost leaf loss all follow these values.
 [*][b]Yield[/b] makes the crop yield 20% more than the previous level, with partial items rounded up to at least 1. The final harvest still depends on growth, plant health, difficulty, and the harvester's Plants skill.
-[*][b]Growth Speed[/b] shortens the current growth time by 10% per level. At level 5 it gains regrowth: harvesting no longer pulls the plant out, and it regrows from at least 20% growth for repeated harvests. Faster growth never shortens lifespan.
+[*][b]Growth Speed[/b] shortens the current growth time by 10% per level. Faster growth never shortens lifespan.
 [*][b]Longevity[/b] adds 10% of the current lifespan per level, ignoring partial days but adding at least 1 day. The plant starts to age later.
 [*][b]Shade Tolerance[/b] lowers the light requirement each level. With enough light, a crop keeps growing at night; prolonged darkness can still kill it. Crops that already need no light (such as nutrifungus) finish this upgrade at level 1.
 [*][b]Poor Soil Tolerance[/b] lowers the minimum soil fertility requirement and reduces the slowdown from poor soil. At level 5 it gains hydroponic adaptation: any crop except trees can be grown in hydroponics.
@@ -39,11 +18,7 @@ On the rim, a harvest is survival. Crop Domestication turns every field into a l
 [/list]
 
 [h2]Why do wild crops of the same species get stronger?[/h2]
-On the rim, improving a crop means more than saving the biggest seeds. Gene-editing, crossbreeding, and generations of selection all play a part. Each domestication level fixes useful traits — heat and cold tolerance, higher yield, disease resistance, and so on — into the crop's hereditary line.
-
-But fences cannot hold pollen and seed. Wind, insects, and animals carry them from cultivated plants to wild relatives of the same species; cultivated plants that escape into the wild cross with their wild cousins. Generation after generation, those traits work their way into the wild population. In the real world, people worry that genetically modified crops might cross with wild relatives and let modified genes spread. On the rim, that is good news.
-
-So when you upgrade one crop, wild plants of the same species receive the same improvements: in game, they share a single cultivar. The wild plants are only hitching a ride, though. They do not do the breeding for you and never add domestication points. Only crops you sow and harvest yourself fill the cultivar's progress.
+Put simply, it is for compatibility and convenience. The mod modifies the whole crop cultivar definition directly, so upgraded values are read by the game's existing info displays instead of being maintained per plant in a way that is easy to get wrong. Wild plants of the same species use that same cultivar definition, so they improve too. Only crops you sow and harvest earn domestication points.
 
 [h2]Values and compatibility[/h2]
 Upgraded growth time, temperatures, yield, light requirement, and soil fertility requirement show up directly in the game's plant info and growing menus. If you use Nice Plants Menu, its temperature and maturity estimates follow along too. Optimal temperatures can be seen in the cultivar window and in Nice Plants Menu.

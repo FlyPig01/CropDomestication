@@ -3,7 +3,6 @@
 
 using System.Collections.Generic;
 using RimWorld;
-using UnityEngine;
 using Verse;
 
 namespace CropDomestication;
@@ -225,14 +224,7 @@ internal static class CropDefinitionState
         plant.growOptimalGlow = UpgradeEffects.OptimalGlow(baseline.GrowOptimalGlow, shadeLevel);
         plant.fertilityMin = UpgradeEffects.MinimumFertility(baseline.FertilityMin, poorSoilLevel);
 
-        if (tuning.regrowthUnlockLevel > 0 && growthLevel >= tuning.regrowthUnlockLevel)
-        {
-            plant.harvestAfterGrowth = Mathf.Max(baseline.HarvestAfterGrowth, tuning.regrowthFraction);
-        }
-        else
-        {
-            plant.harvestAfterGrowth = baseline.HarvestAfterGrowth;
-        }
+        plant.harvestAfterGrowth = baseline.HarvestAfterGrowth;
 
         List<string> sowTags = baseline.SowTags != null
             ? new List<string>(baseline.SowTags)

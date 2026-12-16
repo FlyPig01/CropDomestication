@@ -7,7 +7,7 @@
   <CD_ViewUpgradesDescription>Voir la progression de la domestication de cette culture et dépenser des points pour la renforcer.</CD_ViewUpgradesDescription>
   <CD_WindowTitle>Cultivar : {0}</CD_WindowTitle>
   <CD_Progress>Progression de la domestication : {0} / {1} ({2})</CD_Progress>
-  <CD_ScopeNote>La domestication modifie les caractères héréditaires d'une culture. Le pollen et les graines transmettent ces caractères aux parents sauvages, si bien que la même espèce se renforce aussi dans la nature. Seules les cultures que vous semez et récoltez vous-même rapportent des points de domestication.</CD_ScopeNote>
+  <CD_ScopeNote>Le mod modifie directement le cultivar entier, afin de rester compatible avec les affichages d'information du jeu et que les plantes sauvages de la même espèce bénéficient aussi des améliorations. Seules les cultures que vous semez et récoltez vous-même rapportent des points de domestication.</CD_ScopeNote>
   <CD_CurrentLevel>{0} : niveau {1}</CD_CurrentLevel>
   <CD_Upgrade>Améliorer</CD_Upgrade>
   <CD_ConfirmUpgrade>Dépenser {0} points de domestication pour augmenter {1} de 1 niveau ?</CD_ConfirmUpgrade>
@@ -50,13 +50,12 @@
   <CD_Stat_BeautyOutdoors>Beauté extérieure</CD_Stat_BeautyOutdoors>
   <CD_Description_Temperature>Rend une culture résistante au froid comme à la chaleur. Chaque niveau abaisse de 10 °C la température minimale de croissance et la température optimale minimale, et augmente de 10 °C la température maximale de croissance et la température optimale maximale. Le semis, la croissance et la perte de feuilles causée par le gel suivent ces valeurs.</CD_Description_Temperature>
   <CD_Description_Yield>Chaque niveau augmente le rendement de la culture de 20 % par rapport au niveau précédent ; les quantités fractionnaires sont arrondies à l'unité supérieure, avec au moins 1 de plus. La récolte finale dépend aussi de la croissance, de la santé de la plante, de la difficulté et de la compétence Agriculture du récolteur.</CD_Description_Yield>
-  <CD_Description_Growth>Accélère la croissance de la culture : chaque niveau raccourcit le temps de croissance actuel de 10 %. Au niveau {0}, elle gagne la capacité de repousser : la récolte ne déracine plus la plante, qui repousse à partir d'au moins {1} de croissance, permettant des récoltes répétées.</CD_Description_Growth>
+  <CD_Description_Growth>Accélère la croissance de la culture : chaque niveau raccourcit le temps de croissance actuel de 10 %.</CD_Description_Growth>
   <CD_Description_Lifespan>Prolonge la vie de la culture : chaque niveau ajoute 10 % de la durée de vie actuelle, en ignorant les jours incomplets mais en ajoutant au moins 1 jour. La plante commence à vieillir plus tard, et une croissance plus rapide ne raccourcit pas cette durée de vie.</CD_Description_Lifespan>
   <CD_Description_Shade>Rend la culture plus tolérante à l'ombre : chaque niveau réduit son besoin en lumière. Avec assez de lumière, elle continue de pousser la nuit ; une obscurité prolongée peut encore la tuer.</CD_Description_Shade>
   <CD_Description_PoorSoil>Rend la culture moins exigeante sur le sol : chaque niveau réduit la fertilité minimale requise et atténue le ralentissement dû à un sol pauvre. Au niveau {0}, elle s'adapte à la culture hydroponique : toute culture, sauf les arbres, peut alors aussi pousser en hydroponie.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Aide la culture à supporter des conditions difficiles : avant le niveau {0}, chaque niveau réduit le risque d'attraper le mildiou et de mourir d'une pluie toxique. Au niveau {0}, la culture est immunisée contre les deux, le mildiou existant est éliminé et elle pousse sur un sol pollué.</CD_Description_Hazard>
   <CD_Description_Beauty>Rend la culture plus agréable à regarder : chaque niveau augmente la beauté actuelle de 10 %, avec au moins 1 point supplémentaire. Les cultures ayant une beauté extérieure distincte s'améliorent aussi.</CD_Description_Beauty>
-  <CD_UnlockedRegrowth>{0} a atteint le niveau {1} de vitesse de croissance et gagné la capacité de repousser : la récolte ne déracine plus la plante, qui repousse à partir d'au moins {2} de croissance.</CD_UnlockedRegrowth>
   <CD_UnlockedHydroponic>{0} a atteint le niveau {1} de tolérance aux sols pauvres et gagné l'adaptation à la culture hydroponique : elle peut maintenant pousser en hydroponie (arbres exclus).</CD_UnlockedHydroponic>
   <CD_UnlockedHazardImmunity>{0} a atteint le niveau {1} de résistance environnementale : le mildiou et la pluie toxique ne peuvent plus la blesser, le mildiou existant est éliminé et elle peut pousser sur un sol pollué.</CD_UnlockedHazardImmunity>
 </LanguageData>

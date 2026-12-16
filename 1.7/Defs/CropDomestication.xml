@@ -14,8 +14,6 @@
     <fertilityLossFactorPerLevel>0.75</fertilityLossFactorPerLevel>
     <hazardRiskFactorPerLevel>0.75</hazardRiskFactorPerLevel>
     <hazardImmunityLevel>5</hazardImmunityLevel>
-    <regrowthUnlockLevel>5</regrowthUnlockLevel>
-    <regrowthFraction>0.20</regrowthFraction>
     <hydroponicUnlockLevel>5</hydroponicUnlockLevel>
     <beautyPerLevel>0.10</beautyPerLevel>
   </CropDomestication.DomesticationTuningDef>
