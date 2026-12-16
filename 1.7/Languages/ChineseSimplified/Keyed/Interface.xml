@@ -23,7 +23,6 @@
   <CD_UpgradeComplete>这项升级已经达到最高效果。</CD_UpgradeComplete>
   <CD_Upgrade_Temperature>耐温</CD_Upgrade_Temperature>
   <CD_Upgrade_Yield>丰产</CD_Upgrade_Yield>
-  <CD_Upgrade_Growth>速生</CD_Upgrade_Growth>
   <CD_Upgrade_Lifespan>长寿</CD_Upgrade_Lifespan>
   <CD_Upgrade_Shade>光照适应</CD_Upgrade_Shade>
   <CD_Upgrade_PoorSoil>耐贫瘠</CD_Upgrade_PoorSoil>
@@ -35,7 +34,6 @@
   <CD_StatMaxOptimalTemp>最高适宜温度</CD_StatMaxOptimalTemp>
   <CD_StatHarvestYield>产量（{0}）</CD_StatHarvestYield>
   <CD_StatLifespan>开始衰老的年龄（天）</CD_StatLifespan>
-  <CD_StatGrowthTime>生长时间（天）</CD_StatGrowthTime>
   <CD_StatMinGlow>最低光照要求</CD_StatMinGlow>
   <CD_StatOptimalGlow>全速生长所需光照</CD_StatOptimalGlow>
   <CD_StatNightRest>夜间生长</CD_StatNightRest>
@@ -50,8 +48,7 @@
   <CD_Stat_BeautyOutdoors>室外美观度</CD_Stat_BeautyOutdoors>
   <CD_Description_Temperature>让作物同时更耐寒、更耐热。每级把最低生长温度和最低适宜温度降低 10°C，把最高生长温度和最高适宜温度提高 10°C；播种、生长和霜冻落叶都会随之变化。</CD_Description_Temperature>
   <CD_Description_Yield>每级让这种作物比上一级多收 20%，零头按整件算，至少多收 1 件。最终收成还会受长势、植株健康、难度和收获者的种植技能影响。</CD_Description_Yield>
-  <CD_Description_Growth>让作物长得更快：每级把当前生长时间缩短 10%。</CD_Description_Growth>
-  <CD_Description_Lifespan>让作物活得更久：每级在当前寿命的基础上增加 10%，不足 1 天的零头不算，但至少多活 1 天。作物会更晚开始衰老，速生带来的生长加快也不会缩短它。</CD_Description_Lifespan>
+  <CD_Description_Lifespan>让作物活得更久：每级在当前寿命的基础上增加 10%，不足 1 天的零头不算，但至少多活 1 天。作物会更晚开始衰老。</CD_Description_Lifespan>
   <CD_Description_Shade>每级降低作物的光照要求。夜间只要光照足够也能继续生长；长期太暗仍然会枯死。会被光照杀死的作物在 1 级后免疫光照伤害。</CD_Description_Shade>
   <CD_Description_PoorSoil>让作物不那么挑土壤：每级降低最低土壤肥力要求，并减轻贫瘠土壤造成的生长减速。</CD_Description_PoorSoil>
   <CD_Description_Hazard>让作物更能熬过恶劣环境：在达到 {0} 级之前，每级都会降低感染枯萎病和被有毒尘埃杀死的概率；达到 {0} 级后，作物完全不受枯萎病和有毒尘埃伤害，已有的枯萎病会被清除，还能在污染土地上生长。</CD_Description_Hazard>

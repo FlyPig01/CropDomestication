@@ -260,10 +260,6 @@ internal sealed class CropUpgradeWindow : Window
                 new("CD_StatHarvestYield".Translate(crop.plant.harvestedThingDef.LabelCap),
                     level => UpgradeEffects.HarvestYield(baseline.HarvestYield, level).ToString("0.##"))
             ],
-            UpgradeKind.Growth =>
-            [
-                new("CD_StatGrowthTime".Translate(), level => UpgradeEffects.GrowthDays(baseline.GrowDays, level).ToString("0.##"))
-            ],
             UpgradeKind.Lifespan =>
             [
                 new("CD_StatLifespan".Translate(), level => UpgradeEffects.LifespanDays(baseline.LifespanDays, level).ToString("0.##"))
@@ -343,7 +339,6 @@ internal static class DomesticationUi
     {
         UpgradeKind.Temperature,
         UpgradeKind.Yield,
-        UpgradeKind.Growth,
         UpgradeKind.Lifespan,
         UpgradeKind.Shade,
         UpgradeKind.PoorSoil,

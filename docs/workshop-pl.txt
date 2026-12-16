@@ -5,11 +5,11 @@
 [*]Gdy masz dość punktów, dostajesz list w grze. Możesz od razu ulepszyć albo odłożyć to na później. Możesz też wybrać roślinę, którą sam zasiałeś, strefę uprawy lub hydroponikę i kliknąć „Zobacz odmianę”. Okno zestawia obok siebie efekty początkowe, bieżące i następnego poziomu.
 [/list]
 
-[h2]Osiem sposobów na udomowienie uprawy[/h2]
+[h2]Siedem sposobów na udomowienie uprawy[/h2]
 [list]
 [*][b]Temperatura[/b] czyni uprawę odporną zarówno na chłód, jak i na upał: każdy poziom obniża minimalną temperaturę wzrostu i minimalną optymalną o 10°C oraz podnosi maksymalną temperaturę wzrostu i maksymalną optymalną o 10°C. Siew, wzrost i utrata liści od mrozu zależą od tych wartości.
 [*][b]Plony[/b] rosną o 20% za poziom względem poprzedniego, zaokrąglając w górę. Ostateczny zbiór zależy też od wzrostu, zdrowia rośliny, trudności oraz umiejętności uprawy zbierającego.
-[*][b]Wzrost[/b] skraca bieżący czas wzrostu o 10% za poziom.
+
 [*][b]Długowieczność[/b] dodaje 10% bieżącej długości życia za poziom, zaokrąglając w dół, ale dodając co najmniej 1 dzień.
 [*][b]Adaptacja do światła[/b] obniża wymagania świetlne za każdy poziom. Przy dostatecznym świetle uprawa rośnie dalej w nocy; dłuższa ciemność nadal może ją zabić. Uprawy, które giną od światła, od poziomu 1 stają się odporne na uszkodzenia świetlne; one i uprawy, które nie potrzebują już światła (np. nutrifungus), kończą to ulepszenie na poziomie 1.
 [*][b]Uboga gleba[/b] obniża minimalne wymagania dotyczące żyzności gleby i łagodzi spowolnienie wzrostu na ubogiej glebie.
@@ -21,7 +21,7 @@
 Mówiąc wprost: chodzi o zgodność i wygodę. Mod bezpośrednio zmienia definicję całej odmiany. Dzięki temu ulepszone wartości odczytują istniejące panele informacji w grze, zamiast utrzymywać stan dla każdej rośliny osobno, co łatwo może prowadzić do błędów. Dzikie rośliny tego samego gatunku korzystają z tej samej definicji odmiany, więc też się wzmacniają. Punkty udomowienia zdobywasz tylko z upraw, które sam zasiejesz i zbierzesz.
 
 [h2]Wartości i zgodność[/h2]
-Ulepszony czas wzrostu, temperatury, plony, wymagania świetlne i glebowe są wyświetlane bezpośrednio w informacjach o roślinach i menu sadzenia. Jeśli używasz Nice Plants Menu, jego szacunki temperatury i dojrzewania też się zmieniają. Optymalne temperatury można zobaczyć w oknie odmiany i w Nice Plants Menu.
+Ulepszone temperatury, plony, wymagania świetlne i glebowe są wyświetlane bezpośrednio w informacjach o roślinach i menu sadzenia. Jeśli używasz Nice Plants Menu, jego szacunki temperatury i dojrzewania też się zmieniają. Optymalne temperatury można zobaczyć w oknie odmiany i w Nice Plants Menu.
 
 Dla RimWorld 1.7. Wymaga Harmony. Nie wymaga DLC. Obsługuje strefy uprawy wodnej, piaszczystej, kwiatowej i grzybowej z Vanilla Plants Expanded; ich zasady terenu i sadzenia nadal obowiązują. Okno ulepszeń pokazuje tylko opcje pasujące do wybranej uprawy.
 

@@ -5,11 +5,11 @@
 [*]Quando você tiver pontos suficientes, recebe uma carta no jogo. Você pode melhorar na hora ou deixar para depois. Também pode selecionar uma planta que semeou, uma zona de cultivo ou um canteiro hidropônico e clicar em Ver a variedade. A janela compara os efeitos iniciais, atuais e do próximo nível.
 [/list]
 
-[h2]Oito formas de domesticar uma cultura[/h2]
+[h2]Sete formas de domesticar uma cultura[/h2]
 [list]
 [*][b]Temperatura[/b] torna uma cultura resistente tanto ao frio quanto ao calor: cada nível reduz em 10 °C a temperatura mínima de crescimento e a temperatura mínima ideal e aumenta em 10 °C a temperatura máxima de crescimento e a temperatura máxima ideal. Plantio, crescimento e perda de folhas pelo frio seguem esses valores.
 [*][b]Rendimento[/b] aumenta a produção em 20% por nível em relação ao anterior, arredondando para cima. A colheita final também depende do crescimento, da saúde da planta, da dificuldade e da habilidade Cultivo de quem colhe.
-[*][b]Crescimento[/b] reduz o tempo de crescimento atual em 10% por nível.
+
 [*][b]Longevidade[/b] acrescenta 10% da vida útil atual por nível, arredondando para baixo, mas acrescentando pelo menos 1 dia.
 [*][b]Adaptação à luz[/b] reduz a necessidade de luz por nível. Com luz suficiente, a cultura continua crescendo à noite; escuridão prolongada ainda pode matá-la. Culturas que morreriam por causa da luz ficam imunes a danos de luz no nível 1; elas e as culturas que já não precisam de luz (como o nutrifungus) concluem esta melhoria no nível 1.
 [*][b]Solo pobre[/b] reduz a fertilidade mínima exigida e suaviza a redução de crescimento em solo pobre.
@@ -21,7 +21,7 @@
 Resumindo: por compatibilidade e comodidade. O mod altera diretamente a definição do cultivar inteiro. Assim, os valores melhorados são lidos pelas próprias telas de informação do jogo, sem precisar manter um estado por planta que facilmente dá problema. As plantas silvestres da mesma espécie usam essa mesma definição de cultivar, por isso também ficam mais fortes. Só rendem pontos de domesticação as culturas que você mesmo semeia e colhe.
 
 [h2]Valores e compatibilidade[/h2]
-Tempo de crescimento, temperaturas, rendimento, luz e fertilidade necessários melhorados aparecem diretamente nas informações de plantas e nos menus de cultivo do jogo. Se você usa o Nice Plants Menu, as temperaturas e os tempos de maturação que ele mostra também mudam. As temperaturas ideais podem ser vistas na janela da variedade e no Nice Plants Menu.
+Temperaturas, rendimento, luz e fertilidade necessários melhorados aparecem diretamente nas informações de plantas e nos menus de cultivo do jogo. Se você usa o Nice Plants Menu, as temperaturas e os tempos de maturação que ele mostra também mudam. As temperaturas ideais podem ser vistas na janela da variedade e no Nice Plants Menu.
 
 Para RimWorld 1.7. Requer Harmony. Não precisa de DLC. Compatível com as zonas de cultivo aquáticas, de areia, de flores e de cogumelos do Vanilla Plants Expanded; suas regras de terreno e plantio continuam valendo. A janela de melhorias mostra apenas as opções aplicáveis à cultura selecionada.
 

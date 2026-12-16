@@ -23,7 +23,6 @@
   <CD_UpgradeComplete>To ulepszenie osiągnęło maksymalny efekt.</CD_UpgradeComplete>
   <CD_Upgrade_Temperature>Temperatura</CD_Upgrade_Temperature>
   <CD_Upgrade_Yield>Plony</CD_Upgrade_Yield>
-  <CD_Upgrade_Growth>Wzrost</CD_Upgrade_Growth>
   <CD_Upgrade_Lifespan>Długowieczność</CD_Upgrade_Lifespan>
   <CD_Upgrade_Shade>Adaptacja do światła</CD_Upgrade_Shade>
   <CD_Upgrade_PoorSoil>Uboga gleba</CD_Upgrade_PoorSoil>
@@ -35,7 +34,6 @@
   <CD_StatMaxOptimalTemp>Maksymalna temperatura optymalna</CD_StatMaxOptimalTemp>
   <CD_StatHarvestYield>Plon ({0})</CD_StatHarvestYield>
   <CD_StatLifespan>Wiek rozpoczęcia starzenia (dni)</CD_StatLifespan>
-  <CD_StatGrowthTime>Czas wzrostu (dni)</CD_StatGrowthTime>
   <CD_StatMinGlow>Minimalne zapotrzebowanie na światło</CD_StatMinGlow>
   <CD_StatOptimalGlow>Światło do pełnego wzrostu</CD_StatOptimalGlow>
   <CD_StatNightRest>Wzrost nocny</CD_StatNightRest>
@@ -50,8 +48,7 @@
   <CD_Stat_BeautyOutdoors>Uroda na zewnątrz</CD_Stat_BeautyOutdoors>
   <CD_Description_Temperature>Czyni uprawę odporną zarówno na chłód, jak i na upał. Każdy poziom obniża minimalną temperaturę wzrostu i minimalną temperaturę optymalną o 10 °C oraz podnosi maksymalną temperaturę wzrostu i maksymalną temperaturę optymalną o 10 °C. Siew, wzrost i utrata liści od mrozu zależą od tych wartości.</CD_Description_Temperature>
   <CD_Description_Yield>Każdy poziom zwiększa plon uprawy o 20% względem poprzedniego; częściowe jednostki są zaokrąglane w górę, przy czym dodaje się co najmniej 1. Ostateczny zbiór zależy też od wzrostu, zdrowia rośliny, trudności i umiejętności uprawy zbierającego.</CD_Description_Yield>
-  <CD_Description_Growth>Przyspiesza wzrost uprawy: każdy poziom skraca bieżący czas wzrostu o 10%.</CD_Description_Growth>
-  <CD_Description_Lifespan>Wydłuża życie uprawy: każdy poziom dodaje 10% bieżącej długości życia, pomijając niepełne dni, ale dodając co najmniej 1 dzień. Roślina zaczyna starzeć się później, a szybszy wzrost nie skraca tego czasu życia.</CD_Description_Lifespan>
+  <CD_Description_Lifespan>Wydłuża życie uprawy: każdy poziom dodaje 10% bieżącej długości życia, pomijając niepełne dni, ale dodając co najmniej 1 dzień. Roślina zaczyna starzeć się później.</CD_Description_Lifespan>
   <CD_Description_Shade>Każdy poziom zmniejsza zapotrzebowanie uprawy na światło. Przy dostatecznym świetle rośnie dalej w nocy; dłuższa ciemność nadal może ją zabić. Uprawy, które giną od światła, od poziomu 1 są odporne na jego uszkodzenia.</CD_Description_Shade>
   <CD_Description_PoorSoil>Czyni uprawę mniej wymagającą wobec gleby: każdy poziom obniża minimalną wymaganą żyzność i łagodzi spowolnienie wzrostu na ubogiej glebie.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Pomaga uprawie znosić surowe warunki: przed poziomem {0} każdy poziom obniża szansę zarażenia się zarazą w uprawach i śmierci od toksycznego opadu. Na poziomie {0} uprawa jest odporna na oba zagrożenia, istniejąca zaraza w uprawach zostaje usunięta, a ona może rosnąć na skażonej glebie.</CD_Description_Hazard>

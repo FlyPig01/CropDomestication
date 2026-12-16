@@ -21,7 +21,8 @@ internal enum UpgradeKind
     Blight,
     Beauty,
 
-    // Canonical kinds added in 1.1.
+    // Canonical kinds added in 1.1. Growth is retired, but keeps its enum
+    // value so old saves can be read and refunded.
     Temperature,
     Hazard,
     Growth
@@ -34,7 +35,6 @@ public sealed class DomesticationTuningDef : Def
     public int maximumUpgradeCost = 1000;
     public float temperaturePerLevel = 10f;
     public double yieldPerLevel = 0.20;
-    public float growthTimeFactorPerLevel = 0.9f;
     public double lifespanPerLevel = 0.10;
     public float lightFactorPerLevel = 0.75f;
     public float minimumFertilityReduction = 0.10f;
@@ -46,8 +46,6 @@ public sealed class DomesticationTuningDef : Def
 
 internal static class UpgradeEffects
 {
-    internal const float MinimumGrowDays = 0.001f;
-
     internal static DomesticationTuningDef Tuning => DefDatabase<DomesticationTuningDef>.GetNamed("CD_Tuning");
 
     internal static int HazardImmunityLevel => Math.Max(1, Tuning.hazardImmunityLevel);
@@ -92,7 +90,7 @@ internal static class UpgradeEffects
             UpgradeKind.PoorSoil => !baseline.CompletelyIgnoreFertility &&
                 (baseline.FertilityMin > 0f || baseline.FertilitySensitivity > 0f),
             UpgradeKind.Hazard => baseline.Blightable || baseline.DieFromToxicFallout,
-            UpgradeKind.Temperature or UpgradeKind.Shade or UpgradeKind.Growth or UpgradeKind.Beauty => true,
+            UpgradeKind.Temperature or UpgradeKind.Shade or UpgradeKind.Beauty => true,
             _ => false
         };
     }
@@ -101,17 +99,6 @@ internal static class UpgradeEffects
     internal static float MinOptimalTemperature(float baseline, int level) => baseline - Tuning.temperaturePerLevel * level;
     internal static float MaxTemperature(float baseline, int level) => baseline + Tuning.temperaturePerLevel * level;
     internal static float MaxOptimalTemperature(float baseline, int level) => baseline + Tuning.temperaturePerLevel * level;
-
-    internal static float GrowthDays(float baseline, int level)
-    {
-        if (level <= 0)
-        {
-            return baseline;
-        }
-
-        double multiplier = Math.Pow(Tuning.growthTimeFactorPerLevel, level);
-        return Math.Max(MinimumGrowDays, (float)(baseline * multiplier));
-    }
 
     internal static double HarvestYield(double originalHarvest, int level)
     {

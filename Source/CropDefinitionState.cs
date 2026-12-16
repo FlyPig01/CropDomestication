@@ -195,7 +195,6 @@ internal static class CropDefinitionState
 
         int temperatureLevel = GetLevel(state, crop, UpgradeKind.Temperature);
         int yieldLevel = GetLevel(state, crop, UpgradeKind.Yield);
-        int growthLevel = GetLevel(state, crop, UpgradeKind.Growth);
         int lifespanLevel = GetLevel(state, crop, UpgradeKind.Lifespan);
         int shadeLevel = GetLevel(state, crop, UpgradeKind.Shade);
         int poorSoilLevel = GetLevel(state, crop, UpgradeKind.PoorSoil);
@@ -206,14 +205,13 @@ internal static class CropDefinitionState
         plant.minOptimalGrowthTemperature = UpgradeEffects.MinOptimalTemperature(baseline.MinOptimalGrowthTemperature, temperatureLevel);
         plant.maxOptimalGrowthTemperature = UpgradeEffects.MaxOptimalTemperature(baseline.MaxOptimalGrowthTemperature, temperatureLevel);
 
-        float growDays = UpgradeEffects.GrowthDays(baseline.GrowDays, growthLevel);
-        plant.growDays = growDays;
+        plant.growDays = baseline.GrowDays;
         if (baseline.LifespanDaysPerGrowDays > 0f)
         {
             // growDays is also part of vanilla's lifespan calculation. Recompute
-            // lifespanDaysPerGrowDays so speed never shortens the plant's lifespan.
+            // lifespanDaysPerGrowDays from the baseline growth time.
             double lifespanDays = UpgradeEffects.LifespanDays(baseline.LifespanDays, lifespanLevel);
-            plant.lifespanDaysPerGrowDays = (float)(lifespanDays / growDays);
+            plant.lifespanDaysPerGrowDays = (float)(lifespanDays / baseline.GrowDays);
         }
         else
         {

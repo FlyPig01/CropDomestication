@@ -23,7 +23,6 @@
   <CD_UpgradeComplete>This upgrade has reached its maximum effect.</CD_UpgradeComplete>
   <CD_Upgrade_Temperature>Temperature tolerance</CD_Upgrade_Temperature>
   <CD_Upgrade_Yield>Yield</CD_Upgrade_Yield>
-  <CD_Upgrade_Growth>Growth speed</CD_Upgrade_Growth>
   <CD_Upgrade_Lifespan>Longevity</CD_Upgrade_Lifespan>
   <CD_Upgrade_Shade>Light adaptation</CD_Upgrade_Shade>
   <CD_Upgrade_PoorSoil>Poor soil tolerance</CD_Upgrade_PoorSoil>
@@ -35,7 +34,6 @@
   <CD_StatMaxOptimalTemp>Maximum optimal temperature</CD_StatMaxOptimalTemp>
   <CD_StatHarvestYield>Yield ({0})</CD_StatHarvestYield>
   <CD_StatLifespan>Age at deterioration (days)</CD_StatLifespan>
-  <CD_StatGrowthTime>Growth time (days)</CD_StatGrowthTime>
   <CD_StatMinGlow>Minimum light requirement</CD_StatMinGlow>
   <CD_StatOptimalGlow>Light for full growth</CD_StatOptimalGlow>
   <CD_StatNightRest>Night growth</CD_StatNightRest>
@@ -50,8 +48,7 @@
   <CD_Stat_BeautyOutdoors>Outdoor beauty</CD_Stat_BeautyOutdoors>
   <CD_Description_Temperature>Makes a crop both cold-hardy and heat-tolerant. Each level lowers minimum growth and optimal temperatures by 10°C and raises maximum growth and optimal temperatures by 10°C. Sowing, growth, and frost leaf loss all follow these values.</CD_Description_Temperature>
   <CD_Description_Yield>Each level makes the crop yield 20% more than the previous level, with partial items rounded up to at least 1. The final harvest still depends on growth, plant health, difficulty, and the harvester's Plants skill.</CD_Description_Yield>
-  <CD_Description_Growth>Makes the crop grow faster: each level shortens the current growth time by 10%.</CD_Description_Growth>
-  <CD_Description_Lifespan>Lets the crop live longer: each level adds 10% of the current lifespan, ignoring partial days but adding at least 1 day. The plant starts to age later, and faster growth never shortens that lifespan.</CD_Description_Lifespan>
+  <CD_Description_Lifespan>Lets the crop live longer: each level adds 10% of the current lifespan, ignoring partial days but adding at least 1 day. The plant starts to age later.</CD_Description_Lifespan>
   <CD_Description_Shade>Lowers the crop's light requirement each level. With enough light it keeps growing at night; prolonged darkness can still kill it. Crops that would die from light become immune to light damage at level 1.</CD_Description_Shade>
   <CD_Description_PoorSoil>Makes the crop less picky about soil: each level lowers the minimum fertility requirement and reduces the slowdown from poor soil.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Helps the crop endure harsh conditions: before level {0}, each level lowers the chance of catching blight and being killed by toxic fallout. At level {0}, the crop is immune to both, existing blight is cleared, and it can grow on polluted terrain.</CD_Description_Hazard>

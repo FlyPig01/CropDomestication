@@ -23,7 +23,6 @@
   <CD_UpgradeComplete>Esta mejora ha alcanzado su efecto máximo.</CD_UpgradeComplete>
   <CD_Upgrade_Temperature>Temperatura</CD_Upgrade_Temperature>
   <CD_Upgrade_Yield>Rendimiento</CD_Upgrade_Yield>
-  <CD_Upgrade_Growth>Crecimiento</CD_Upgrade_Growth>
   <CD_Upgrade_Lifespan>Longevidad</CD_Upgrade_Lifespan>
   <CD_Upgrade_Shade>Adaptación a la luz</CD_Upgrade_Shade>
   <CD_Upgrade_PoorSoil>Suelo pobre</CD_Upgrade_PoorSoil>
@@ -35,7 +34,6 @@
   <CD_StatMaxOptimalTemp>Temperatura óptima máxima</CD_StatMaxOptimalTemp>
   <CD_StatHarvestYield>Rendimiento ({0})</CD_StatHarvestYield>
   <CD_StatLifespan>Edad de inicio del envejecimiento (días)</CD_StatLifespan>
-  <CD_StatGrowthTime>Tiempo de crecimiento (días)</CD_StatGrowthTime>
   <CD_StatMinGlow>Luz mínima necesaria</CD_StatMinGlow>
   <CD_StatOptimalGlow>Luz para crecimiento total</CD_StatOptimalGlow>
   <CD_StatNightRest>Crecimiento nocturno</CD_StatNightRest>
@@ -50,8 +48,7 @@
   <CD_Stat_BeautyOutdoors>Belleza exterior</CD_Stat_BeautyOutdoors>
   <CD_Description_Temperature>Hace que un cultivo resista tanto el frío como el calor. Cada nivel baja 10 °C la temperatura mínima de crecimiento y la temperatura óptima mínima, y sube 10 °C la temperatura máxima de crecimiento y la temperatura óptima máxima. La siembra, el crecimiento y la pérdida de hojas por escarcha siguen estos valores.</CD_Description_Temperature>
   <CD_Description_Yield>Cada nivel aumenta el rendimiento del cultivo un 20 % respecto al nivel anterior; las cantidades fraccionarias se redondean hacia arriba, con un mínimo de 1 adicional. La cosecha final también depende del crecimiento, la salud de la planta, la dificultad y la habilidad Agricultura de quien cosecha.</CD_Description_Yield>
-  <CD_Description_Growth>Hace que el cultivo crezca más rápido: cada nivel reduce un 10 % el tiempo de crecimiento actual.</CD_Description_Growth>
-  <CD_Description_Lifespan>Alarga la vida del cultivo: cada nivel añade un 10 % de la vida útil actual, ignorando los días incompletos pero sumando al menos 1 día. La planta empieza a envejecer más tarde y un crecimiento más rápido nunca acorta esa vida útil.</CD_Description_Lifespan>
+  <CD_Description_Lifespan>Alarga la vida del cultivo: cada nivel añade un 10 % de la vida útil actual, ignorando los días incompletos pero sumando al menos 1 día. La planta empieza a envejecer más tarde.</CD_Description_Lifespan>
   <CD_Description_Shade>Reduce la necesidad de luz del cultivo por nivel. Con luz suficiente, sigue creciendo de noche; la oscuridad prolongada aún puede matarlo. Los cultivos que morirían por la luz se vuelven inmunes al daño por luz en el nivel 1.</CD_Description_Shade>
   <CD_Description_PoorSoil>Hace que el cultivo sea menos exigente con el suelo: cada nivel reduce la fertilidad mínima necesaria y suaviza la ralentización por suelo pobre.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Ayuda al cultivo a resistir condiciones duras: antes del nivel {0}, cada nivel reduce la probabilidad de contagiarse de plaga agrícola y de morir por lluvia tóxica. En el nivel {0}, el cultivo es inmune a ambas cosas, se elimina la plaga agrícola existente y puede crecer en suelo contaminado.</CD_Description_Hazard>

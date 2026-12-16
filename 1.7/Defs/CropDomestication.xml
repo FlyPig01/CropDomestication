@@ -7,7 +7,6 @@
     <maximumUpgradeCost>1000</maximumUpgradeCost>
     <temperaturePerLevel>10</temperaturePerLevel>
     <yieldPerLevel>0.20</yieldPerLevel>
-    <growthTimeFactorPerLevel>0.90</growthTimeFactorPerLevel>
     <lifespanPerLevel>0.10</lifespanPerLevel>
     <lightFactorPerLevel>0.75</lightFactorPerLevel>
     <minimumFertilityReduction>0.10</minimumFertilityReduction>

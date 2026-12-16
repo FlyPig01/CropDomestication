@@ -363,6 +363,33 @@ public sealed class CropDomesticationGameComponent : GameComponent
             {
                 levels.Remove(UpgradeKind.Hazard);
             }
+
+            RemoveGrowthAndRefund();
+        }
+
+        private void RemoveGrowthAndRefund()
+        {
+            if (!levels.TryGetValue(UpgradeKind.Growth, out int growth) || growth <= 0)
+            {
+                levels.Remove(UpgradeKind.Growth);
+                return;
+            }
+
+            // Total upgrade cost depends only on the number of levels bought.
+            // Refund the last `growth` slots of the ladder, which restores the
+            // same balance as if Growth had never been bought.
+            long totalLevels = TotalLevels;
+            DomesticationTuningDef tuning = UpgradeEffects.Tuning;
+            long refund = 0;
+            for (long level = totalLevels - growth; level < totalLevels; level++)
+            {
+                long cost = tuning.initialUpgradeCost + tuning.costIncrease * level;
+                refund += Math.Clamp(cost, 1L, Math.Max(1, tuning.maximumUpgradeCost));
+            }
+
+            Points = refund > long.MaxValue - Points ? long.MaxValue : Points + refund;
+            levels.Remove(UpgradeKind.Growth);
+            NotifiedCost = 0;
         }
 
         private int TakeLevel(UpgradeKind kind)

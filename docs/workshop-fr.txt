@@ -5,11 +5,11 @@
 [*]Quand vous avez assez de points, vous recevez une lettre dans le jeu. Vous pouvez améliorer tout de suite ou remettre à plus tard. Vous pouvez aussi sélectionner une plante que vous avez semée, une zone de culture ou un bac hydroponique et cliquer sur Voir le cultivar. La fenêtre compare côte à côte les effets initiaux, actuels et du niveau suivant.
 [/list]
 
-[h2]Huit façons de domestiquer une culture[/h2]
+[h2]Sept façons de domestiquer une culture[/h2]
 [list]
 [*][b]Température[/b] rend la culture plus résistante au froid comme à la chaleur : chaque niveau abaisse de 10 °C les températures minimale de croissance et optimale minimale, et élève de 10 °C les températures maximale de croissance et optimale maximale. Le semis, la croissance et la perte de feuilles dues au gel suivent ces valeurs.
 [*][b]Rendement[/b] augmente la récolte de 20 % par niveau par rapport au précédent, arrondi au supérieur. La récolte finale dépend aussi de la croissance, de la santé de la plante, de la difficulté et de la compétence Agriculture du récolteur.
-[*][b]Vitesse de croissance[/b] réduit le temps de croissance actuel de 10 % par niveau.
+
 [*][b]Longévité[/b] ajoute 10 % de la durée de vie actuelle par niveau, arrondie à l'inférieur, mais au moins 1 jour de plus.
 [*][b]Adaptation à la lumière[/b] réduit le besoin en lumière à chaque niveau. Avec assez de lumière, la culture continue de pousser la nuit ; une obscurité prolongée peut encore la tuer. Les cultures qui mourraient de la lumière deviennent immunisées contre les dégâts de lumière au niveau 1 ; elles et les cultures qui n'ont pas besoin de lumière (comme le nutrifungus) s'arrêtent au niveau 1.
 [*][b]Sols pauvres[/b] réduisent la fertilité minimale requise et atténuent le ralentissement dû à un sol pauvre.
@@ -21,7 +21,7 @@
 En clair : pour la compatibilité et par simplicité. Le mod modifie directement la définition du cultivar entier. Ainsi, les valeurs améliorées sont lues par les affichages d'information existants du jeu, sans devoir tenir un état par plante qui devient facilement source d'erreurs. Les plantes sauvages de la même espèce utilisent cette même définition de cultivar et deviennent donc plus fortes elles aussi. Seules les cultures que vous semez et récoltez vous-même rapportent des points de domestication.
 
 [h2]Valeurs et compatibilité[/h2]
-Le temps de croissance, les températures, le rendement, les besoins en lumière et en fertilité du sol améliorés apparaissent directement dans les informations des plantes et les menus de culture du jeu. Si vous utilisez Nice Plants Menu, ses estimations de température et de maturité suivent aussi. Les températures optimales sont visibles dans la fenêtre de cultivar et dans Nice Plants Menu.
+Les températures, le rendement, les besoins en lumière et en fertilité du sol améliorés apparaissent directement dans les informations des plantes et les menus de culture du jeu. Si vous utilisez Nice Plants Menu, ses estimations de température et de maturité suivent aussi. Les températures optimales sont visibles dans la fenêtre de cultivar et dans Nice Plants Menu.
 
 Pour RimWorld 1.7. Nécessite Harmony ; aucun DLC requis. Prend en charge les zones de culture aquatiques, sableuses, florales et mycologiques de Vanilla Plants Expanded ; leurs règles de terrain et de plantation s'appliquent toujours. La fenêtre d'amélioration n'affiche que les options qui s'appliquent à la culture sélectionnée.
 

@@ -23,7 +23,6 @@
   <CD_UpgradeComplete>이 강화는 최대 효과에 도달했습니다.</CD_UpgradeComplete>
   <CD_Upgrade_Temperature>온도 내성</CD_Upgrade_Temperature>
   <CD_Upgrade_Yield>수확량</CD_Upgrade_Yield>
-  <CD_Upgrade_Growth>성장 속도</CD_Upgrade_Growth>
   <CD_Upgrade_Lifespan>수명</CD_Upgrade_Lifespan>
   <CD_Upgrade_Shade>빛 적응</CD_Upgrade_Shade>
   <CD_Upgrade_PoorSoil>척박한 토양</CD_Upgrade_PoorSoil>
@@ -35,7 +34,6 @@
   <CD_StatMaxOptimalTemp>최고 적정 온도</CD_StatMaxOptimalTemp>
   <CD_StatHarvestYield>수확량 ({0})</CD_StatHarvestYield>
   <CD_StatLifespan>노화 시작 나이 (일)</CD_StatLifespan>
-  <CD_StatGrowthTime>성장 시간 (일)</CD_StatGrowthTime>
   <CD_StatMinGlow>최소 광량</CD_StatMinGlow>
   <CD_StatOptimalGlow>완전 성장 광량</CD_StatOptimalGlow>
   <CD_StatNightRest>야간 성장</CD_StatNightRest>
@@ -50,8 +48,7 @@
   <CD_Stat_BeautyOutdoors>실외 미관</CD_Stat_BeautyOutdoors>
   <CD_Description_Temperature>작물을 추위와 더위 모두에 강하게 만듭니다. 단계마다 최저 성장 온도와 최저 적정 온도를 10°C 낮추고, 최고 성장 온도와 최고 적정 온도를 10°C 높입니다. 파종, 성장, 서리로 인한 잎 손실이 모두 이 값에 따라 달라집니다.</CD_Description_Temperature>
   <CD_Description_Yield>단계마다 이전 단계보다 수확량이 20% 늘어납니다. 소수점 이하는 올림하고, 최소 1개는 더 수확합니다. 최종 수확량은 성장 상태, 식물 건강, 난이도, 수확자의 원예 기술에 따라서도 달라집니다.</CD_Description_Yield>
-  <CD_Description_Growth>작물이 더 빨리 자라게 합니다. 단계마다 현재 성장 시간이 10% 짧아집니다.</CD_Description_Growth>
-  <CD_Description_Lifespan>작물의 수명을 늘립니다. 단계마다 현재 수명이 10% 늘어나며, 1일 미만은 버리되 적어도 1일은 늘어납니다. 식물이 더 늦게 노화하기 시작하며, 성장이 빨라져도 수명은 줄지 않습니다.</CD_Description_Lifespan>
+  <CD_Description_Lifespan>작물의 수명을 늘립니다. 단계마다 현재 수명이 10% 늘어나며, 1일 미만은 버리되 적어도 1일은 늘어납니다. 식물이 더 늦게 노화하기 시작합니다.</CD_Description_Lifespan>
   <CD_Description_Shade>단계마다 작물이 필요한 빛을 줄입니다. 빛이 충분하면 밤에도 계속 자라지만, 너무 오래 어두우면 여전히 죽을 수 있습니다. 빛 때문에 죽는 작물은 1단계부터 빛 피해에 면역이 됩니다.</CD_Description_Shade>
   <CD_Description_PoorSoil>작물이 토양을 덜 가리도록 합니다. 단계마다 최소 토양 비옥도 요구량을 낮추고 척박한 토양에서의 성장 저하를 덜어 줍니다.</CD_Description_PoorSoil>
   <CD_Description_Hazard>작물이 가혹한 환경을 견디도록 돕습니다. {0}단계가 되기 전까지는 단계마다 마름병에 걸릴 확률과 유독성 낙진으로 죽을 확률이 낮아집니다. {0}단계가 되면 두 가지에 모두 면역이 되고, 기존 마름병이 제거되며, 오염된 토양에서도 자랄 수 있습니다.</CD_Description_Hazard>

@@ -23,7 +23,6 @@
   <CD_UpgradeComplete>Bu geliştirme en yüksek etkisine ulaştı.</CD_UpgradeComplete>
   <CD_Upgrade_Temperature>Sıcaklık</CD_Upgrade_Temperature>
   <CD_Upgrade_Yield>Verim</CD_Upgrade_Yield>
-  <CD_Upgrade_Growth>Büyüme</CD_Upgrade_Growth>
   <CD_Upgrade_Lifespan>Uzun ömür</CD_Upgrade_Lifespan>
   <CD_Upgrade_Shade>Işığa uyum</CD_Upgrade_Shade>
   <CD_Upgrade_PoorSoil>Verimsiz toprak</CD_Upgrade_PoorSoil>
@@ -35,7 +34,6 @@
   <CD_StatMaxOptimalTemp>Maksimum ideal sıcaklık</CD_StatMaxOptimalTemp>
   <CD_StatHarvestYield>Verim ({0})</CD_StatHarvestYield>
   <CD_StatLifespan>Yaşlanmanın başladığı yaş (gün)</CD_StatLifespan>
-  <CD_StatGrowthTime>Büyüme süresi (gün)</CD_StatGrowthTime>
   <CD_StatMinGlow>Minimum ışık ihtiyacı</CD_StatMinGlow>
   <CD_StatOptimalGlow>Tam büyüme için ışık</CD_StatOptimalGlow>
   <CD_StatNightRest>Gece büyümesi</CD_StatNightRest>
@@ -50,8 +48,7 @@
   <CD_Stat_BeautyOutdoors>Dış güzellik</CD_Stat_BeautyOutdoors>
   <CD_Description_Temperature>Bitkiyi hem soğuğa hem sıcağa dayanıklı yapar. Her seviye minimum büyüme ve minimum ideal sıcaklığı 10 °C düşürür; maksimum büyüme ve maksimum ideal sıcaklığı 10 °C yükseltir. Ekim, büyüme ve donda yaprak kaybı bu değerlere göre işler.</CD_Description_Temperature>
   <CD_Description_Yield>Her seviye, önceki seviyeye göre verimi %20 artırır; artan miktarın kesirli kısmı yukarı yuvarlanır ve en az 1 eklenir. Son hasat; büyüme, bitki sağlığı, zorluk ve toplayıcının Tarım becerisine de bağlıdır.</CD_Description_Yield>
-  <CD_Description_Growth>Bitkinin daha hızlı büyümesini sağlar: her seviye mevcut büyüme süresini %10 kısaltır.</CD_Description_Growth>
-  <CD_Description_Lifespan>Bitkinin ömrünü uzatır: her seviye mevcut ömrü %10 uzatır; tamamlanmamış günler yok sayılır ama en az 1 gün eklenir. Bitki daha geç yaşlanmaya başlar ve daha hızlı büyüme bu ömrü kısaltmaz.</CD_Description_Lifespan>
+  <CD_Description_Lifespan>Bitkinin ömrünü uzatır: her seviye mevcut ömrü %10 uzatır; tamamlanmamış günler yok sayılır ama en az 1 gün eklenir. Bitki daha geç yaşlanmaya başlar.</CD_Description_Lifespan>
   <CD_Description_Shade>Her seviye bitkinin ışık ihtiyacını azaltır. Yeterli ışıkla gece de büyümeye devam eder; uzun süren karanlık onu yine de öldürebilir. Işıktan ölecek bitkiler 1. seviyeden itibaren ışık hasarına bağışık olur.</CD_Description_Shade>
   <CD_Description_PoorSoil>Bitkinin toprak seçiciliğini azaltır: her seviye gereken en düşük verimliliği düşürür ve verimsiz toprakta büyüme yavaşlamasını hafifletir.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Bitkinin zorlu koşullara dayanmasına yardımcı olur: {0}. seviyeden önce her seviye ekin hastalığına yakalanma ve toksik serpintiden ölme olasılığını düşürür. {0}. seviyede bitki ikisine de bağışıklık kazanır, mevcut ekin hastalığı temizlenir ve kirlenmiş toprakta büyüyebilir.</CD_Description_Hazard>

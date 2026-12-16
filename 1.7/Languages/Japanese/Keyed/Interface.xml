@@ -23,7 +23,6 @@
   <CD_UpgradeComplete>この強化は最大の効果に達しています。</CD_UpgradeComplete>
   <CD_Upgrade_Temperature>温度耐性</CD_Upgrade_Temperature>
   <CD_Upgrade_Yield>収量</CD_Upgrade_Yield>
-  <CD_Upgrade_Growth>成長速度</CD_Upgrade_Growth>
   <CD_Upgrade_Lifespan>寿命</CD_Upgrade_Lifespan>
   <CD_Upgrade_Shade>光適応</CD_Upgrade_Shade>
   <CD_Upgrade_PoorSoil>痩せ地耐性</CD_Upgrade_PoorSoil>
@@ -35,7 +34,6 @@
   <CD_StatMaxOptimalTemp>最高適温</CD_StatMaxOptimalTemp>
   <CD_StatHarvestYield>収量 ({0})</CD_StatHarvestYield>
   <CD_StatLifespan>老化開始年齢（日）</CD_StatLifespan>
-  <CD_StatGrowthTime>成長時間（日）</CD_StatGrowthTime>
   <CD_StatMinGlow>最低必要光量</CD_StatMinGlow>
   <CD_StatOptimalGlow>最大成長光量</CD_StatOptimalGlow>
   <CD_StatNightRest>夜間の成長</CD_StatNightRest>
@@ -50,8 +48,7 @@
   <CD_Stat_BeautyOutdoors>屋外の美しさ</CD_Stat_BeautyOutdoors>
   <CD_Description_Temperature>作物を寒さと暑さの両方に強くします。レベルごとに最低成長温度と最低適温を10°C下げ、最高成長温度と最高適温を10°C上げます。種まき、成長、霜による落葉はすべてこの値に従います。</CD_Description_Temperature>
   <CD_Description_Yield>レベルごとに収量が前のレベルより20%増えます。端数は切り上げ、最低1個は増えます。最終的な収量は成長状態、植物の健康、難易度、収穫者の栽培スキルにも影響されます。</CD_Description_Yield>
-  <CD_Description_Growth>作物の成長を速くします。レベルごとに現在の成長時間が10%短くなります。</CD_Description_Growth>
-  <CD_Description_Lifespan>作物の寿命を延ばします。レベルごとに現在の寿命が10%伸びます。端数日は切り捨てますが、最低1日は伸びます。植物が老化を始めるのが遅くなり、成長が速くなっても寿命は縮まりません。</CD_Description_Lifespan>
+  <CD_Description_Lifespan>作物の寿命を延ばします。レベルごとに現在の寿命が10%伸びます。端数日は切り捨てますが、最低1日は伸びます。植物が老化を始めるのが遅くなります。</CD_Description_Lifespan>
   <CD_Description_Shade>レベルごとに作物の必要な光量を下げます。光が十分なら夜も成長を続けますが、長く暗い状態が続くと枯れることがあります。光で枯れる作物は、レベル1以降は光によるダメージを受けなくなります。</CD_Description_Shade>
   <CD_Description_PoorSoil>作物の土壌へのこだわりを減らします。レベルごとに最低土壌肥沃度の要件を下げ、痩せた土壌での成長低下を和らげます。</CD_Description_PoorSoil>
   <CD_Description_Hazard>作物が過酷な環境に耐えるのを助けます。レベル{0}未満の間は、レベルごとに枯病にかかる確率と死の灰で枯れる確率が下がります。レベル{0}で両方への免疫を得て、既存の枯病は取り除かれ、汚染された土壌でも成長できるようになります。</CD_Description_Hazard>
