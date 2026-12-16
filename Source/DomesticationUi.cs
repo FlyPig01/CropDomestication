@@ -358,7 +358,6 @@ internal static class DomesticationUi
         DomesticationTuningDef tuning = UpgradeEffects.Tuning;
         return kind switch
         {
-            UpgradeKind.PoorSoil => (string)"CD_Description_PoorSoil".Translate(tuning.hydroponicUnlockLevel),
             UpgradeKind.Hazard => (string)"CD_Description_Hazard".Translate(tuning.hazardImmunityLevel),
             _ => (string)("CD_Description_" + kind).Translate()
         };

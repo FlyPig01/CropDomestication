@@ -25,7 +25,7 @@
   <CD_Upgrade_Yield>Rendimiento</CD_Upgrade_Yield>
   <CD_Upgrade_Growth>Crecimiento</CD_Upgrade_Growth>
   <CD_Upgrade_Lifespan>Longevidad</CD_Upgrade_Lifespan>
-  <CD_Upgrade_Shade>Sombra</CD_Upgrade_Shade>
+  <CD_Upgrade_Shade>Adaptación a la luz</CD_Upgrade_Shade>
   <CD_Upgrade_PoorSoil>Suelo pobre</CD_Upgrade_PoorSoil>
   <CD_Upgrade_Hazard>Resistencia ambiental</CD_Upgrade_Hazard>
   <CD_Upgrade_Beauty>Belleza</CD_Upgrade_Beauty>
@@ -52,10 +52,9 @@
   <CD_Description_Yield>Cada nivel aumenta el rendimiento del cultivo un 20 % respecto al nivel anterior; las cantidades fraccionarias se redondean hacia arriba, con un mínimo de 1 adicional. La cosecha final también depende del crecimiento, la salud de la planta, la dificultad y la habilidad Agricultura de quien cosecha.</CD_Description_Yield>
   <CD_Description_Growth>Hace que el cultivo crezca más rápido: cada nivel reduce un 10 % el tiempo de crecimiento actual.</CD_Description_Growth>
   <CD_Description_Lifespan>Alarga la vida del cultivo: cada nivel añade un 10 % de la vida útil actual, ignorando los días incompletos pero sumando al menos 1 día. La planta empieza a envejecer más tarde y un crecimiento más rápido nunca acorta esa vida útil.</CD_Description_Lifespan>
-  <CD_Description_Shade>Hace que el cultivo tolere mejor la sombra: cada nivel reduce su necesidad de luz. Con luz suficiente sigue creciendo de noche; la oscuridad prolongada aún puede matarlo.</CD_Description_Shade>
-  <CD_Description_PoorSoil>Hace que el cultivo sea menos exigente con el suelo: cada nivel reduce la fertilidad mínima necesaria y suaviza la ralentización por suelo pobre. En el nivel {0} obtiene adaptación a la hidroponía, de modo que cualquier cultivo salvo los árboles también puede crecer en hidroponía.</CD_Description_PoorSoil>
+  <CD_Description_Shade>Reduce la necesidad de luz del cultivo por nivel. Con luz suficiente, sigue creciendo de noche; la oscuridad prolongada aún puede matarlo. Los cultivos que morirían por la luz se vuelven inmunes al daño por luz en el nivel 1.</CD_Description_Shade>
+  <CD_Description_PoorSoil>Hace que el cultivo sea menos exigente con el suelo: cada nivel reduce la fertilidad mínima necesaria y suaviza la ralentización por suelo pobre.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Ayuda al cultivo a resistir condiciones duras: antes del nivel {0}, cada nivel reduce la probabilidad de contagiarse de plaga agrícola y de morir por lluvia tóxica. En el nivel {0}, el cultivo es inmune a ambas cosas, se elimina la plaga agrícola existente y puede crecer en suelo contaminado.</CD_Description_Hazard>
   <CD_Description_Beauty>Hace que el cultivo sea más agradable a la vista: cada nivel aumenta la belleza actual un 10 %, con al menos 1 punto extra. Los cultivos con una belleza exterior aparte también mejoran.</CD_Description_Beauty>
-  <CD_UnlockedHydroponic>{0} ha alcanzado el nivel {1} de tolerancia al suelo pobre y ha obtenido adaptación a la hidroponía: ahora puede crecer en hidroponía (se excluyen los árboles).</CD_UnlockedHydroponic>
   <CD_UnlockedHazardImmunity>{0} ha alcanzado el nivel {1} de resistencia ambiental: la plaga agrícola y la lluvia tóxica ya no pueden dañarlo, se elimina la plaga agrícola existente y puede crecer en suelo contaminado.</CD_UnlockedHazardImmunity>
 </LanguageData>

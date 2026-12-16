@@ -25,7 +25,7 @@
   <CD_Upgrade_Yield>Rendimento</CD_Upgrade_Yield>
   <CD_Upgrade_Growth>Crescimento</CD_Upgrade_Growth>
   <CD_Upgrade_Lifespan>Longevidade</CD_Upgrade_Lifespan>
-  <CD_Upgrade_Shade>Sombra</CD_Upgrade_Shade>
+  <CD_Upgrade_Shade>Adaptação à luz</CD_Upgrade_Shade>
   <CD_Upgrade_PoorSoil>Solo pobre</CD_Upgrade_PoorSoil>
   <CD_Upgrade_Hazard>Resistência ambiental</CD_Upgrade_Hazard>
   <CD_Upgrade_Beauty>Beleza</CD_Upgrade_Beauty>
@@ -52,10 +52,9 @@
   <CD_Description_Yield>Cada nível aumenta o rendimento da cultura em 20% em relação ao nível anterior; frações de unidade são arredondadas para cima, com pelo menos 1 a mais. A colheita final também depende do crescimento, da saúde da planta, da dificuldade e da habilidade Cultivo de quem colhe.</CD_Description_Yield>
   <CD_Description_Growth>Faz a cultura crescer mais rápido: cada nível encurta o tempo de crescimento atual em 10%.</CD_Description_Growth>
   <CD_Description_Lifespan>Prolonga a vida da cultura: cada nível adiciona 10% à vida útil atual, ignorando dias incompletos mas acrescentando pelo menos 1 dia. A planta começa a envelhecer mais tarde, e um crescimento mais rápido nunca encurta essa vida útil.</CD_Description_Lifespan>
-  <CD_Description_Shade>Torna a cultura mais tolerante à sombra: cada nível reduz sua necessidade de luz. Com luz suficiente, continua crescendo à noite; escuridão prolongada ainda pode matá-la.</CD_Description_Shade>
-  <CD_Description_PoorSoil>Torna a cultura menos exigente com o solo: cada nível reduz a fertilidade mínima exigida e suaviza a redução de crescimento em solo pobre. No nível {0}, ganha adaptação à hidroponia, então qualquer cultura exceto árvores também pode crescer em hidroponia.</CD_Description_PoorSoil>
+  <CD_Description_Shade>Reduz a necessidade de luz da cultura a cada nível. Com luz suficiente, continua crescendo à noite; escuridão prolongada ainda pode matá-la. Culturas que morreriam por causa da luz ficam imunes a danos de luz no nível 1.</CD_Description_Shade>
+  <CD_Description_PoorSoil>Torna a cultura menos exigente com o solo: cada nível reduz a fertilidade mínima exigida e suaviza a redução de crescimento em solo pobre.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Ajuda a cultura a suportar condições severas: antes do nível {0}, cada nível reduz a chance de pegar praga das plantações e de morrer por chuva tóxica. No nível {0}, a cultura fica imune às duas coisas, a praga das plantações existente é removida e ela pode crescer em solo poluído.</CD_Description_Hazard>
   <CD_Description_Beauty>Deixa a cultura mais agradável de se olhar: cada nível aumenta a beleza atual em 10%, com pelo menos 1 ponto a mais. Culturas com uma beleza externa separada também melhoram.</CD_Description_Beauty>
-  <CD_UnlockedHydroponic>{0} alcançou o nível {1} de tolerância a solo pobre e ganhou adaptação à hidroponia: agora pode crescer em hidroponia (exceto árvores).</CD_UnlockedHydroponic>
   <CD_UnlockedHazardImmunity>{0} alcançou o nível {1} de resistência ambiental: praga das plantações e chuva tóxica não podem mais feri-la, a praga das plantações existente é removida e ela pode crescer em solo poluído.</CD_UnlockedHazardImmunity>
 </LanguageData>

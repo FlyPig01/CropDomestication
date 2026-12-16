@@ -25,7 +25,7 @@
   <CD_Upgrade_Yield>Ertrag</CD_Upgrade_Yield>
   <CD_Upgrade_Growth>Wachstum</CD_Upgrade_Growth>
   <CD_Upgrade_Lifespan>Langlebigkeit</CD_Upgrade_Lifespan>
-  <CD_Upgrade_Shade>Schatten</CD_Upgrade_Shade>
+  <CD_Upgrade_Shade>Lichtanpassung</CD_Upgrade_Shade>
   <CD_Upgrade_PoorSoil>Karger Boden</CD_Upgrade_PoorSoil>
   <CD_Upgrade_Hazard>Umweltresistenz</CD_Upgrade_Hazard>
   <CD_Upgrade_Beauty>Schönheit</CD_Upgrade_Beauty>
@@ -52,10 +52,9 @@
   <CD_Description_Yield>Jede Stufe erhöht den Ertrag der Nutzpflanze gegenüber der vorherigen Stufe um 20 %; Bruchteile werden aufgerundet, wobei mindestens 1 zusätzlich hinzukommt. Der endgültige Ertrag hängt außerdem vom Wachstum, der Pflanzengesundheit, der Schwierigkeit und der Fähigkeit „Pflanzen“ des Erntenden ab.</CD_Description_Yield>
   <CD_Description_Growth>Macht die Nutzpflanze schneller: Jede Stufe verkürzt die aktuelle Wachstumszeit um 10 %.</CD_Description_Growth>
   <CD_Description_Lifespan>Verlängert das Leben der Nutzpflanze: Jede Stufe erhöht die aktuelle Lebensdauer um 10 %; angebrochene Tage werden abgerundet, aber mindestens 1 Tag kommt hinzu. Die Pflanze beginnt später zu altern, und schnelleres Wachstum verkürzt diese Lebensdauer nicht.</CD_Description_Lifespan>
-  <CD_Description_Shade>Macht die Nutzpflanze schattentoleranter: Jede Stufe senkt ihren Lichtbedarf. Bei genügend Licht wächst sie nachts weiter; dauerhafte Dunkelheit kann sie jedoch noch töten.</CD_Description_Shade>
-  <CD_Description_PoorSoil>Macht die Nutzpflanze anspruchsloser beim Boden: Jede Stufe senkt den Mindestfruchtbarkeitsbedarf und mildert die Wachstumsbremse auf kargem Boden. Ab Stufe {0} erhält sie Hydrokultur-Anpassung, sodass jede Nutzpflanze außer Bäumen auch in Hydrokultur wachsen kann.</CD_Description_PoorSoil>
+  <CD_Description_Shade>Senkt den Lichtbedarf der Nutzpflanze pro Stufe. Bei genügend Licht wächst sie nachts weiter; dauerhafte Dunkelheit kann sie jedoch noch töten. Nutzpflanzen, die normalerweise am Licht sterben, werden ab Stufe 1 immun gegen Lichtschäden.</CD_Description_Shade>
+  <CD_Description_PoorSoil>Macht die Nutzpflanze anspruchsloser, was den Boden betrifft: Jede Stufe senkt den Mindestfruchtbarkeitsbedarf und mildert die Wachstumsbremse auf kargem Boden.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Hilft der Nutzpflanze, raue Bedingungen zu überstehen: Vor Stufe {0} senkt jede Stufe das Risiko, sich mit Fäule zu infizieren und durch giftigen Fallout zu sterben. Ab Stufe {0} ist die Pflanze gegen beides immun, bestehende Fäule wird entfernt, und sie kann auf verschmutztem Boden wachsen.</CD_Description_Hazard>
   <CD_Description_Beauty>Macht die Nutzpflanze angenehmer fürs Auge: Jede Stufe erhöht die aktuelle Schönheit um 10 %, mindestens jedoch um 1 Punkt. Nutzpflanzen mit eigenem Schönheitswert im Freien werden ebenfalls schöner.</CD_Description_Beauty>
-  <CD_UnlockedHydroponic>{0} hat Stufe {1} der Anpassung an kargen Boden erreicht und Hydrokultur-Anpassung erhalten: Sie kann jetzt in Hydrokultur wachsen (Bäume ausgenommen).</CD_UnlockedHydroponic>
   <CD_UnlockedHazardImmunity>{0} hat Stufe {1} der Umweltresistenz erreicht: Fäule und giftiger Fallout können ihr nicht mehr schaden, bestehende Fäule wird entfernt, und sie kann auf verschmutztem Boden wachsen.</CD_UnlockedHazardImmunity>
 </LanguageData>

@@ -196,21 +196,8 @@ public sealed class CropDomesticationGameComponent : GameComponent
 
     private void NotifyCapabilityUnlocked(ThingDef crop, UpgradeKind kind, int oldLevel, int newLevel)
     {
-        DomesticationTuningDef tuning = UpgradeEffects.Tuning;
-        CropBaseline baseline = CropDefinitionState.Get(crop);
-        if (baseline == null)
-        {
-            return;
-        }
-
         string message = null;
-        if (kind == UpgradeKind.PoorSoil
-            && tuning.hydroponicUnlockLevel > 0 && oldLevel < tuning.hydroponicUnlockLevel && newLevel >= tuning.hydroponicUnlockLevel
-            && !baseline.IsTree && !baseline.SowTags.Contains(UpgradeEffects.HydroponicSowTag))
-        {
-            message = "CD_UnlockedHydroponic".Translate(crop.LabelCap, tuning.hydroponicUnlockLevel);
-        }
-        else if (kind == UpgradeKind.Hazard
+        if (kind == UpgradeKind.Hazard
             && oldLevel < UpgradeEffects.HazardImmunityLevel && newLevel >= UpgradeEffects.HazardImmunityLevel)
         {
             message = "CD_UnlockedHazardImmunity".Translate(crop.LabelCap, UpgradeEffects.HazardImmunityLevel);

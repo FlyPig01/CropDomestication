@@ -1,37 +1,37 @@
 [h2]Cómo funciona[/h2]
 [list]
-[*]Cada cosecha exitosa de una planta que sembraste da 1 punto de domesticación a ese cultivo, sin importar cuántas unidades produzca la cosecha.
-[*]Cada cultivo tiene su propia variedad, compartida por todos los mapas de una misma partida. Todas las mejoras comparten una misma escala de precios: 50 puntos por la primera, después 100, 150, 200 y así hasta 1,000 puntos por mejora. Resistencia ambiental se completa en el nivel 5. Otras mejoras suelen poder seguir subiendo, pero los cultivos que ya no necesitan luz terminan Sombra en el nivel 1.
-[*]Cuando un cultivo puede pagar una mejora, llega una carta en el juego. También puedes seleccionar una planta que hayas sembrado, una zona de cultivo o un lecho de hidroponía y hacer clic en Ver la variedad. La ventana compara los valores iniciales, actuales y del siguiente nivel.
+[*]Cada cosecha exitosa de una planta que sembraste da a ese cultivo 1 punto de domesticación.
+[*]Cada cultivo tiene su propia variedad: la primera mejora cuesta 50 puntos y las siguientes 100, 150, 200, etc., hasta 1,000 puntos por nivel. La Resistencia ambiental se completa en el nivel 5. Las demás mejoras suelen poder seguir subiendo; los cultivos que ya no necesitan luz terminan Adaptación a la luz en el nivel 1.
+[*]Cuando tengas suficientes puntos, recibirás una carta en el juego. Puedes mejorar en ese momento o dejarlo para después. También puedes seleccionar una planta que sembraste, una zona de cultivo o un lecho de hidroponía y hacer clic en Ver la variedad. La ventana compara los efectos iniciales, actuales y del siguiente nivel.
 [/list]
 
-[h2]Ocho formas de mejorar un cultivo[/h2]
+[h2]Ocho formas de domesticar un cultivo[/h2]
 [list]
-[*][b]Temperatura[/b] hace que un cultivo resista tanto el frío como el calor. Cada nivel baja 10 °C la temperatura mínima de crecimiento y la temperatura óptima mínima, y sube 10 °C la temperatura máxima de crecimiento y la temperatura óptima máxima. La siembra, el crecimiento y la pérdida de hojas por escarcha siguen estos valores.
-[*][b]Rendimiento[/b] aumenta un 20 % por nivel respecto al anterior; las fracciones se redondean hacia arriba y se añade como mínimo 1. La cosecha final también depende del crecimiento, la salud de la planta, la dificultad y la habilidad Agricultura de quien cosecha.
-[*][b]Crecimiento[/b] reduce el tiempo de crecimiento actual un 10 % por nivel. Un crecimiento más rápido nunca acorta la vida útil.
-[*][b]Longevidad[/b] añade un 10 % de la vida útil actual por nivel, ignorando los días incompletos pero sumando al menos 1 día. La planta empieza a envejecer más tarde.
-[*][b]Sombra[/b] reduce la necesidad de luz por nivel. Con luz suficiente, el cultivo sigue creciendo de noche; la oscuridad prolongada aún puede matarlo. Los cultivos que ya no necesitan luz (como el nutrifungus) completan esta mejora en el nivel 1.
-[*][b]Suelo pobre[/b] reduce la fertilidad mínima requerida y suaviza la ralentización por suelo pobre. En el nivel 5 obtiene adaptación a la hidroponía: cualquier cultivo salvo los árboles puede crecer en hidroponía.
-[*][b]Resistencia ambiental[/b] reduce en cada nivel anterior a 5 la probabilidad de contagiarse de plaga agrícola y de morir por lluvia tóxica. En el nivel 5 el cultivo es totalmente inmune a ambas cosas, se elimina la plaga agrícola existente y puede crecer en suelo contaminado. La mejora se completa en el nivel 5.
-[*][b]Belleza[/b] mejora la belleza actual un 10 % por nivel, con al menos 1 punto extra. Los cultivos que tienen una belleza exterior aparte también mejoran esa.
+[*][b]Temperatura[/b] hace que un cultivo resista tanto el frío como el calor: cada nivel baja 10 °C la temperatura mínima de crecimiento y la temperatura óptima mínima, y sube 10 °C la temperatura máxima de crecimiento y la temperatura óptima máxima. La siembra, el crecimiento y la pérdida de hojas por escarcha siguen estos valores.
+[*][b]Rendimiento[/b] aumenta un 20 % por nivel respecto al anterior, redondeando hacia arriba. La cosecha final también depende del crecimiento, la salud de la planta, la dificultad y la habilidad Agricultura de quien cosecha.
+[*][b]Crecimiento[/b] reduce el tiempo de crecimiento actual un 10 % por nivel.
+[*][b]Longevidad[/b] añade un 10 % de la vida útil actual por nivel, redondeando hacia abajo, pero sumando al menos 1 día.
+[*][b]Adaptación a la luz[/b] reduce la necesidad de luz por nivel. Con luz suficiente, el cultivo sigue creciendo de noche; la oscuridad prolongada aún puede matarlo. Los cultivos que morirían por la luz se vuelven inmunes al daño por luz en el nivel 1; ellos y los cultivos que ya no necesitan luz (como el nutrifungus) terminan esta mejora en el nivel 1.
+[*][b]Suelo pobre[/b] reduce la fertilidad mínima requerida y suaviza la ralentización por suelo pobre.
+[*][b]Resistencia ambiental[/b] reduce en cada nivel anterior a 5 la probabilidad de contagiarse de plaga agrícola y de morir por lluvia tóxica. En el nivel 5 el cultivo es totalmente inmune a ambas cosas, se elimina la plaga agrícola existente y puede crecer en suelo contaminado.
+[*][b]Belleza[/b] mejora la belleza actual un 10 % por nivel, con al menos 1 punto extra; los cultivos que tienen una belleza exterior aparte también la mejoran.
 [/list]
 
 [h2]¿Por qué las plantas silvestres de la misma especie se vuelven más fuertes?[/h2]
 En pocas palabras: por compatibilidad y comodidad. El mod modifica directamente la definición del cultivar completo. Así, los valores mejorados los leen las propias pantallas de información del juego, sin tener que mantener un estado por planta que es fácil que falle. Las plantas silvestres de la misma especie usan esa misma definición de cultivar, por eso también mejoran. Solo los cultivos que siembras y cosechas tú mismo otorgan puntos de domesticación.
 
 [h2]Valores y compatibilidad[/h2]
-El tiempo de crecimiento, las temperaturas, el rendimiento, la luz necesaria y la fertilidad del suelo mejorados aparecen directamente en la información de plantas y menús de cultivo del juego. Si usas Nice Plants Menu, sus estimaciones de temperatura y madurez también lo hacen. Las temperaturas óptimas se ven en la ventana de variedad y en Nice Plants Menu.
+El tiempo de crecimiento, las temperaturas, el rendimiento, la luz y la fertilidad requeridos mejorados se ven directamente en la información de plantas y menús de cultivo del juego. Si usas Nice Plants Menu, su estimación de temperatura y madurez también cambia. Las temperaturas óptimas se pueden ver en la ventana de la variedad y en Nice Plants Menu.
 
-Para RimWorld 1.7. Requiere Harmony. No necesita DLC. Compatible con las zonas de cultivo acuáticas, arenosas, de flores y de hongos de Vanilla Plants Expanded; se siguen aplicando sus reglas de terreno y plantación. La ventana de mejora solo muestra las opciones aplicables al cultivo seleccionado.
+Para RimWorld 1.7. Requiere Harmony y no necesita DLC. Compatible con las zonas de cultivo acuáticas, de arena, de flores y de hongos de Vanilla Plants Expanded; sus reglas de terreno y plantación siguen aplicando. La ventana de mejora solo muestra las opciones que sirven para el cultivo seleccionado.
 
 [h2]Partidas antiguas[/h2]
-Puedes añadir el mod a una partida existente. Solo los cultivos sembrados después de activarlo dan puntos; los que ya estaban plantados y las plantas silvestres no. Los antiguos niveles de Frío y Calor se fusionan en Temperatura usando el valor más alto. Los antiguos niveles de plaga agrícola pasan a Resistencia ambiental, y todo lo que supere el nivel 5 cuenta como nivel 5. Los puntos se conservan. El progreso y los niveles de variedad se guardan por partida.
+Puedes añadir el mod a una partida existente. Solo los cultivos sembrados después de activarlo empiezan a dar puntos; los que ya están plantados y las plantas silvestres no los dan. Los antiguos niveles de Frío y Calor se combinan en Temperatura usando el valor más alto; los antiguos niveles de plaga agrícola pasan a Resistencia ambiental, y los niveles superiores a 5 cuentan como nivel 5. Los puntos se conservan. El progreso y los niveles de variedad se guardan con cada partida.
 
 [h2]Inspiración y créditos[/h2]
-Crop Domestication se inspira en [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3049746470]Plant genetics[/url] de Adamas. Gracias a JamEstHamEst por mantener [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3537990347]Plant genetics (Continued)[/url].
+La idea de juego de Crop Domestication viene de [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3049746470]Plant genetics[/url], de Adamas. Gracias a JamEstHamEst por mantener [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3537990347]Plant genetics (Continued)[/url].
 
-Si disfrutas del cultivo selectivo, también puedes apoyar a Adamas y JamEstHamEst puntuando o marcando como favoritos sus elementos del Workshop, o dejándoles un comentario de agradecimiento.
+Si te gusta criar cultivos, puedes visitar las páginas del original y de la continuación para valorar, añadir a favoritos o dejar un comentario de agradecimiento a Adamas y JamEstHamEst.
 
 [h2]Código fuente y licencia[/h2]
-Crop Domestication es código abierto bajo la licencia MIT. El código fuente, la licencia completa y las instrucciones de compilación están disponibles en el [url=https://github.com/FlyPig01/CropDomestication]repositorio de GitHub[/url].
+Crop Domestication usa la licencia MIT. El código fuente, la licencia completa y las instrucciones de compilación están disponibles en el [url=https://github.com/FlyPig01/CropDomestication]repositorio de GitHub[/url].

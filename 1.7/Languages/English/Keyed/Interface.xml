@@ -25,7 +25,7 @@
   <CD_Upgrade_Yield>Yield</CD_Upgrade_Yield>
   <CD_Upgrade_Growth>Growth speed</CD_Upgrade_Growth>
   <CD_Upgrade_Lifespan>Longevity</CD_Upgrade_Lifespan>
-  <CD_Upgrade_Shade>Shade tolerance</CD_Upgrade_Shade>
+  <CD_Upgrade_Shade>Light adaptation</CD_Upgrade_Shade>
   <CD_Upgrade_PoorSoil>Poor soil tolerance</CD_Upgrade_PoorSoil>
   <CD_Upgrade_Hazard>Hazard resistance</CD_Upgrade_Hazard>
   <CD_Upgrade_Beauty>Beauty</CD_Upgrade_Beauty>
@@ -52,10 +52,9 @@
   <CD_Description_Yield>Each level makes the crop yield 20% more than the previous level, with partial items rounded up to at least 1. The final harvest still depends on growth, plant health, difficulty, and the harvester's Plants skill.</CD_Description_Yield>
   <CD_Description_Growth>Makes the crop grow faster: each level shortens the current growth time by 10%.</CD_Description_Growth>
   <CD_Description_Lifespan>Lets the crop live longer: each level adds 10% of the current lifespan, ignoring partial days but adding at least 1 day. The plant starts to age later, and faster growth never shortens that lifespan.</CD_Description_Lifespan>
-  <CD_Description_Shade>Makes the crop more shade-tolerant: each level lowers its light requirement. With enough light it keeps growing at night; prolonged darkness can still kill it.</CD_Description_Shade>
-  <CD_Description_PoorSoil>Makes the crop less picky about soil: each level lowers the minimum fertility requirement and reduces the slowdown from poor soil. At level {0} it gains hydroponic adaptation, so any crop except trees can also be grown in hydroponics.</CD_Description_PoorSoil>
+  <CD_Description_Shade>Lowers the crop's light requirement each level. With enough light it keeps growing at night; prolonged darkness can still kill it. Crops that would die from light become immune to light damage at level 1.</CD_Description_Shade>
+  <CD_Description_PoorSoil>Makes the crop less picky about soil: each level lowers the minimum fertility requirement and reduces the slowdown from poor soil.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Helps the crop endure harsh conditions: before level {0}, each level lowers the chance of catching blight and being killed by toxic fallout. At level {0}, the crop is immune to both, existing blight is cleared, and it can grow on polluted terrain.</CD_Description_Hazard>
   <CD_Description_Beauty>Makes the crop more pleasant to be around: each level improves current beauty by 10%, with at least 1 extra point. Crops with a separate outdoor beauty value improve it too.</CD_Description_Beauty>
-  <CD_UnlockedHydroponic>{0} reached Poor Soil Tolerance level {1} and gained hydroponic adaptation: it can now grow in hydroponics (trees excluded).</CD_UnlockedHydroponic>
   <CD_UnlockedHazardImmunity>{0} reached Hazard Resistance level {1}: blight and toxic fallout can no longer harm it, existing blight is cleared, and it can grow on polluted terrain.</CD_UnlockedHazardImmunity>
 </LanguageData>

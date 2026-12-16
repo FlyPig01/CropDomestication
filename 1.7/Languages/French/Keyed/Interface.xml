@@ -25,7 +25,7 @@
   <CD_Upgrade_Yield>Rendement</CD_Upgrade_Yield>
   <CD_Upgrade_Growth>Vitesse de croissance</CD_Upgrade_Growth>
   <CD_Upgrade_Lifespan>Longévité</CD_Upgrade_Lifespan>
-  <CD_Upgrade_Shade>Tolérance à l'ombre</CD_Upgrade_Shade>
+  <CD_Upgrade_Shade>Adaptation à la lumière</CD_Upgrade_Shade>
   <CD_Upgrade_PoorSoil>Sols pauvres</CD_Upgrade_PoorSoil>
   <CD_Upgrade_Hazard>Résistance environnementale</CD_Upgrade_Hazard>
   <CD_Upgrade_Beauty>Beauté</CD_Upgrade_Beauty>
@@ -52,10 +52,9 @@
   <CD_Description_Yield>Chaque niveau augmente le rendement de la culture de 20 % par rapport au niveau précédent ; les quantités fractionnaires sont arrondies à l'unité supérieure, avec au moins 1 de plus. La récolte finale dépend aussi de la croissance, de la santé de la plante, de la difficulté et de la compétence Agriculture du récolteur.</CD_Description_Yield>
   <CD_Description_Growth>Accélère la croissance de la culture : chaque niveau raccourcit le temps de croissance actuel de 10 %.</CD_Description_Growth>
   <CD_Description_Lifespan>Prolonge la vie de la culture : chaque niveau ajoute 10 % de la durée de vie actuelle, en ignorant les jours incomplets mais en ajoutant au moins 1 jour. La plante commence à vieillir plus tard, et une croissance plus rapide ne raccourcit pas cette durée de vie.</CD_Description_Lifespan>
-  <CD_Description_Shade>Rend la culture plus tolérante à l'ombre : chaque niveau réduit son besoin en lumière. Avec assez de lumière, elle continue de pousser la nuit ; une obscurité prolongée peut encore la tuer.</CD_Description_Shade>
-  <CD_Description_PoorSoil>Rend la culture moins exigeante sur le sol : chaque niveau réduit la fertilité minimale requise et atténue le ralentissement dû à un sol pauvre. Au niveau {0}, elle s'adapte à la culture hydroponique : toute culture, sauf les arbres, peut alors aussi pousser en hydroponie.</CD_Description_PoorSoil>
+  <CD_Description_Shade>Réduit le besoin en lumière de la culture à chaque niveau. Avec assez de lumière, elle continue de pousser la nuit ; une obscurité prolongée peut encore la tuer. Les cultures qui mourraient normalement de la lumière deviennent immunisées aux dégâts de lumière au niveau 1.</CD_Description_Shade>
+  <CD_Description_PoorSoil>Rend la culture moins exigeante envers le sol : chaque niveau réduit la fertilité minimale requise et atténue le ralentissement dû à un sol pauvre.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Aide la culture à supporter des conditions difficiles : avant le niveau {0}, chaque niveau réduit le risque d'attraper le mildiou et de mourir d'une pluie toxique. Au niveau {0}, la culture est immunisée contre les deux, le mildiou existant est éliminé et elle pousse sur un sol pollué.</CD_Description_Hazard>
   <CD_Description_Beauty>Rend la culture plus agréable à regarder : chaque niveau augmente la beauté actuelle de 10 %, avec au moins 1 point supplémentaire. Les cultures ayant une beauté extérieure distincte s'améliorent aussi.</CD_Description_Beauty>
-  <CD_UnlockedHydroponic>{0} a atteint le niveau {1} de tolérance aux sols pauvres et gagné l'adaptation à la culture hydroponique : elle peut maintenant pousser en hydroponie (arbres exclus).</CD_UnlockedHydroponic>
   <CD_UnlockedHazardImmunity>{0} a atteint le niveau {1} de résistance environnementale : le mildiou et la pluie toxique ne peuvent plus la blesser, le mildiou existant est éliminé et elle peut pousser sur un sol pollué.</CD_UnlockedHazardImmunity>
 </LanguageData>

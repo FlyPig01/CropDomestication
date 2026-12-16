@@ -25,7 +25,7 @@
   <CD_Upgrade_Yield>Plony</CD_Upgrade_Yield>
   <CD_Upgrade_Growth>Wzrost</CD_Upgrade_Growth>
   <CD_Upgrade_Lifespan>Długowieczność</CD_Upgrade_Lifespan>
-  <CD_Upgrade_Shade>Cień</CD_Upgrade_Shade>
+  <CD_Upgrade_Shade>Adaptacja do światła</CD_Upgrade_Shade>
   <CD_Upgrade_PoorSoil>Uboga gleba</CD_Upgrade_PoorSoil>
   <CD_Upgrade_Hazard>Odporność środowiskowa</CD_Upgrade_Hazard>
   <CD_Upgrade_Beauty>Uroda</CD_Upgrade_Beauty>
@@ -52,10 +52,9 @@
   <CD_Description_Yield>Każdy poziom zwiększa plon uprawy o 20% względem poprzedniego; częściowe jednostki są zaokrąglane w górę, przy czym dodaje się co najmniej 1. Ostateczny zbiór zależy też od wzrostu, zdrowia rośliny, trudności i umiejętności uprawy zbierającego.</CD_Description_Yield>
   <CD_Description_Growth>Przyspiesza wzrost uprawy: każdy poziom skraca bieżący czas wzrostu o 10%.</CD_Description_Growth>
   <CD_Description_Lifespan>Wydłuża życie uprawy: każdy poziom dodaje 10% bieżącej długości życia, pomijając niepełne dni, ale dodając co najmniej 1 dzień. Roślina zaczyna starzeć się później, a szybszy wzrost nie skraca tego czasu życia.</CD_Description_Lifespan>
-  <CD_Description_Shade>Zwiększa tolerancję uprawy na cień: każdy poziom obniża jej zapotrzebowanie na światło. Przy dostatecznym świetle rośnie dalej w nocy; dłuższa ciemność nadal może ją zabić.</CD_Description_Shade>
-  <CD_Description_PoorSoil>Powoduje, że uprawa jest mniej wybredna co do gleby: każdy poziom obniża minimalną wymaganą żyzność i łagodzi spowolnienie wzrostu na ubogiej glebie. Na poziomie {0} zyskuje adaptację do hydroponiki, więc każda uprawa poza drzewami może też rosnąć w hydroponice.</CD_Description_PoorSoil>
+  <CD_Description_Shade>Każdy poziom zmniejsza zapotrzebowanie uprawy na światło. Przy dostatecznym świetle rośnie dalej w nocy; dłuższa ciemność nadal może ją zabić. Uprawy, które giną od światła, od poziomu 1 są odporne na jego uszkodzenia.</CD_Description_Shade>
+  <CD_Description_PoorSoil>Czyni uprawę mniej wymagającą wobec gleby: każdy poziom obniża minimalną wymaganą żyzność i łagodzi spowolnienie wzrostu na ubogiej glebie.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Pomaga uprawie znosić surowe warunki: przed poziomem {0} każdy poziom obniża szansę zarażenia się zarazą w uprawach i śmierci od toksycznego opadu. Na poziomie {0} uprawa jest odporna na oba zagrożenia, istniejąca zaraza w uprawach zostaje usunięta, a ona może rosnąć na skażonej glebie.</CD_Description_Hazard>
   <CD_Description_Beauty>Czyni uprawę przyjemniejszą dla oka: każdy poziom podnosi bieżącą urodę o 10%, a co najmniej o 1 punkt. Uprawy z osobną urodą na zewnątrz też zyskują.</CD_Description_Beauty>
-  <CD_UnlockedHydroponic>Uprawa „{0}” osiągnęła poziom {1} tolerancji ubogiej gleby i zyskała adaptację do hydroponiki: może teraz rosnąć w hydroponice (z wyłączeniem drzew).</CD_UnlockedHydroponic>
   <CD_UnlockedHazardImmunity>Uprawa „{0}” osiągnęła poziom {1} odporności środowiskowej: zaraza w uprawach i toksyczny opad nie mogą już jej zaszkodzić, istniejąca zaraza w uprawach zostaje usunięta, a ona może rosnąć na skażonej glebie.</CD_UnlockedHazardImmunity>
 </LanguageData>

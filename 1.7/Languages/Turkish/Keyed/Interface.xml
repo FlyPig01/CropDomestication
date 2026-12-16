@@ -25,7 +25,7 @@
   <CD_Upgrade_Yield>Verim</CD_Upgrade_Yield>
   <CD_Upgrade_Growth>Büyüme</CD_Upgrade_Growth>
   <CD_Upgrade_Lifespan>Uzun ömür</CD_Upgrade_Lifespan>
-  <CD_Upgrade_Shade>Gölge</CD_Upgrade_Shade>
+  <CD_Upgrade_Shade>Işığa uyum</CD_Upgrade_Shade>
   <CD_Upgrade_PoorSoil>Verimsiz toprak</CD_Upgrade_PoorSoil>
   <CD_Upgrade_Hazard>Çevresel direnç</CD_Upgrade_Hazard>
   <CD_Upgrade_Beauty>Güzellik</CD_Upgrade_Beauty>
@@ -52,10 +52,9 @@
   <CD_Description_Yield>Her seviye, önceki seviyeye göre verimi %20 artırır; artan miktarın kesirli kısmı yukarı yuvarlanır ve en az 1 eklenir. Son hasat; büyüme, bitki sağlığı, zorluk ve toplayıcının Tarım becerisine de bağlıdır.</CD_Description_Yield>
   <CD_Description_Growth>Bitkinin daha hızlı büyümesini sağlar: her seviye mevcut büyüme süresini %10 kısaltır.</CD_Description_Growth>
   <CD_Description_Lifespan>Bitkinin ömrünü uzatır: her seviye mevcut ömrü %10 uzatır; tamamlanmamış günler yok sayılır ama en az 1 gün eklenir. Bitki daha geç yaşlanmaya başlar ve daha hızlı büyüme bu ömrü kısaltmaz.</CD_Description_Lifespan>
-  <CD_Description_Shade>Bitkinin gölgeye dayanıklılığını artırır: her seviye ışık ihtiyacını düşürür. Yeterli ışıkla gece de büyümeye devam eder; uzun süren karanlık onu yine de öldürebilir.</CD_Description_Shade>
-  <CD_Description_PoorSoil>Bitkiyi toprak seçmeyen hale getirir: her seviye minimum verimlilik ihtiyacını düşürür ve verimsiz toprakta büyüme yavaşlamasını hafifletir. {0}. seviyede hidroponik uyum kazanır; böylece ağaçlar dışındaki her bitki hidroponikte de yetiştirilebilir.</CD_Description_PoorSoil>
+  <CD_Description_Shade>Her seviye bitkinin ışık ihtiyacını azaltır. Yeterli ışıkla gece de büyümeye devam eder; uzun süren karanlık onu yine de öldürebilir. Işıktan ölecek bitkiler 1. seviyeden itibaren ışık hasarına bağışık olur.</CD_Description_Shade>
+  <CD_Description_PoorSoil>Bitkinin toprak seçiciliğini azaltır: her seviye gereken en düşük verimliliği düşürür ve verimsiz toprakta büyüme yavaşlamasını hafifletir.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Bitkinin zorlu koşullara dayanmasına yardımcı olur: {0}. seviyeden önce her seviye ekin hastalığına yakalanma ve toksik serpintiden ölme olasılığını düşürür. {0}. seviyede bitki ikisine de bağışıklık kazanır, mevcut ekin hastalığı temizlenir ve kirlenmiş toprakta büyüyebilir.</CD_Description_Hazard>
   <CD_Description_Beauty>Bitkiyi bakması daha hoş hale getirir: her seviye mevcut güzelliği %10 artırır, en az 1 puan ekler. Ayrı dış güzellik değeri olan bitkiler de güzelleşir.</CD_Description_Beauty>
-  <CD_UnlockedHydroponic>{0}, Verimsiz Toprak Toleransı {1}. seviyeye ulaştı ve hidroponik uyum kazandı: artık hidroponikte büyüyebilir (ağaçlar hariç).</CD_UnlockedHydroponic>
   <CD_UnlockedHazardImmunity>{0}, Çevresel Direnç {1}. seviyeye ulaştı: ekin hastalığı ve toksik serpinti artık ona zarar veremez, mevcut ekin hastalığı temizlenir ve kirlenmiş toprakta büyüyebilir.</CD_UnlockedHazardImmunity>
 </LanguageData>

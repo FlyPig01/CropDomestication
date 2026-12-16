@@ -26,6 +26,7 @@ internal sealed class CropBaseline
     public float FertilitySensitivity;
     public float HarvestAfterGrowth;
     public bool Sowable;
+    public bool DiesToLight;
     public Pollution Pollution;
     public bool Blightable;
     public bool DieFromToxicFallout;
@@ -176,6 +177,7 @@ internal static class CropDefinitionState
             FertilitySensitivity = plant.fertilitySensitivity,
             HarvestAfterGrowth = plant.harvestAfterGrowth,
             Sowable = plant.Sowable,
+            DiesToLight = plant.diesToLight,
             Pollution = plant.pollution,
             Blightable = plant.Blightable,
             DieFromToxicFallout = plant.dieFromToxicFallout,
@@ -190,7 +192,6 @@ internal static class CropDefinitionState
     {
         ThingDef crop = baseline.Crop;
         PlantProperties plant = crop.plant;
-        DomesticationTuningDef tuning = UpgradeEffects.Tuning;
 
         int temperatureLevel = GetLevel(state, crop, UpgradeKind.Temperature);
         int yieldLevel = GetLevel(state, crop, UpgradeKind.Yield);
@@ -222,20 +223,14 @@ internal static class CropDefinitionState
         plant.harvestYield = (float)UpgradeEffects.HarvestYield(baseline.HarvestYield, yieldLevel);
         plant.growMinGlow = UpgradeEffects.MinimumGlow(baseline.GrowMinGlow, shadeLevel);
         plant.growOptimalGlow = UpgradeEffects.OptimalGlow(baseline.GrowOptimalGlow, shadeLevel);
+        plant.diesToLight = baseline.DiesToLight && shadeLevel <= 0;
         plant.fertilityMin = UpgradeEffects.MinimumFertility(baseline.FertilityMin, poorSoilLevel);
 
         plant.harvestAfterGrowth = baseline.HarvestAfterGrowth;
 
-        List<string> sowTags = baseline.SowTags != null
+        plant.sowTags = baseline.SowTags != null
             ? new List<string>(baseline.SowTags)
             : new List<string>();
-        if (tuning.hydroponicUnlockLevel > 0 && poorSoilLevel >= tuning.hydroponicUnlockLevel
-            && baseline.Sowable && !baseline.IsTree && !sowTags.Contains(UpgradeEffects.HydroponicSowTag))
-        {
-            sowTags.Add(UpgradeEffects.HydroponicSowTag);
-        }
-
-        plant.sowTags = sowTags;
 
         bool hazardImmune = UpgradeEffects.IsHazardImmune(hazardLevel);
         plant.neverBlightable = baseline.NeverBlightable || hazardImmune;

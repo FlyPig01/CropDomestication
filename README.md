@@ -2,17 +2,17 @@
 
 ## 玩法 · Gameplay
 
-适用于 RimWorld 1.7 的作物育种模组。每收获一株自己播种的作物，就为该作物积累 1 点驯化点。用这些点数升级耐温、丰产、速生、长寿、耐阴、耐贫瘠、环境抗性和美观；每种作物独立成长，同一存档里的所有地图共享品系。第一次升级需要 50 点，之后逐级提高，最高时每级 1,000 点。
+适用于 RimWorld 1.7 的作物育种模组。每收获一株自己播种的作物，就为该作物积累 1 点驯化点。用这些点数升级耐温、丰产、速生、长寿、光照适应、耐贫瘠、环境抗性和美观；每种作物独立成长，同一存档里的所有地图共享品系。第一次升级需要 50 点，之后逐级提高，最高时每级 1,000 点。
 
-品系直接按作物种类来改：为了让升级后的数值与游戏原有的信息显示保持兼容，也免得逐株维护状态、让显示容易出错，模组直接修改整个作物的品系定义。因此，同种的野生作物也会跟着变强；但驯化点只来自你亲手播种并收获的作物。
+为了兼容性和省事，模组直接修改整个作物品系的定义，让升级后的数值由游戏原有的信息显示直接读取，不必逐株维护容易出错的状态。同种的野生作物也使用这份品系定义，所以会跟着变强；但驯化点只来自你亲手播种并收获的作物。
 
-环境抗性达到 5 级后，作物不再受枯萎病和有毒尘埃伤害，已有的枯萎病会被清除，还能在污染土地上生长；这项升级到此圆满。耐贫瘠达到 5 级，除了树木，作物可以种进水培盆。升级后的温度、生长时间、产量等数值会直接显示在游戏里的植株信息和种植菜单中，安装 Nice Plants Menu 时也会同步。
+环境抗性达到 5 级后，作物不再受枯萎病和有毒尘埃伤害，已有的枯萎病会被清除，还能在污染土地上生长。光照适应达到 1 级后，会被光照杀死的作物会免疫光照伤害。升级后的温度、生长时间、产量等数值会直接显示在游戏里的植株信息和种植菜单中，安装 Nice Plants Menu 时也会同步。
 
-RimWorld 1.7 mod for breeding your own crop cultivars. Every successful harvest of a player-sown plant earns 1 domestication point for that crop. Spend points to improve temperature tolerance, yield, growth speed, longevity, shade tolerance, poor-soil tolerance, hazard resistance, and beauty. Each crop grows its own cultivar, shared by all maps in a save. The first upgrade costs 50 points; each later upgrade costs more, up to 1,000 points per upgrade.
+RimWorld 1.7 mod for breeding your own crop cultivars. Every successful harvest of a player-sown plant earns 1 domestication point for that crop. Spend points to improve temperature tolerance, yield, growth speed, longevity, light adaptation, poor-soil tolerance, hazard resistance, and beauty. Each crop grows its own cultivar, shared by all maps in a save. The first upgrade costs 50 points; each later upgrade costs more, up to 1,000 points per upgrade.
 
-The cultivar is changed directly at the crop-species level: to keep upgraded values compatible with the game's own info displays, and to avoid maintaining per-plant state where it is easy to show wrong values, the mod modifies the whole cultivar definition. Wild plants of the same species therefore get stronger too, but only crops you sow and harvest earn domestication points.
+For compatibility and convenience, the mod changes the whole cultivar definition directly, so the game's existing info displays read the upgraded values without maintaining error-prone per-plant state. Wild plants of the same species share that definition and get stronger too, but only crops you sow and harvest earn domestication points.
 
-At Hazard Resistance level 5, a crop is fully immune to blight and toxic fallout, clears existing blight, and can grow on polluted terrain; that upgrade is then complete. At Poor Soil Tolerance level 5, any crop except trees can be grown in hydroponics. Upgraded temperatures, growth time, yield, and other values show up directly in the game's plant info and growing menus; Nice Plants Menu picks them up as well.
+At Hazard Resistance level 5, a crop is fully immune to blight and toxic fallout, clears existing blight, and can grow on polluted terrain. At Light Adaptation level 1, crops that would die from light become immune to light damage. Upgraded temperatures, growth time, yield, and other values show up directly in the game's plant info and growing menus; Nice Plants Menu picks them up as well.
 
 [Steam 创意工坊 · Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850257664) · [中文工坊文案](docs/workshop-zh-CN.txt) · [English Workshop description](docs/workshop-en.txt)
 

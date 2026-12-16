@@ -79,6 +79,22 @@ internal static class PlantGrowthPatches
         }
     }
 
+    [HarmonyPatch(typeof(Command_SetPlantToGrow), "WarnAsAppropriate")]
+    private static class LightImmuneCavePlantWarning
+    {
+        private static bool Prefix(ThingDef plantDef)
+        {
+            CropBaseline baseline = CropDefinitionState.Get(plantDef);
+            if (baseline?.DiesToLight != true)
+            {
+                return true;
+            }
+
+            int shadeLevel = CropDomesticationGameComponent.Current?.GetLevel(plantDef, UpgradeKind.Shade) ?? 0;
+            return shadeLevel <= 0;
+        }
+    }
+
     [HarmonyPatch(typeof(Plant), nameof(Plant.CropBlighted))]
     private static class ContractBlight
     {

@@ -14,7 +14,7 @@ namespace CropDomestication;
 /// <summary>
 /// Nice Plants Menu's maturity forecast ignores several cultivar effects.
 /// Patch its frost death test, toxic-fallout check, fertility growth factor,
-/// and the extra growing ticks that Shade Tolerance adds at night.
+/// and the extra growing ticks that Light adaptation adds at night.
 /// </summary>
 internal static class NicePlantsCompatibility
 {
@@ -168,7 +168,7 @@ internal static class NicePlantsCompatibility
 
         if (!replaced)
         {
-            Log.Error("[CropDomestication] Could not patch NicePlantsMenu's daily growth ticks for Shade Tolerance.");
+            Log.Error("[CropDomestication] Could not patch NicePlantsMenu's daily growth ticks for Light adaptation.");
         }
 
         return result;
@@ -241,7 +241,7 @@ internal static class NicePlantsCompatibility
 
         if (!replaced)
         {
-            Log.Error("[CropDomestication] Could not patch NicePlantsMenu's hydroponic growth ticks for Shade Tolerance.");
+            Log.Error("[CropDomestication] Could not patch NicePlantsMenu's hydroponic growth ticks for Light adaptation.");
         }
 
         return result;

@@ -41,13 +41,11 @@ public sealed class DomesticationTuningDef : Def
     public float fertilityLossFactorPerLevel = 0.75f;
     public float hazardRiskFactorPerLevel = 0.75f;
     public int hazardImmunityLevel = 5;
-    public int hydroponicUnlockLevel = 5;
     public double beautyPerLevel = 0.10;
 }
 
 internal static class UpgradeEffects
 {
-    internal const string HydroponicSowTag = "Hydroponic";
     internal const float MinimumGrowDays = 0.001f;
 
     internal static DomesticationTuningDef Tuning => DefDatabase<DomesticationTuningDef>.GetNamed("CD_Tuning");

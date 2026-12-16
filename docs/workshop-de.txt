@@ -1,37 +1,37 @@
 [h2]So funktioniert es[/h2]
 [list]
-[*]Jede erfolgreiche Ernte einer selbst angebauten Pflanze bringt dieser Nutzpflanze 1 Domestizierungspunkt ein – unabhängig davon, wie viele Einheiten die Ernte liefert.
-[*]Jede Nutzpflanze hat ihre eigene Sorte, die alle Karten eines Spielstands teilen. Alle Verbesserungen nutzen dieselbe Preisleiter: 50 Punkte für die erste, dann 100, 150, 200 und so weiter, bis zu 1.000 Punkten pro Verbesserung. Umweltresistenz ist auf Stufe 5 abgeschlossen. Andere Verbesserungen lassen sich normalerweise weiter steigern, doch Nutzpflanzen, die bereits kein Licht mehr brauchen, schließen die Schattentoleranz auf Stufe 1 ab.
-[*]Sobald eine Nutzpflanze sich eine Verbesserung leisten kann, trifft ein Brief im Spiel ein. Du kannst auch eine von dir angebaute Pflanze, eine Anbauzone oder eine Hydrokultur auswählen und auf „Sorte ansehen“ klicken. Das Fenster vergleicht die Ausgangswerte, die aktuellen Werte und die nächste Stufe nebeneinander.
+[*]Jede erfolgreiche Ernte einer selbst gesäten Nutzpflanze bringt dieser 1 Domestizierungspunkt ein.
+[*]Jede Nutzpflanze hat ihre eigene Sorte: Die erste Verbesserung kostet 50 Punkte, dann 100, 150, 200 und so weiter, bis zu 1.000 Punkte pro Stufe. Umweltresistenz ist auf Stufe 5 abgeschlossen. Andere Verbesserungen lassen sich meist weiter steigern; Nutzpflanzen, die ohnehin kein Licht brauchen, schließen die Lichtanpassung auf Stufe 1 ab.
+[*]Wenn du genug Punkte hast, bekommst du einen Brief im Spiel. Du kannst sofort verbessern oder es später tun. Außerdem kannst du eine von dir gesäte Pflanze, eine Anbauzone oder ein Hydrokulturbecken auswählen und auf „Sorte ansehen“ klicken. Das Fenster stellt die Wirkung der Ausgangs-, der aktuellen und der nächsten Stufe gegenüber.
 [/list]
 
 [h2]Acht Wege, eine Nutzpflanze zu verbessern[/h2]
 [list]
-[*][b]Temperaturtoleranz[/b] macht eine Nutzpflanze sowohl kältefest als auch hitzebeständig. Jede Stufe senkt die minimale Wachstumstemperatur und die minimale Optimaltemperatur um 10 °C und erhöht die maximale Wachstumstemperatur und die maximale Optimaltemperatur um 10 °C. Aussaat, Wachstum und Frostschäden an den Blättern richten sich nach diesen Werten.
-[*][b]Ertrag[/b] bringt 20 % mehr als die vorherige Stufe; Bruchteile werden aufgerundet, wobei mindestens 1 zusätzlich geerntet wird. Die endgültige Ernte hängt außerdem vom Wachstum, der Pflanzengesundheit, der Schwierigkeit und der Fähigkeit „Pflanzen“ des Erntenden ab.
-[*][b]Wachstumsgeschwindigkeit[/b] verkürzt die aktuelle Wachstumszeit pro Stufe um 10 %. Schnelleres Wachstum verkürzt niemals die Lebensdauer.
-[*][b]Langlebigkeit[/b] fügt pro Stufe 10 % der aktuellen Lebensdauer hinzu; angebrochene Tage werden abgerundet, aber mindestens 1 Tag kommt hinzu. Die Pflanze beginnt später zu altern.
-[*][b]Schattentoleranz[/b] senkt den Lichtbedarf pro Stufe. Bei genügend Licht wächst die Nutzpflanze nachts weiter; dauerhafte Dunkelheit kann sie noch töten. Nutzpflanzen, die bereits kein Licht brauchen (etwa der Nährpilz), schließen diese Verbesserung auf Stufe 1 ab.
-[*][b]Anpassung an kargen Boden[/b] senkt den Mindestfruchtbarkeitsbedarf und mildert die Wachstumsbremse auf kargem Boden. Ab Stufe 5 gibt es Hydrokultur-Anpassung: Jede Nutzpflanze außer Bäumen kann in Hydrokultur wachsen.
-[*][b]Umweltresistenz[/b] senkt auf jeder Stufe vor 5 das Risiko, Fäule zu bekommen und an giftigem Fallout zu sterben. Auf Stufe 5 ist die Nutzpflanze gegen beides vollständig immun, bestehende Fäule wird entfernt und sie kann auf verschmutztem Boden wachsen. Die Verbesserung ist auf Stufe 5 abgeschlossen.
-[*][b]Schönheit[/b] verbessert die aktuelle Schönheit um 10 % pro Stufe, mindestens um 1 Punkt. Nutzpflanzen mit eigenem Schönheitswert im Freien verbessern auch diesen.
+[*][b]Temperaturtoleranz[/b] macht eine Nutzpflanze kälte- und hitzebeständiger: Jede Stufe senkt die minimale Wachstumstemperatur und die minimale Optimaltemperatur um 10 °C und erhöht die maximale Wachstumstemperatur und die maximale Optimaltemperatur um 10 °C. Aussaat, Wachstum und Frostschäden an den Blättern richten sich nach diesen Werten.
+[*][b]Ertrag[/b] erhöht den Ertrag pro Stufe um 20 % gegenüber der vorherigen Stufe; Bruchteile werden aufgerundet. Die endgültige Ernte hängt außerdem vom Wachstum, der Pflanzengesundheit, der Schwierigkeit und der Fähigkeit „Pflanzen“ des Erntenden ab.
+[*][b]Wachstumsgeschwindigkeit[/b] verkürzt die aktuelle Wachstumszeit pro Stufe um 10 %.
+[*][b]Langlebigkeit[/b] fügt pro Stufe 10 % der aktuellen Lebensdauer hinzu; angebrochene Tage werden abgerundet, aber mindestens 1 Tag kommt hinzu.
+[*][b]Lichtanpassung[/b] senkt den Lichtbedarf pro Stufe. Bei genügend Licht wächst die Nutzpflanze nachts weiter; dauerhafte Dunkelheit kann sie noch töten. Nutzpflanzen, die am Licht sterben würden, werden ab Stufe 1 immun gegen Lichtschäden; sie und Nutzpflanzen, die ohnehin kein Licht brauchen (etwa der Nährpilz), schließen die Verbesserung auf Stufe 1 ab.
+[*][b]Anpassung an kargen Boden[/b] senkt den Mindestfruchtbarkeitsbedarf und mildert die Wachstumsbremse auf kargem Boden.
+[*][b]Umweltresistenz[/b] senkt auf jeder Stufe vor 5 das Risiko, Fäule zu bekommen und an giftigem Fallout zu sterben. Auf Stufe 5 ist die Nutzpflanze gegen beides vollständig immun, bestehende Fäule wird entfernt und sie kann auf verschmutztem Boden wachsen.
+[*][b]Schönheit[/b] verbessert die aktuelle Schönheit um 10 % pro Stufe, mindestens um 1 Punkt; Nutzpflanzen mit eigenem Schönheitswert im Freien verbessern auch diesen.
 [/list]
 
 [h2]Warum werden wilde Pflanzen derselben Art stärker?[/h2]
 Einfach gesagt: aus Kompatibilität und Bequemlichkeit. Die Mod ändert die Definition des ganzen Kultivars direkt. Dadurch lesen die vorhandenen Informationsanzeigen des Spiels die verbesserten Werte, statt dass wir sie pro Pflanze in einem fehleranfälligen Zustand pflegen müssen. Wilde Pflanzen derselben Art nutzen dieselbe Kultivar-Definition und werden deshalb auch stärker. Domestizierungspunkte gibt es nur für Pflanzen, die du selbst säst und erntest.
 
 [h2]Werte und Kompatibilität[/h2]
-Verbesserte Wachstumszeit, Temperaturen, Ertrag, Lichtbedarf und Bodenfruchtbarkeitsbedarf erscheinen direkt in den Pflanzeninfos und Anbaumenüs des Spiels. Wenn du Nice Plants Menu nutzt, folgen auch dessen Temperatur- und Reifeeinschätzungen. Optimaltemperaturen stehen im Sortenfenster und in Nice Plants Menu.
+Verbesserte Wachstumszeit, Temperaturen, Ertrag, Licht- und Bodenfruchtbarkeitsbedarf werden direkt in den Pflanzeninfos und Anbaumenüs des Spiels angezeigt. Wenn du Nice Plants Menu nutzt, ändern sich auch die dort angezeigten Temperatur- und Reifeeinschätzungen. Optimaltemperaturen stehen im Sortenfenster und in Nice Plants Menu.
 
-Für RimWorld 1.7. Benötigt Harmony. Keine DLC erforderlich. Unterstützt die Anbauzonen für Wasser, Sand, Blumen und Pilze aus Vanilla Plants Expanded; deren Gelände- und Pflanzregeln gelten weiterhin. Das Verbesserungsfenster zeigt nur Optionen, die für die ausgewählte Nutzpflanze gelten.
+Für RimWorld 1.7. Benötigt Harmony; keine DLC erforderlich. Unterstützt die Anbauzonen für Wasser, Sand, Blumen und Pilze aus Vanilla Plants Expanded; deren Gelände- und Pflanzregeln gelten weiterhin. Das Verbesserungsfenster zeigt nur Optionen, die für die ausgewählte Nutzpflanze gelten.
 
 [h2]Alte Spielstände[/h2]
-Du kannst die Mod zu einem laufenden Spielstand hinzufügen. Nur Nutzpflanzen, die du nach dem Aktivieren säst, verdienen Punkte; bereits im Boden stehende Nutzpflanzen und wilde Pflanzen tun das nicht. Alte Stufen von Kälte und Hitze werden nach dem höheren Wert in Temperaturtoleranz zusammengeführt. Alte Fäule-Stufen werden zu Umweltresistenz; alles über Stufe 5 zählt als Stufe 5. Punkte bleiben erhalten. Fortschritt und Sortenstufen werden pro Spielstand gespeichert.
+Du kannst die Mod zu einem bestehenden Spielstand hinzufügen. Nur Nutzpflanzen, die du nach dem Aktivieren säst, verdienen Punkte; bereits im Boden stehende und wilde Pflanzen tun das nicht. Alte Stufen von Kälte und Hitze werden nach dem höheren Wert in Temperaturtoleranz zusammengeführt. Alte Fäulestufen werden zu Umweltresistenz; alles über Stufe 5 zählt als Stufe 5. Punkte bleiben erhalten. Fortschritt und Sortenstufen werden pro Spielstand gespeichert.
 
 [h2]Inspiration und Dank[/h2]
 Crop Domestication wurde von Adamas' [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3049746470]Plant genetics[/url] inspiriert. Danke an JamEstHamEst für die Pflege von [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3537990347]Plant genetics (Continued)[/url].
 
-Wenn dir das Züchten von Nutzpflanzen Freude macht, kannst du Adamas und JamEstHamEst auch unterstützen, indem du ihre Workshop-Einträge bewertest, als Favorit markierst oder einen Dankeskommentar hinterlässt.
+Wenn dir das Züchten von Nutzpflanzen Freude macht, kannst du auf den Seiten der Original- und der Folgeversion Adamas und JamEstHamEst mit einer Bewertung, einem Favoriteneintrag oder einem Dankeskommentar unterstützen.
 
 [h2]Quellcode und Lizenz[/h2]
-Crop Domestication ist Open Source unter der MIT-Lizenz. Quellcode, vollständiger Lizenztext und Bauanleitungen findest du im [url=https://github.com/FlyPig01/CropDomestication]GitHub-Repository[/url].
+Crop Domestication nutzt die MIT-Lizenz. Quellcode, vollständiger Lizenztext und Bauanleitungen findest du im [url=https://github.com/FlyPig01/CropDomestication]GitHub-Repository[/url].

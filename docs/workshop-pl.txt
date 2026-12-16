@@ -1,20 +1,20 @@
 [h2]Jak to działa[/h2]
 [list]
-[*]Każdy udany zbiór rośliny, którą sam zasiałeś, daje tej uprawie 1 punkt udomowienia — niezależnie od liczby zebranych sztuk.
-[*]Każda uprawa ma własną odmianę, wspólną dla wszystkich map w zapisie. Wszystkie ulepszenia korzystają z jednej drabiny cen: 50 punktów za pierwsze, potem 100, 150, 200 i tak dalej, aż do 1 000 punktów za ulepszenie. Odporność środowiskowa kończy się na poziomie 5. Inne ulepszenia zwykle można dalej podnosić, ale uprawy, które nie potrzebują już światła, kończą Cień na poziomie 1.
-[*]Gdy uprawę stać na ulepszenie, przychodzi list w grze. Możesz też wybrać zasianą roślinę, strefę uprawy lub hydroponikę i kliknąć „Zobacz odmianę”. Okno zestawia obok siebie wartości początkowe, bieżące i następnego poziomu.
+[*]Każdy udany zbiór rośliny, którą sam zasiałeś, daje tej uprawie 1 punkt udomowienia.
+[*]Każda uprawa ma własną odmianę: pierwsze ulepszenie kosztuje 50 punktów, potem 100, 150, 200…, aż do maksymalnie 1 000 punktów za poziom. Odporność środowiskowa kończy się na poziomie 5. Inne ulepszenia zwykle można podnosić dalej; uprawy, które nie potrzebują światła, kończą Adaptację do światła na poziomie 1.
+[*]Gdy masz dość punktów, dostajesz list w grze. Możesz od razu ulepszyć albo odłożyć to na później. Możesz też wybrać roślinę, którą sam zasiałeś, strefę uprawy lub hydroponikę i kliknąć „Zobacz odmianę”. Okno zestawia obok siebie efekty początkowe, bieżące i następnego poziomu.
 [/list]
 
-[h2]Osiem sposobów na ulepszenie uprawy[/h2]
+[h2]Osiem sposobów na udomowienie uprawy[/h2]
 [list]
-[*][b]Temperatura[/b] czyni uprawę odporną zarówno na chłód, jak i na upał. Każdy poziom obniża minimalną temperaturę wzrostu i minimalną optymalną o 10°C oraz podnosi maksymalną temperaturę wzrostu i maksymalną optymalną o 10°C. Siew, wzrost i utrata liści od mrozu zależą od tych wartości.
-[*][b]Plony[/b] rosną o 20% względem poprzedniego poziomu; częściowe jednostki są zaokrąglane w górę, a co najmniej 1 jest dodawane. Ostateczny zbiór zależy też od wzrostu, zdrowia rośliny, trudności oraz umiejętności uprawy zbierającego.
-[*][b]Wzrost[/b] skraca bieżący czas wzrostu o 10% za poziom. Szybszy wzrost nigdy nie skraca życia.
-[*][b]Długowieczność[/b] dodaje 10% bieżącej długości życia za poziom, pomijając niepełne dni, ale dodając co najmniej 1 dzień. Roślina zaczyna starzeć się później.
-[*][b]Cień[/b] obniża zapotrzebowanie na światło za każdy poziom. Przy dostatecznym świetle uprawa rośnie dalej w nocy; dłuższa ciemność może ją nadal zabić. Uprawy, które nie potrzebują już światła (np. nutrifungus), kończą to ulepszenie na poziomie 1.
-[*][b]Uboga gleba[/b] obniża minimalne wymagania dotyczące żyzności gleby i łagodzi spowolnienie wzrostu na ubogiej glebie. Na poziomie 5 zyskuje adaptację do hydroponiki: każda uprawa poza drzewami może rosnąć w hydroponice.
-[*][b]Odporność środowiskowa[/b] na każdym poziomie przed 5 obniża szansę na zarazę w uprawach i śmierć od toksycznego opadu. Na poziomie 5 uprawa jest całkowicie odporna na oba zagrożenia, istniejąca zaraza zostaje usunięta i rośnie na skażonej glebie. Ulepszenie kończy się na poziomie 5.
-[*][b]Uroda[/b] poprawia bieżącą urodę o 10% za poziom, ale co najmniej o 1 punkt. Uprawy z osobną urodą na zewnątrz też ją poprawiają.
+[*][b]Temperatura[/b] czyni uprawę odporną zarówno na chłód, jak i na upał: każdy poziom obniża minimalną temperaturę wzrostu i minimalną optymalną o 10°C oraz podnosi maksymalną temperaturę wzrostu i maksymalną optymalną o 10°C. Siew, wzrost i utrata liści od mrozu zależą od tych wartości.
+[*][b]Plony[/b] rosną o 20% za poziom względem poprzedniego, zaokrąglając w górę. Ostateczny zbiór zależy też od wzrostu, zdrowia rośliny, trudności oraz umiejętności uprawy zbierającego.
+[*][b]Wzrost[/b] skraca bieżący czas wzrostu o 10% za poziom.
+[*][b]Długowieczność[/b] dodaje 10% bieżącej długości życia za poziom, zaokrąglając w dół, ale dodając co najmniej 1 dzień.
+[*][b]Adaptacja do światła[/b] obniża wymagania świetlne za każdy poziom. Przy dostatecznym świetle uprawa rośnie dalej w nocy; dłuższa ciemność nadal może ją zabić. Uprawy, które giną od światła, od poziomu 1 stają się odporne na uszkodzenia świetlne; one i uprawy, które nie potrzebują już światła (np. nutrifungus), kończą to ulepszenie na poziomie 1.
+[*][b]Uboga gleba[/b] obniża minimalne wymagania dotyczące żyzności gleby i łagodzi spowolnienie wzrostu na ubogiej glebie.
+[*][b]Odporność środowiskowa[/b] na każdym poziomie przed 5 obniża szansę na zarazę w uprawach i śmierć od toksycznego opadu. Na poziomie 5 uprawa jest całkowicie odporna na oba zagrożenia, istniejąca zaraza zostaje usunięta i rośnie na skażonej glebie.
+[*][b]Uroda[/b] poprawia bieżącą urodę o 10% za poziom, ale co najmniej o 1 punkt; uprawy z osobną urodą na zewnątrz też ją poprawiają.
 [/list]
 
 [h2]Dlaczego dzikie rośliny tego samego gatunku stają się silniejsze?[/h2]
