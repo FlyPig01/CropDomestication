@@ -14,7 +14,7 @@ namespace CropDomestication;
 /// <summary>
 /// Nice Plants Menu's maturity forecast ignores several cultivar effects.
 /// Patch its frost death test, toxic-fallout check, fertility growth factor,
-/// and the extra growing ticks that Light adaptation adds at night.
+/// and VPE's custom temperature curves.
 /// </summary>
 internal static class NicePlantsCompatibility
 {
@@ -27,11 +27,10 @@ internal static class NicePlantsCompatibility
         }
 
         PatchTranspiler(harmony, growUtility, "SimulateDay", nameof(PatchFrostLimit));
-        PatchTranspiler(harmony, growUtility, "SimulateDay", nameof(PatchShadeLightTicks));
+        PatchTranspiler(harmony, growUtility, "SimulateDay", nameof(PatchTemperatureFactorCalls));
         PatchTranspiler(harmony, growUtility, "CalculateDaysToHarvest", nameof(PatchToxicCheck));
         PatchTranspiler(harmony, growUtility, "CalculateDaysToHarvest", nameof(PatchFertilityCalls));
         PatchTranspiler(harmony, growUtility, "CalculateHydroponics", nameof(PatchFertilityCalls));
-        PatchTranspiler(harmony, growUtility, "CalculateHydroponics", nameof(PatchHydroponicShadeTicks));
     }
 
     private static void PatchTranspiler(Harmony harmony, Type growUtility, string methodName, string transpilerName)
@@ -142,45 +141,6 @@ internal static class NicePlantsCompatibility
             || !UpgradeEffects.IsHazardImmune(state.GetLevel(plant, UpgradeKind.Hazard));
     }
 
-    private static IEnumerable<CodeInstruction> PatchShadeLightTicks(IEnumerable<CodeInstruction> instructions)
-    {
-        MethodInfo shadeTicks = AccessTools.Method(typeof(NicePlantsCompatibility), nameof(ShadeDayTicks));
-        var result = new List<CodeInstruction>();
-        bool replaced = false;
-
-        foreach (CodeInstruction instruction in instructions)
-        {
-            if (instruction.opcode == OpCodes.Ldc_I4 && instruction.operand is int ticks && ticks == 32500)
-            {
-                // The original constant can be a branch target; keep its labels
-                // attached to the first replacement instruction.
-                instruction.opcode = OpCodes.Ldarg_2;
-                instruction.operand = null;
-                result.Add(instruction);
-                result.Add(new CodeInstruction(OpCodes.Call, shadeTicks));
-                replaced = true;
-            }
-            else
-            {
-                result.Add(instruction);
-            }
-        }
-
-        if (!replaced)
-        {
-            Log.Error("[CropDomestication] Could not patch NicePlantsMenu's daily growth ticks for Light adaptation.");
-        }
-
-        return result;
-    }
-
-    private static int ShadeDayTicks(ThingDef plant)
-    {
-        bool keepsGrowingAtNight = plant != null
-            && (CropDomesticationGameComponent.Current?.GetLevel(plant, UpgradeKind.Shade) ?? 0) > 0;
-        return keepsGrowingAtNight ? 60000 : 32500;
-    }
-
     private static IEnumerable<CodeInstruction> PatchFertilityCalls(IEnumerable<CodeInstruction> instructions)
     {
         MethodInfo original = AccessTools.Method(typeof(PlantUtility), nameof(PlantUtility.GrowthRateFactorFor_Fertility),
@@ -217,40 +177,60 @@ internal static class NicePlantsCompatibility
             : UpgradeEffects.FertilityMultiplier(plant, fertility, level);
     }
 
-    private static IEnumerable<CodeInstruction> PatchHydroponicShadeTicks(IEnumerable<CodeInstruction> instructions)
+    private static IEnumerable<CodeInstruction> PatchTemperatureFactorCalls(IEnumerable<CodeInstruction> instructions)
     {
-        MethodInfo shadeTicks = AccessTools.Method(typeof(NicePlantsCompatibility), nameof(ShadeHydroponicTicks));
+        MethodInfo original = AccessTools.Method(typeof(PlantUtility), nameof(PlantUtility.GrowthRateFactorFor_Temperature),
+            new[] { typeof(ThingDef), typeof(float) });
+        MethodInfo replacement = AccessTools.Method(typeof(NicePlantsCompatibility), nameof(AdjustedTemperatureFactor));
         var result = new List<CodeInstruction>();
         bool replaced = false;
 
         foreach (CodeInstruction instruction in instructions)
         {
-            if (instruction.opcode == OpCodes.Ldc_R4 && instruction.operand is float ticks && ticks == 32500f)
+            if (instruction.opcode == OpCodes.Call && Equals(instruction.operand, original))
             {
-                instruction.opcode = OpCodes.Ldarg_1;
-                instruction.operand = null;
-                result.Add(instruction);
-                result.Add(new CodeInstruction(OpCodes.Call, shadeTicks));
+                instruction.operand = replacement;
                 replaced = true;
             }
-            else
-            {
-                result.Add(instruction);
-            }
+
+            result.Add(instruction);
         }
 
         if (!replaced)
         {
-            Log.Error("[CropDomestication] Could not patch NicePlantsMenu's hydroponic growth ticks for Light adaptation.");
+            Log.Error("[CropDomestication] Could not patch NicePlantsMenu's temperature growth factor.");
         }
 
         return result;
     }
 
-    private static float ShadeHydroponicTicks(ThingDef plant)
+    private static float AdjustedTemperatureFactor(ThingDef plant, float temperature)
     {
-        bool keepsGrowingAtNight = plant != null
-            && (CropDomesticationGameComponent.Current?.GetLevel(plant, UpgradeKind.Shade) ?? 0) > 0;
-        return keepsGrowingAtNight ? 60000f : 32500f;
+        if (plant?.plant == null)
+        {
+            return PlantUtility.GrowthRateFactorFor_Temperature(plant, temperature);
+        }
+
+        bool winterResistant = VpeCompatibility.IsWinterResistant(plant);
+        bool highTempAffected = VpeCompatibility.IsHighTempAffected(plant);
+        if (!winterResistant && !highTempAffected)
+        {
+            return PlantUtility.GrowthRateFactorFor_Temperature(plant, temperature);
+        }
+
+        // VPE calls GrowthSeasonNow before applying its temperature curve.
+        // Reproduce that gate with the forecast's average daily temperature.
+        bool inSeason = temperature > plant.plant.minGrowthTemperature
+            && temperature < plant.plant.maxGrowthTemperature;
+        if (!inSeason)
+        {
+            return winterResistant ? 0.1f : 0f;
+        }
+
+        int level = CropDomesticationGameComponent.Current?.GetLevel(plant, UpgradeKind.Temperature) ?? 0;
+        float shift = UpgradeEffects.Tuning.temperaturePerLevel * level;
+        return winterResistant
+            ? VpeCompatibility.WinterFactor(temperature, shift)
+            : VpeCompatibility.HighTempFactor(temperature, shift);
     }
 }

@@ -82,16 +82,36 @@ internal static class PlantGrowthPatches
     [HarmonyPatch(typeof(Command_SetPlantToGrow), "WarnAsAppropriate")]
     private static class LightImmuneCavePlantWarning
     {
-        private static bool Prefix(ThingDef plantDef)
+        private static void Prefix(ThingDef plantDef, out bool __state)
         {
+            __state = false;
             CropBaseline baseline = CropDefinitionState.Get(plantDef);
             if (baseline?.DiesToLight != true)
             {
-                return true;
+                return;
             }
 
             int shadeLevel = CropDomesticationGameComponent.Current?.GetLevel(plantDef, UpgradeKind.Shade) ?? 0;
-            return shadeLevel <= 0;
+            if (shadeLevel <= 0)
+            {
+                return;
+            }
+
+            // The original warning block also handles missing grower skill.
+            // Only hide the light warning, after the skill warning has run.
+            __state = plantDef.plant.cavePlant;
+            if (__state)
+            {
+                plantDef.plant.cavePlant = false;
+            }
+        }
+
+        private static void Postfix(ThingDef plantDef, bool __state)
+        {
+            if (__state)
+            {
+                plantDef.plant.cavePlant = true;
+            }
         }
     }
 

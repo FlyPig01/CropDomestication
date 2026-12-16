@@ -27,6 +27,7 @@ public sealed class CropDomesticationGameComponent : GameComponent
     private List<string> progressKeys;
     private List<CropProgress> progressValues;
     private HashSet<int> playerSownPlants = new();
+    private int notificationMigrationVersion = 1;
 
     public CropDomesticationGameComponent(Game game)
     {
@@ -192,6 +193,41 @@ public sealed class CropDomesticationGameComponent : GameComponent
             }
         }
 
+        RepairInvalidGrowerSelections();
+    }
+
+    private static void RepairInvalidGrowerSelections()
+    {
+        foreach (Map map in Find.Maps)
+        {
+            if (map?.listerBuildings == null)
+            {
+                continue;
+            }
+
+            foreach (Building building in map.listerBuildings.allBuildingsColonist)
+            {
+                if (building is not Building_PlantGrower grower)
+                {
+                    continue;
+                }
+
+                BuildingProperties buildingDef = grower.def.building;
+                string sowTag = buildingDef?.sowTag;
+                ThingDef selected = grower.GetPlantDefToGrow();
+                if (sowTag.NullOrEmpty() || selected == null
+                    || selected.plant?.sowTags?.Contains(sowTag) == true)
+                {
+                    continue;
+                }
+
+                ThingDef fallback = buildingDef.defaultPlantToGrow;
+                if (fallback?.plant?.sowTags?.Contains(sowTag) == true)
+                {
+                    grower.SetPlantDefToGrow(fallback);
+                }
+            }
+        }
     }
 
     private void NotifyCapabilityUnlocked(ThingDef crop, UpgradeKind kind, int oldLevel, int newLevel)
@@ -231,6 +267,7 @@ public sealed class CropDomesticationGameComponent : GameComponent
     {
         Scribe_Collections.Look(ref progress, "cropProgress", LookMode.Value, LookMode.Deep, ref progressKeys, ref progressValues);
         Scribe_Collections.Look(ref playerSownPlants, "playerSownPlants", LookMode.Value);
+        Scribe_Values.Look(ref notificationMigrationVersion, "notificationMigrationVersion", 0);
         progress ??= new Dictionary<string, CropProgress>();
         playerSownPlants ??= new HashSet<int>();
         if (Scribe.mode == LoadSaveMode.LoadingVars)
@@ -238,6 +275,18 @@ public sealed class CropDomesticationGameComponent : GameComponent
             foreach (CropProgress entry in progress.Values)
             {
                 entry.MigrateAfterLoad();
+            }
+
+            if (notificationMigrationVersion < 1)
+            {
+                // Older builds kept NotifiedCost after a purchase. At the price
+                // cap the next cost stayed the same, silencing all later letters.
+                foreach (CropProgress entry in progress.Values)
+                {
+                    entry.NotifiedCost = 0;
+                }
+
+                notificationMigrationVersion = 1;
             }
 
             // Apply before maps load and Plant.PostMapInit runs. Otherwise cold

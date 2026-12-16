@@ -64,10 +64,12 @@ internal static class UpgradeEffects
         if (kind == UpgradeKind.Shade)
         {
             CropBaseline baseline = CropDefinitionState.Get(crop);
-            if (baseline != null && baseline.GrowMinGlow <= 0f && baseline.GrowOptimalGlow <= 0f)
+            if (baseline != null
+                && (baseline.GrowMinGlow <= 0f && baseline.GrowOptimalGlow <= 0f
+                    || VpeCompatibility.IgnoresLightInGrowth(crop)))
             {
-                // Level 1 removes resting at night. These plants already accept
-                // darkness, so reducing zero light requirements further has no effect.
+                // Level 1 removes resting at night. Plants that already accept
+                // darkness, or whose growth ignores light, get no further benefit.
                 return 1;
             }
         }

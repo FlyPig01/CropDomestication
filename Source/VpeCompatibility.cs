@@ -30,7 +30,43 @@ internal static class VpeCompatibility
             "GrowthRateFactor_TemperatureCold", nameof(WinterPostfix));
         PatchPostfix(harmony, "VanillaPlantsExpanded.Plant_StopsGrowingInToxins",
             "GrowthRateFactor_Toxins", nameof(ToxinsPostfix));
+        PatchLightDeathOverride(harmony);
         PatchBellPepperTransform(harmony);
+    }
+
+    private static void PatchLightDeathOverride(Harmony harmony)
+    {
+        Type type = AccessTools.TypeByName("VanillaPlantsExpandedMushrooms.Plant_HandlesLowLightAndReleasesRot");
+        if (type == null)
+        {
+            return;
+        }
+
+        MethodInfo getter = AccessTools.PropertyGetter(type, nameof(Plant.DyingBecauseExposedToLight));
+        if (getter == null)
+        {
+            Log.Warning("[CropDomestication] Could not find the stinker light-death getter.");
+            return;
+        }
+
+        try
+        {
+            MethodInfo postfix = AccessTools.Method(typeof(VpeCompatibility), nameof(LightDeathPostfix));
+            harmony.Patch(getter, postfix: new HarmonyMethod(postfix));
+        }
+        catch (Exception exception)
+        {
+            Log.Warning("[CropDomestication] Could not patch the stinker light-death getter: " + exception);
+        }
+    }
+
+    private static void LightDeathPostfix(object __instance, ref bool __result)
+    {
+        if (__result && __instance is Plant plant
+            && (CropDomesticationGameComponent.Current?.GetLevel(plant.def, UpgradeKind.Shade) ?? 0) > 0)
+        {
+            __result = false;
+        }
     }
 
     private static void PatchBellPepperTransform(Harmony harmony)
@@ -254,18 +290,14 @@ internal static class VpeCompatibility
 
     internal static float PreviewMinTemperature(CropBaseline baseline, int level)
     {
-        if (!IsClass(baseline, WinterResistantType))
-        {
-            return UpgradeEffects.MinTemperature(baseline.MinGrowthTemperature, level);
-        }
-
-        // VPE's winter-resistant curve starts growing at -5 °C.
-        return -5f - TemperatureShift(level);
+        // GrowthSeasonNow still gates planting and growth by the def's
+        // minGrowthTemperature; the winter-resistant curve cannot bypass it.
+        return UpgradeEffects.MinTemperature(baseline.MinGrowthTemperature, level);
     }
 
     internal static float PreviewMinOptimalTemperature(CropBaseline baseline, int level)
     {
-        if (IsClass(baseline, WinterResistantType) || IsClass(baseline, HighTempAffectedType))
+        if (IsWinterResistant(baseline.Crop) || IsHighTempAffected(baseline.Crop))
         {
             // Both custom curves reach full growth at 10 °C, not at the
             // generic optimum field (6 °C).
@@ -277,7 +309,7 @@ internal static class VpeCompatibility
 
     internal static float PreviewMaxOptimalTemperature(CropBaseline baseline, int level)
     {
-        if (IsClass(baseline, HighTempAffectedType))
+        if (IsHighTempAffected(baseline.Crop))
         {
             // VPE's heat bonus continues until its seasonal growth limit.
             return UpgradeEffects.MaxTemperature(baseline.MaxGrowthTemperature, level);
@@ -291,9 +323,20 @@ internal static class VpeCompatibility
         return UpgradeEffects.MaxTemperature(baseline.MaxGrowthTemperature, level);
     }
 
-    private static bool IsClass(CropBaseline baseline, string fullName)
+    internal static bool IsWinterResistant(ThingDef crop) => HasBaseClass(crop, WinterResistantType);
+
+    internal static bool IsHighTempAffected(ThingDef crop) => HasBaseClass(crop, HighTempAffectedType);
+
+    internal static bool IgnoresLightInGrowth(ThingDef crop)
     {
-        for (Type type = baseline.Crop?.thingClass; type != null; type = type.BaseType)
+        return HasBaseClass(crop, "VanillaPlantsExpandedMushrooms.Plant_IgnoresLight")
+            || HasBaseClass(crop, "VanillaPlantsExpandedMushrooms.Plant_Thermoregulating")
+            || HasBaseClass(crop, "VanillaPlantsExpandedMushrooms.Plant_Firefoam");
+    }
+
+    private static bool HasBaseClass(ThingDef crop, string fullName)
+    {
+        for (Type type = crop?.thingClass; type != null; type = type.BaseType)
         {
             if (type.FullName == fullName)
             {

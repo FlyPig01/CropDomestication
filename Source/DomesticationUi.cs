@@ -381,6 +381,15 @@ internal static class DomesticationUi
             + progress + (levels.Length > 0 ? "\n" + levels : string.Empty);
     }
 
+    private static void AppendPlayerProgress(Plant plant, CropDomesticationGameComponent state, ref string inspectString)
+    {
+        if (state?.IsPlayerSown(plant) == true
+            && inspectString?.Contains(Progress(plant.def, state), StringComparison.Ordinal) != true)
+        {
+            inspectString = AppendProgress(inspectString, plant.def, state);
+        }
+    }
+
     private static Gizmo UpgradeGizmo(ThingDef crop) => new Command_Action
     {
         defaultLabel = "CD_ViewUpgrades".Translate(),
@@ -394,11 +403,40 @@ internal static class DomesticationUi
     {
         private static void Postfix(Plant __instance, ref string __result)
         {
-            CropDomesticationGameComponent state = CropDomesticationGameComponent.Current;
-            if (state?.IsPlayerSown(__instance) == true)
+            AppendPlayerProgress(__instance, CropDomesticationGameComponent.Current, ref __result);
+        }
+    }
+
+    [HarmonyPatch]
+    private static class ExpandedPlantInspect
+    {
+        private static IEnumerable<MethodBase> TargetMethods()
+        {
+            string[] typeNames =
             {
-                __result = AppendProgress(__result, __instance.def, state);
+                "VanillaPlantsExpanded.Plant_WinterResistant",
+                "VanillaPlantsExpanded.Plant_HighTempAffected",
+                "VanillaPlantsExpandedMorePlants.Plant_BenefitsFromApiary",
+                "VanillaPlantsExpandedMorePlants.Plant_GrowsInTandem",
+                "VanillaPlantsExpandedMushrooms.ZapcapPlant"
+            };
+
+            foreach (string typeName in typeNames)
+            {
+                Type type = AccessTools.TypeByName(typeName);
+                MethodInfo method = type == null
+                    ? null
+                    : AccessTools.DeclaredMethod(type, nameof(Plant.GetInspectString));
+                if (method != null && method.DeclaringType == type)
+                {
+                    yield return method;
+                }
             }
+        }
+
+        private static void Postfix(Plant __instance, ref string __result)
+        {
+            AppendPlayerProgress(__instance, CropDomesticationGameComponent.Current, ref __result);
         }
     }
 
