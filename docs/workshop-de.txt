@@ -9,7 +9,6 @@
 [list]
 [*][b]Temperaturtoleranz[/b] macht eine Nutzpflanze kälte- und hitzebeständiger: Jede Stufe senkt die minimale Wachstumstemperatur und die minimale Optimaltemperatur um 10 °C und erhöht die maximale Wachstumstemperatur und die maximale Optimaltemperatur um 10 °C. Aussaat, Wachstum und Frostschäden an den Blättern richten sich nach diesen Werten.
 [*][b]Ertrag[/b] erhöht den Ertrag pro Stufe um 20 % gegenüber der vorherigen Stufe; Bruchteile werden aufgerundet. Die endgültige Ernte hängt außerdem vom Wachstum, der Pflanzengesundheit, der Schwierigkeit und der Fähigkeit „Pflanzen“ des Erntenden ab.
-
 [*][b]Langlebigkeit[/b] fügt pro Stufe 10 % der aktuellen Lebensdauer hinzu; angebrochene Tage werden abgerundet, aber mindestens 1 Tag kommt hinzu.
 [*][b]Lichtanpassung[/b] senkt den Lichtbedarf pro Stufe. Bei genügend Licht wächst die Nutzpflanze nachts weiter; dauerhafte Dunkelheit kann sie noch töten. Nutzpflanzen, die am Licht sterben würden, werden ab Stufe 1 immun gegen Lichtschäden; sie und Nutzpflanzen, die ohnehin kein Licht brauchen (etwa der Nährpilz), schließen die Verbesserung auf Stufe 1 ab.
 [*][b]Anpassung an kargen Boden[/b] senkt den Mindestfruchtbarkeitsbedarf und mildert die Wachstumsbremse auf kargem Boden.

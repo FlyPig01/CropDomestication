@@ -9,7 +9,6 @@
 [list]
 [*][b]Temperatura[/b] torna uma cultura resistente tanto ao frio quanto ao calor: cada nível reduz em 10 °C a temperatura mínima de crescimento e a temperatura mínima ideal e aumenta em 10 °C a temperatura máxima de crescimento e a temperatura máxima ideal. Plantio, crescimento e perda de folhas pelo frio seguem esses valores.
 [*][b]Rendimento[/b] aumenta a produção em 20% por nível em relação ao anterior, arredondando para cima. A colheita final também depende do crescimento, da saúde da planta, da dificuldade e da habilidade Cultivo de quem colhe.
-
 [*][b]Longevidade[/b] acrescenta 10% da vida útil atual por nível, arredondando para baixo, mas acrescentando pelo menos 1 dia.
 [*][b]Adaptação à luz[/b] reduz a necessidade de luz por nível. Com luz suficiente, a cultura continua crescendo à noite; escuridão prolongada ainda pode matá-la. Culturas que morreriam por causa da luz ficam imunes a danos de luz no nível 1; elas e as culturas que já não precisam de luz (como o nutrifungus) concluem esta melhoria no nível 1.
 [*][b]Solo pobre[/b] reduz a fertilidade mínima exigida e suaviza a redução de crescimento em solo pobre.

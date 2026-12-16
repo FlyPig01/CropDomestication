@@ -9,7 +9,6 @@
 [list]
 [*][b]Temperatura[/b] czyni uprawę odporną zarówno na chłód, jak i na upał: każdy poziom obniża minimalną temperaturę wzrostu i minimalną optymalną o 10°C oraz podnosi maksymalną temperaturę wzrostu i maksymalną optymalną o 10°C. Siew, wzrost i utrata liści od mrozu zależą od tych wartości.
 [*][b]Plony[/b] rosną o 20% za poziom względem poprzedniego, zaokrąglając w górę. Ostateczny zbiór zależy też od wzrostu, zdrowia rośliny, trudności oraz umiejętności uprawy zbierającego.
-
 [*][b]Długowieczność[/b] dodaje 10% bieżącej długości życia za poziom, zaokrąglając w dół, ale dodając co najmniej 1 dzień.
 [*][b]Adaptacja do światła[/b] obniża wymagania świetlne za każdy poziom. Przy dostatecznym świetle uprawa rośnie dalej w nocy; dłuższa ciemność nadal może ją zabić. Uprawy, które giną od światła, od poziomu 1 stają się odporne na uszkodzenia świetlne; one i uprawy, które nie potrzebują już światła (np. nutrifungus), kończą to ulepszenie na poziomie 1.
 [*][b]Uboga gleba[/b] obniża minimalne wymagania dotyczące żyzności gleby i łagodzi spowolnienie wzrostu na ubogiej glebie.

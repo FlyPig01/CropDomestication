@@ -9,7 +9,6 @@
 [list]
 [*][b]Sıcaklık[/b] bitkiyi hem soğuğa hem sıcağa dayanıklı yapar: her seviye minimum büyüme sıcaklığını ve minimum ideal sıcaklığı 10°C düşürür, maksimum büyüme sıcaklığını ve maksimum ideal sıcaklığı 10°C yükseltir. Ekim, büyüme ve donda yaprak kaybı bu değerlere uyar.
 [*][b]Verim[/b] her seviyede önceki seviyeye göre %20 artar ve yukarı yuvarlanır. Son hasat ayrıca büyümeye, bitki sağlığına, zorluğa ve toplayıcının Tarım becerisine bağlıdır.
-
 [*][b]Uzun ömür[/b] her seviyede mevcut ömrün %10'unu ekler; aşağı yuvarlanır ama en az 1 gün eklenir.
 [*][b]Işığa uyum[/b] her seviyede ışık ihtiyacını azaltır. Yeterli ışıkla bitki gece de büyümeye devam eder; uzun süren karanlık onu hâlâ öldürebilir. Işıktan ölecek bitkiler 1. seviyeden itibaren ışık hasarına bağışık olur; onlar ve ışığa zaten ihtiyaç duymayan bitkiler (ör. nutrifungus) 1. seviyede bu geliştirmeyi tamamlar.
 [*][b]Verimsiz toprak[/b] gereken en düşük toprak verimliliğini azaltır ve verimsiz toprakta büyüme yavaşlamasını hafifletir.

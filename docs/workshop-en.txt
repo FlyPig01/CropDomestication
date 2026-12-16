@@ -9,7 +9,6 @@
 [list]
 [*][b]Temperature tolerance[/b] makes a crop hardier in both cold and heat: each level lowers the minimum growth and minimum optimal temperatures by 10°C, and raises the maximum growth and maximum optimal temperatures by 10°C. Sowing, growth, and frost leaf loss all follow these values.
 [*][b]Yield[/b] raises each level's yield by 20% over the previous level, rounded up. The final harvest also depends on growth, plant health, difficulty, and the harvester's Plants skill.
-
 [*][b]Longevity[/b] adds 10% of the current lifespan per level, rounded down, but adding at least 1 day.
 [*][b]Light adaptation[/b] lowers the light requirement each level. With enough light, the crop keeps growing at night; prolonged darkness can still kill it. Crops that would die from light become immune to light damage at level 1; they and crops that already need no light (such as nutrifungus) finish at level 1.
 [*][b]Poor soil tolerance[/b] lowers the minimum soil fertility requirement each level and reduces the growth slowdown from poor soil.

@@ -9,7 +9,6 @@
 [list]
 [*][b]Temperatura[/b] hace que un cultivo resista tanto el frío como el calor: cada nivel baja 10 °C la temperatura mínima de crecimiento y la temperatura óptima mínima, y sube 10 °C la temperatura máxima de crecimiento y la temperatura óptima máxima. La siembra, el crecimiento y la pérdida de hojas por escarcha siguen estos valores.
 [*][b]Rendimiento[/b] aumenta un 20 % por nivel respecto al anterior, redondeando hacia arriba. La cosecha final también depende del crecimiento, la salud de la planta, la dificultad y la habilidad Agricultura de quien cosecha.
-
 [*][b]Longevidad[/b] añade un 10 % de la vida útil actual por nivel, redondeando hacia abajo, pero sumando al menos 1 día.
 [*][b]Adaptación a la luz[/b] reduce la necesidad de luz por nivel. Con luz suficiente, el cultivo sigue creciendo de noche; la oscuridad prolongada aún puede matarlo. Los cultivos que morirían por la luz se vuelven inmunes al daño por luz en el nivel 1; ellos y los cultivos que ya no necesitan luz (como el nutrifungus) terminan esta mejora en el nivel 1.
 [*][b]Suelo pobre[/b] reduce la fertilidad mínima requerida y suaviza la ralentización por suelo pobre.
