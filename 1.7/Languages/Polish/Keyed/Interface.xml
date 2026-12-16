@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CD_LetterLabel>{0}: dostępne ulepszenie</CD_LetterLabel>
+  <CD_LetterText>Uprawa „{0}” zebrała dość punktów udomowienia. Ulepsz jej odmianę teraz albo później otwórz okno odmiany z rośliny lub strefy uprawy.</CD_LetterText>
+  <CD_OpenUpgrades>Ulepsz odmianę</CD_OpenUpgrades>
+  <CD_ViewUpgrades>Zobacz odmianę</CD_ViewUpgrades>
+  <CD_ViewUpgradesDescription>Zobacz postęp udomowienia tej uprawy i wydaj punkty, aby ją wzmocnić.</CD_ViewUpgradesDescription>
+  <CD_WindowTitle>Odmiana: {0}</CD_WindowTitle>
+  <CD_Progress>Postęp udomowienia: {0} / {1} ({2})</CD_Progress>
+  <CD_ScopeNote>Udomowienie zmienia cechy dziedziczne uprawy. Pyłek i nasiona przekazują te cechy dzikim krewnym, dlatego ten sam gatunek staje się silniejszy także na wolności. Punkty udomowienia zdobywasz tylko z upraw, które sam zasiejesz i zbierzesz.</CD_ScopeNote>
+  <CD_CurrentLevel>{0}: poziom {1}</CD_CurrentLevel>
+  <CD_Upgrade>Ulepsz</CD_Upgrade>
+  <CD_ConfirmUpgrade>Wydać {0} punktów udomowienia, aby podnieść {1} o 1 poziom?</CD_ConfirmUpgrade>
+  <CD_SelectUpgrade>Wybierz ulepszenie, aby zobaczyć, co zmieni.</CD_SelectUpgrade>
+  <CD_BaseColumn>Początek</CD_BaseColumn>
+  <CD_ListLevel>Poziom {0}</CD_ListLevel>
+  <CD_ListLevelCapped>Poziom {0}/{1}</CD_ListLevelCapped>
+  <CD_CurrentColumn>Teraz (poziom {0})</CD_CurrentColumn>
+  <CD_NextColumn>Następnie (poziom {0})</CD_NextColumn>
+  <CD_MaxColumn>Maksimum</CD_MaxColumn>
+  <CD_UpgradeCost>Koszt: {0} punktów udomowienia</CD_UpgradeCost>
+  <CD_PointsShort>Brakuje {0} punktów</CD_PointsShort>
+  <CD_UpgradeComplete>To ulepszenie osiągnęło maksymalny efekt.</CD_UpgradeComplete>
+  <CD_Upgrade_Temperature>Temperatura</CD_Upgrade_Temperature>
+  <CD_Upgrade_Yield>Plony</CD_Upgrade_Yield>
+  <CD_Upgrade_Growth>Wzrost</CD_Upgrade_Growth>
+  <CD_Upgrade_Lifespan>Długowieczność</CD_Upgrade_Lifespan>
+  <CD_Upgrade_Shade>Cień</CD_Upgrade_Shade>
+  <CD_Upgrade_PoorSoil>Uboga gleba</CD_Upgrade_PoorSoil>
+  <CD_Upgrade_Hazard>Odporność środowiskowa</CD_Upgrade_Hazard>
+  <CD_Upgrade_Beauty>Uroda</CD_Upgrade_Beauty>
+  <CD_StatMinTemp>Minimalna temperatura wzrostu</CD_StatMinTemp>
+  <CD_StatMinOptimalTemp>Minimalna temperatura optymalna</CD_StatMinOptimalTemp>
+  <CD_StatMaxTemp>Maksymalna temperatura wzrostu</CD_StatMaxTemp>
+  <CD_StatMaxOptimalTemp>Maksymalna temperatura optymalna</CD_StatMaxOptimalTemp>
+  <CD_StatHarvestYield>Plon ({0})</CD_StatHarvestYield>
+  <CD_StatLifespan>Wiek rozpoczęcia starzenia (dni)</CD_StatLifespan>
+  <CD_StatGrowthTime>Czas wzrostu (dni)</CD_StatGrowthTime>
+  <CD_StatMinGlow>Minimalne zapotrzebowanie na światło</CD_StatMinGlow>
+  <CD_StatOptimalGlow>Światło do pełnego wzrostu</CD_StatOptimalGlow>
+  <CD_StatNightRest>Wzrost nocny</CD_StatNightRest>
+  <CD_RestsAtNight>Odpoczywa</CD_RestsAtNight>
+  <CD_KeepsGrowing>Rośnie przy dostatecznym świetle</CD_KeepsGrowing>
+  <CD_StatMinFertility>Minimalna żyzność gleby</CD_StatMinFertility>
+  <CD_StatZeroFertilityGrowth>Wzrost przy żyzności 0</CD_StatZeroFertilityGrowth>
+  <CD_StatBlightChance>Ryzyko zarazy w uprawach</CD_StatBlightChance>
+  <CD_StatToxicChance>Ryzyko śmierci od toksycznego opadu</CD_StatToxicChance>
+  <CD_FullyImmune>Pełna odporność</CD_FullyImmune>
+  <CD_Stat_Beauty>Uroda</CD_Stat_Beauty>
+  <CD_Stat_BeautyOutdoors>Uroda na zewnątrz</CD_Stat_BeautyOutdoors>
+  <CD_Description_Temperature>Czyni uprawę odporną zarówno na chłód, jak i na upał. Każdy poziom obniża minimalną temperaturę wzrostu i minimalną temperaturę optymalną o 10 °C oraz podnosi maksymalną temperaturę wzrostu i maksymalną temperaturę optymalną o 10 °C. Siew, wzrost i utrata liści od mrozu zależą od tych wartości.</CD_Description_Temperature>
+  <CD_Description_Yield>Każdy poziom zwiększa plon uprawy o 20% względem poprzedniego; częściowe jednostki są zaokrąglane w górę, przy czym dodaje się co najmniej 1. Ostateczny zbiór zależy też od wzrostu, zdrowia rośliny, trudności i umiejętności uprawy zbierającego.</CD_Description_Yield>
+  <CD_Description_Growth>Przyspiesza wzrost uprawy: każdy poziom skraca bieżący czas wzrostu o 10%. Na poziomie {0} roślina zyskuje odrost: zbiór nie wyrywa jej już z korzeniami, a ona odrasta od co najmniej {1} wzrostu i można ją zbierać wielokrotnie.</CD_Description_Growth>
+  <CD_Description_Lifespan>Wydłuża życie uprawy: każdy poziom dodaje 10% bieżącej długości życia, pomijając niepełne dni, ale dodając co najmniej 1 dzień. Roślina zaczyna starzeć się później, a szybszy wzrost nie skraca tego czasu życia.</CD_Description_Lifespan>
+  <CD_Description_Shade>Zwiększa tolerancję uprawy na cień: każdy poziom obniża jej zapotrzebowanie na światło. Przy dostatecznym świetle rośnie dalej w nocy; dłuższa ciemność nadal może ją zabić.</CD_Description_Shade>
+  <CD_Description_PoorSoil>Powoduje, że uprawa jest mniej wybredna co do gleby: każdy poziom obniża minimalną wymaganą żyzność i łagodzi spowolnienie wzrostu na ubogiej glebie. Na poziomie {0} zyskuje adaptację do hydroponiki, więc każda uprawa poza drzewami może też rosnąć w hydroponice.</CD_Description_PoorSoil>
+  <CD_Description_Hazard>Pomaga uprawie znosić surowe warunki: przed poziomem {0} każdy poziom obniża szansę zarażenia się zarazą w uprawach i śmierci od toksycznego opadu. Na poziomie {0} uprawa jest odporna na oba zagrożenia, istniejąca zaraza w uprawach zostaje usunięta, a ona może rosnąć na skażonej glebie.</CD_Description_Hazard>
+  <CD_Description_Beauty>Czyni uprawę przyjemniejszą dla oka: każdy poziom podnosi bieżącą urodę o 10%, a co najmniej o 1 punkt. Uprawy z osobną urodą na zewnątrz też zyskują.</CD_Description_Beauty>
+  <CD_UnlockedRegrowth>Uprawa „{0}” osiągnęła poziom {1} tempa wzrostu i zyskała odrost: zbiór nie wyrywa już rośliny, a ona odrasta od co najmniej {2} wzrostu.</CD_UnlockedRegrowth>
+  <CD_UnlockedHydroponic>Uprawa „{0}” osiągnęła poziom {1} tolerancji ubogiej gleby i zyskała adaptację do hydroponiki: może teraz rosnąć w hydroponice (z wyłączeniem drzew).</CD_UnlockedHydroponic>
+  <CD_UnlockedHazardImmunity>Uprawa „{0}” osiągnęła poziom {1} odporności środowiskowej: zaraza w uprawach i toksyczny opad nie mogą już jej zaszkodzić, istniejąca zaraza w uprawach zostaje usunięta, a ona może rosnąć na skażonej glebie.</CD_UnlockedHazardImmunity>
+</LanguageData>

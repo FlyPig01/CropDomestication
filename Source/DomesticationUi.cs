@@ -82,7 +82,7 @@ internal sealed class CropUpgradeWindow : Window
         absorbInputAroundWindow = true;
     }
 
-    public override Vector2 InitialSize => new(820f, 600f);
+    public override Vector2 InitialSize => new(900f, 640f);
 
     public override void DoWindowContents(Rect inRect)
     {
@@ -107,7 +107,7 @@ internal sealed class CropUpgradeWindow : Window
         }
 
         const float bodyTop = 114f;
-        float listWidth = inRect.width * 0.30f;
+        float listWidth = inRect.width * 0.34f;
         DrawChoices(new Rect(0f, bodyTop, listWidth, inRect.height - bodyTop), state);
         Rect details = new(listWidth + 16f, bodyTop, inRect.width - listWidth - 16f, inRect.height - bodyTop);
         Widgets.DrawBoxSolid(details, PanelColor);
@@ -160,12 +160,12 @@ internal sealed class CropUpgradeWindow : Window
         int next = complete ? level : level + 1;
         string name = DomesticationUi.UpgradeLabel(kind);
         Label(new Rect(area.x, area.y, area.width, 34f), name, Color.white, GameFont.Medium);
-        Label(new Rect(area.x, area.y + 39f, area.width, 80f), DomesticationUi.Description(kind), MutedColor,
+        Label(new Rect(area.x, area.y + 39f, area.width, 100f), DomesticationUi.Description(kind), MutedColor,
             anchor: TextAnchor.UpperLeft);
 
         ComparisonRow[] metrics = ComparisonRows(kind);
         const float rowHeight = 38f;
-        Rect comparison = new(area.x, area.y + 122f, area.width, rowHeight * (1 + metrics.Length));
+        Rect comparison = new(area.x, area.y + 147f, area.width, rowHeight * (1 + metrics.Length));
         DrawComparison(comparison, metrics, level, next, complete);
 
         float footerY = area.yMax - 35f;

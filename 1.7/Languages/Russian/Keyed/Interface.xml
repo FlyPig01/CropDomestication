@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CD_LetterLabel>{0}: доступно улучшение</CD_LetterLabel>
+  <CD_LetterText>У культуры «{0}» достаточно очков одомашнивания. Улучшите её сейчас или позже откройте окно сорта через растение или зону посева.</CD_LetterText>
+  <CD_OpenUpgrades>Улучшить сорт</CD_OpenUpgrades>
+  <CD_ViewUpgrades>Открыть сорт</CD_ViewUpgrades>
+  <CD_ViewUpgradesDescription>Посмотреть прогресс одомашнивания этой культуры и потратить очки, чтобы сделать её сильнее.</CD_ViewUpgradesDescription>
+  <CD_WindowTitle>Сорт: {0}</CD_WindowTitle>
+  <CD_Progress>Прогресс одомашнивания: {0} / {1} ({2})</CD_Progress>
+  <CD_ScopeNote>Одомашнивание меняет наследственные признаки культуры. Пыльца и семена передают эти признаки диким родственникам, поэтому тот же вид становится сильнее и в дикой природе. Очки одомашнивания приносят только посеянные и собранные вами культуры.</CD_ScopeNote>
+  <CD_CurrentLevel>{0}: уровень {1}</CD_CurrentLevel>
+  <CD_Upgrade>Улучшить</CD_Upgrade>
+  <CD_ConfirmUpgrade>Потратить {0} очков одомашнивания и повысить параметр «{1}» на 1 уровень?</CD_ConfirmUpgrade>
+  <CD_SelectUpgrade>Выберите улучшение, чтобы увидеть, что оно изменит.</CD_SelectUpgrade>
+  <CD_BaseColumn>Исходно</CD_BaseColumn>
+  <CD_ListLevel>Ур. {0}</CD_ListLevel>
+  <CD_ListLevelCapped>Ур. {0}/{1}</CD_ListLevelCapped>
+  <CD_CurrentColumn>Сейчас (ур. {0})</CD_CurrentColumn>
+  <CD_NextColumn>След. (ур. {0})</CD_NextColumn>
+  <CD_MaxColumn>Максимум</CD_MaxColumn>
+  <CD_UpgradeCost>Стоимость: {0} очков одомашнивания</CD_UpgradeCost>
+  <CD_PointsShort>Не хватает {0} очков</CD_PointsShort>
+  <CD_UpgradeComplete>Это улучшение уже достигло максимального эффекта.</CD_UpgradeComplete>
+  <CD_Upgrade_Temperature>Температура</CD_Upgrade_Temperature>
+  <CD_Upgrade_Yield>Урожайность</CD_Upgrade_Yield>
+  <CD_Upgrade_Growth>Скорость роста</CD_Upgrade_Growth>
+  <CD_Upgrade_Lifespan>Долголетие</CD_Upgrade_Lifespan>
+  <CD_Upgrade_Shade>Теневыносливость</CD_Upgrade_Shade>
+  <CD_Upgrade_PoorSoil>Бедные почвы</CD_Upgrade_PoorSoil>
+  <CD_Upgrade_Hazard>Устойчивость к угрозам</CD_Upgrade_Hazard>
+  <CD_Upgrade_Beauty>Красота</CD_Upgrade_Beauty>
+  <CD_StatMinTemp>Минимальная температура роста</CD_StatMinTemp>
+  <CD_StatMinOptimalTemp>Минимальная оптимальная температура</CD_StatMinOptimalTemp>
+  <CD_StatMaxTemp>Максимальная температура роста</CD_StatMaxTemp>
+  <CD_StatMaxOptimalTemp>Максимальная оптимальная температура</CD_StatMaxOptimalTemp>
+  <CD_StatHarvestYield>Урожай ({0})</CD_StatHarvestYield>
+  <CD_StatLifespan>Возраст начала старения (дней)</CD_StatLifespan>
+  <CD_StatGrowthTime>Время роста (дней)</CD_StatGrowthTime>
+  <CD_StatMinGlow>Минимальная потребность в свете</CD_StatMinGlow>
+  <CD_StatOptimalGlow>Свет для полного роста</CD_StatOptimalGlow>
+  <CD_StatNightRest>Рост ночью</CD_StatNightRest>
+  <CD_RestsAtNight>Отдыхает</CD_RestsAtNight>
+  <CD_KeepsGrowing>Растёт при достаточном освещении</CD_KeepsGrowing>
+  <CD_StatMinFertility>Минимальная плодородность почвы</CD_StatMinFertility>
+  <CD_StatZeroFertilityGrowth>Рост при нулевой плодородности</CD_StatZeroFertilityGrowth>
+  <CD_StatBlightChance>Риск болезни растений</CD_StatBlightChance>
+  <CD_StatToxicChance>Риск гибели от токсичных осадков</CD_StatToxicChance>
+  <CD_FullyImmune>Полный иммунитет</CD_FullyImmune>
+  <CD_Stat_Beauty>Красота</CD_Stat_Beauty>
+  <CD_Stat_BeautyOutdoors>Красота вне помещений</CD_Stat_BeautyOutdoors>
+  <CD_Description_Temperature>Делает культуру более устойчивой и к холоду, и к жаре. Каждый уровень снижает минимальную температуру роста и минимальную оптимальную температуру на 10 °C, а также повышает максимальную температуру роста и максимальную оптимальную температуру на 10 °C. От этих значений зависят посев, рост и потеря листьев от мороза.</CD_Description_Temperature>
+  <CD_Description_Yield>Каждый уровень повышает урожай культуры на 20% относительно предыдущего; дробные части округляются вверх, но не менее чем до 1. Итоговый урожай также зависит от роста, здоровья растения, сложности и навыка «Растениеводство» у сборщика.</CD_Description_Yield>
+  <CD_Description_Growth>Ускоряет рост культуры: каждый уровень сокращает текущее время роста на 10%. На {0} уровне появляется способность к отрастанию — после сбора растение больше не вырывают с корнем, и оно заново отрастает как минимум с {1} прогресса роста, позволяя собирать урожай снова и снова.</CD_Description_Growth>
+  <CD_Description_Lifespan>Продлевает жизнь культуры: каждый уровень увеличивает текущую продолжительность жизни на 10%; неполные дни не учитываются, но прибавляется не менее 1 дня. Растение начинает стареть позже, и ускоренный рост не сокращает этот срок.</CD_Description_Lifespan>
+  <CD_Description_Shade>Делает культуру более теневыносливой: каждый уровень снижает потребность в свете. При достаточном освещении она продолжает расти ночью, но длительная темнота всё ещё может её погубить.</CD_Description_Shade>
+  <CD_Description_PoorSoil>Снижает требовательность культуры к почве: каждый уровень снижает минимальную плодородность и уменьшает замедление роста на бедной почве. На {0} уровне появляется адаптация к гидропонике, так что любую культуру, кроме деревьев, можно выращивать и в гидропонных установках.</CD_Description_PoorSoil>
+  <CD_Description_Hazard>Помогает культуре переносить суровые условия: до {0} уровня каждый уровень снижает вероятность заражения болезнью растений и гибели от токсичных осадков. На {0} уровне культура получает полный иммунитет к обеим угрозам, существующая болезнь растений исчезает, и она может расти на загрязнённой почве.</CD_Description_Hazard>
+  <CD_Description_Beauty>Делает культуру приятнее для глаз: каждый уровень увеличивает текущую красоту на 10%, но не менее чем на 1 пункт. Культуры с отдельной красотой на открытом воздухе тоже становятся красивее.</CD_Description_Beauty>
+  <CD_UnlockedRegrowth>Культура «{0}» достигла уровня скорости роста {1} и получила способность к отрастанию: после сбора растение больше не вырывают, и оно отрастает как минимум с {2} прогресса роста.</CD_UnlockedRegrowth>
+  <CD_UnlockedHydroponic>Культура «{0}» достигла уровня устойчивости к бедным почвам {1} и получила адаптацию к гидропонике: теперь её можно выращивать в гидропонике (кроме деревьев).</CD_UnlockedHydroponic>
+  <CD_UnlockedHazardImmunity>Культура «{0}» достигла уровня устойчивости к угрозам {1}: болезнь растений и токсичные осадки больше не могут ей навредить, существующая болезнь растений исчезает, и она может расти на загрязнённой почве.</CD_UnlockedHazardImmunity>
+</LanguageData>

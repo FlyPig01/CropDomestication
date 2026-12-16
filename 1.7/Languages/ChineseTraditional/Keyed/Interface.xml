@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CD_LetterLabel>{0}可以升級品系了</CD_LetterLabel>
+  <CD_LetterText>{0}已經存夠了馴化點。現在就可以升級，也可以稍後再從植株或種植區開啟品系視窗。</CD_LetterText>
+  <CD_OpenUpgrades>升級品系</CD_OpenUpgrades>
+  <CD_ViewUpgrades>查看品系</CD_ViewUpgrades>
+  <CD_ViewUpgradesDescription>查看這種作物的馴化進度，並用馴化點讓它變得更強。</CD_ViewUpgradesDescription>
+  <CD_WindowTitle>{0}品系</CD_WindowTitle>
+  <CD_Progress>馴化進度 {0} / {1}（{2}）</CD_Progress>
+  <CD_ScopeNote>馴化會改變作物的遺傳特性。花粉和種子會把改良性狀帶給同種的野生近親，所以野外的同種作物也會跟著變強；不過只有你親手播種並收穫的作物才會累積馴化點。</CD_ScopeNote>
+  <CD_CurrentLevel>{0} {1} 級</CD_CurrentLevel>
+  <CD_Upgrade>升級</CD_Upgrade>
+  <CD_ConfirmUpgrade>花費 {0} 點馴化點，把{1}提升 1 級？</CD_ConfirmUpgrade>
+  <CD_SelectUpgrade>選擇一項升級，看看它會帶來什麼變化。</CD_SelectUpgrade>
+  <CD_BaseColumn>初始</CD_BaseColumn>
+  <CD_ListLevel>{0} 級</CD_ListLevel>
+  <CD_ListLevelCapped>{0}/{1}</CD_ListLevelCapped>
+  <CD_CurrentColumn>目前（{0} 級）</CD_CurrentColumn>
+  <CD_NextColumn>下一級（{0} 級）</CD_NextColumn>
+  <CD_MaxColumn>已滿</CD_MaxColumn>
+  <CD_UpgradeCost>需要 {0} 點馴化點</CD_UpgradeCost>
+  <CD_PointsShort>還差 {0} 點</CD_PointsShort>
+  <CD_UpgradeComplete>這項升級已經達到最高效果。</CD_UpgradeComplete>
+  <CD_Upgrade_Temperature>耐溫</CD_Upgrade_Temperature>
+  <CD_Upgrade_Yield>豐產</CD_Upgrade_Yield>
+  <CD_Upgrade_Growth>速生</CD_Upgrade_Growth>
+  <CD_Upgrade_Lifespan>長壽</CD_Upgrade_Lifespan>
+  <CD_Upgrade_Shade>耐陰</CD_Upgrade_Shade>
+  <CD_Upgrade_PoorSoil>耐貧瘠</CD_Upgrade_PoorSoil>
+  <CD_Upgrade_Hazard>環境抗性</CD_Upgrade_Hazard>
+  <CD_Upgrade_Beauty>美觀</CD_Upgrade_Beauty>
+  <CD_StatMinTemp>最低生長溫度</CD_StatMinTemp>
+  <CD_StatMinOptimalTemp>最低適宜溫度</CD_StatMinOptimalTemp>
+  <CD_StatMaxTemp>最高生長溫度</CD_StatMaxTemp>
+  <CD_StatMaxOptimalTemp>最高適宜溫度</CD_StatMaxOptimalTemp>
+  <CD_StatHarvestYield>產量（{0}）</CD_StatHarvestYield>
+  <CD_StatLifespan>開始老化的年齡（天）</CD_StatLifespan>
+  <CD_StatGrowthTime>生長時間（天）</CD_StatGrowthTime>
+  <CD_StatMinGlow>最低光照要求</CD_StatMinGlow>
+  <CD_StatOptimalGlow>全速生長所需光照</CD_StatOptimalGlow>
+  <CD_StatNightRest>夜間生長</CD_StatNightRest>
+  <CD_RestsAtNight>會休眠</CD_RestsAtNight>
+  <CD_KeepsGrowing>光照充足時繼續生長</CD_KeepsGrowing>
+  <CD_StatMinFertility>最低土壤肥力要求</CD_StatMinFertility>
+  <CD_StatZeroFertilityGrowth>零肥力時的生長速度</CD_StatZeroFertilityGrowth>
+  <CD_StatBlightChance>枯萎病風險</CD_StatBlightChance>
+  <CD_StatToxicChance>毒霧霾致死風險</CD_StatToxicChance>
+  <CD_FullyImmune>完全免疫</CD_FullyImmune>
+  <CD_Stat_Beauty>美觀度</CD_Stat_Beauty>
+  <CD_Stat_BeautyOutdoors>室外美觀度</CD_Stat_BeautyOutdoors>
+  <CD_Description_Temperature>讓作物同時更耐寒、更耐熱。每級把最低生長溫度和最低適宜溫度降低 10°C，把最高生長溫度和最高適宜溫度提高 10°C；播種、生長和霜凍落葉都會隨之變化。</CD_Description_Temperature>
+  <CD_Description_Yield>每級讓這種作物比上一級多收 20%，零頭按整件算，至少多收 1 件。最終收穫還會受長勢、植株健康、難度和收穫者的種植技能影響。</CD_Description_Yield>
+  <CD_Description_Growth>讓作物長得更快：每級把目前生長時間縮短 10%；達到 {0} 級後獲得宿根——收穫時不再把植株連根拔掉，它會從至少 {1} 的生長進度重新長起來，可以反覆採收。</CD_Description_Growth>
+  <CD_Description_Lifespan>讓作物活得更久：每級在目前壽命的基礎上增加 10%，不足 1 天的零頭不算，但至少多活 1 天。作物會更晚開始老化，速生帶來的生長加快也不會縮短它。</CD_Description_Lifespan>
+  <CD_Description_Shade>讓作物更耐陰：每級降低所需光照，夜間只要光照足夠也能繼續生長；長期太暗仍然會枯死。</CD_Description_Shade>
+  <CD_Description_PoorSoil>讓作物不挑地：每級降低最低土壤肥力要求，並減輕貧瘠土壤造成的生長減速；達到 {0} 級後獲得水耕適應，除了樹木，作物還能種進水耕盆。</CD_Description_PoorSoil>
+  <CD_Description_Hazard>讓作物更能熬過惡劣環境：在達到 {0} 級之前，每級都會降低感染枯萎病和被毒霧霾殺死的機率；達到 {0} 級後，作物完全不受枯萎病和毒霧霾傷害，已有的枯萎病會被清除，還能在污染土地上生長。</CD_Description_Hazard>
+  <CD_Description_Beauty>讓作物更賞心悅目：每級把目前美觀度提高 10%，至少提高 1 點；有獨立室外美觀度的作物也會一併提升。</CD_Description_Beauty>
+  <CD_UnlockedRegrowth>{0}的速生達到 {1} 級，獲得宿根：收穫後不再連根拔掉，植株會從至少 {2} 的生長進度重新長起來。</CD_UnlockedRegrowth>
+  <CD_UnlockedHydroponic>{0}的耐貧瘠達到 {1} 級，獲得水耕適應：現在可以種進水耕盆了（樹木除外）。</CD_UnlockedHydroponic>
+  <CD_UnlockedHazardImmunity>{0}的環境抗性達到 {1} 級：枯萎病和毒霧霾再也傷不到它，已經染上的枯萎病會被清除，今後還能在污染土地上生長。</CD_UnlockedHazardImmunity>
+</LanguageData>

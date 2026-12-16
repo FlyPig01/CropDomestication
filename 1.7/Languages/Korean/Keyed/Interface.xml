@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CD_LetterLabel>{0} 강화 가능</CD_LetterLabel>
+  <CD_LetterText>{0}의 재배화 포인트가 충분합니다. 지금 강화하거나, 나중에 식물이나 재배 구역에서 품종 창을 여세요.</CD_LetterText>
+  <CD_OpenUpgrades>품종 강화</CD_OpenUpgrades>
+  <CD_ViewUpgrades>품종 보기</CD_ViewUpgrades>
+  <CD_ViewUpgradesDescription>이 작물의 재배화 진행 상황을 보고, 포인트를 써서 더 강하게 만듭니다.</CD_ViewUpgradesDescription>
+  <CD_WindowTitle>{0} 품종</CD_WindowTitle>
+  <CD_Progress>재배화 진행: {0} / {1} ({2})</CD_Progress>
+  <CD_ScopeNote>재배화는 작물의 유전 형질을 바꿉니다. 꽃가루와 씨앗이 이 형질을 야생의 같은 종에게 전달하므로, 같은 종이 야생에서도 강해집니다. 재배화 포인트는 직접 심고 수확한 작물에서만 얻습니다.</CD_ScopeNote>
+  <CD_CurrentLevel>{0} {1}단계</CD_CurrentLevel>
+  <CD_Upgrade>강화</CD_Upgrade>
+  <CD_ConfirmUpgrade>재배화 포인트 {0}개를 사용해 '{1}' 강화를 1단계 올릴까요?</CD_ConfirmUpgrade>
+  <CD_SelectUpgrade>강화 항목을 선택하면 무엇이 바뀌는지 볼 수 있습니다.</CD_SelectUpgrade>
+  <CD_BaseColumn>초기</CD_BaseColumn>
+  <CD_ListLevel>Lv. {0}</CD_ListLevel>
+  <CD_ListLevelCapped>Lv. {0}/{1}</CD_ListLevelCapped>
+  <CD_CurrentColumn>현재 (Lv. {0})</CD_CurrentColumn>
+  <CD_NextColumn>다음 (Lv. {0})</CD_NextColumn>
+  <CD_MaxColumn>최대</CD_MaxColumn>
+  <CD_UpgradeCost>필요: 재배화 포인트 {0}개</CD_UpgradeCost>
+  <CD_PointsShort>{0}포인트 부족</CD_PointsShort>
+  <CD_UpgradeComplete>이 강화는 최대 효과에 도달했습니다.</CD_UpgradeComplete>
+  <CD_Upgrade_Temperature>온도 내성</CD_Upgrade_Temperature>
+  <CD_Upgrade_Yield>수확량</CD_Upgrade_Yield>
+  <CD_Upgrade_Growth>성장 속도</CD_Upgrade_Growth>
+  <CD_Upgrade_Lifespan>수명</CD_Upgrade_Lifespan>
+  <CD_Upgrade_Shade>그늘 내성</CD_Upgrade_Shade>
+  <CD_Upgrade_PoorSoil>척박한 토양</CD_Upgrade_PoorSoil>
+  <CD_Upgrade_Hazard>환경 저항</CD_Upgrade_Hazard>
+  <CD_Upgrade_Beauty>미관</CD_Upgrade_Beauty>
+  <CD_StatMinTemp>최저 성장 온도</CD_StatMinTemp>
+  <CD_StatMinOptimalTemp>최저 적정 온도</CD_StatMinOptimalTemp>
+  <CD_StatMaxTemp>최고 성장 온도</CD_StatMaxTemp>
+  <CD_StatMaxOptimalTemp>최고 적정 온도</CD_StatMaxOptimalTemp>
+  <CD_StatHarvestYield>수확량 ({0})</CD_StatHarvestYield>
+  <CD_StatLifespan>노화 시작 나이 (일)</CD_StatLifespan>
+  <CD_StatGrowthTime>성장 시간 (일)</CD_StatGrowthTime>
+  <CD_StatMinGlow>최소 광량</CD_StatMinGlow>
+  <CD_StatOptimalGlow>완전 성장 광량</CD_StatOptimalGlow>
+  <CD_StatNightRest>야간 성장</CD_StatNightRest>
+  <CD_RestsAtNight>휴식</CD_RestsAtNight>
+  <CD_KeepsGrowing>광량이 충분하면 성장</CD_KeepsGrowing>
+  <CD_StatMinFertility>최소 토양 비옥도</CD_StatMinFertility>
+  <CD_StatZeroFertilityGrowth>비옥도 0일 때 성장</CD_StatZeroFertilityGrowth>
+  <CD_StatBlightChance>마름병 위험</CD_StatBlightChance>
+  <CD_StatToxicChance>유독성 낙진 사망 위험</CD_StatToxicChance>
+  <CD_FullyImmune>완전 면역</CD_FullyImmune>
+  <CD_Stat_Beauty>미관</CD_Stat_Beauty>
+  <CD_Stat_BeautyOutdoors>실외 미관</CD_Stat_BeautyOutdoors>
+  <CD_Description_Temperature>작물을 추위와 더위 모두에 강하게 만듭니다. 단계마다 최저 성장 온도와 최저 적정 온도를 10°C 낮추고, 최고 성장 온도와 최고 적정 온도를 10°C 높입니다. 파종, 성장, 서리로 인한 잎 손실이 모두 이 값에 따라 달라집니다.</CD_Description_Temperature>
+  <CD_Description_Yield>단계마다 이전 단계보다 수확량이 20% 늘어납니다. 소수점 이하는 올림하고, 최소 1개는 더 수확합니다. 최종 수확량은 성장 상태, 식물 건강, 난이도, 수확자의 원예 기술에 따라서도 달라집니다.</CD_Description_Yield>
+  <CD_Description_Growth>작물이 더 빨리 자라게 합니다. 단계마다 현재 성장 시간이 10% 짧아집니다. {0}단계가 되면 재생 기능이 생깁니다. 수확해도 식물을 뽑지 않고, 최소 {1} 성장도에서 다시 자라 여러 번 수확할 수 있습니다.</CD_Description_Growth>
+  <CD_Description_Lifespan>작물의 수명을 늘립니다. 단계마다 현재 수명이 10% 늘어나며, 1일 미만은 버리되 적어도 1일은 늘어납니다. 식물이 더 늦게 노화하기 시작하며, 성장이 빨라져도 수명은 줄지 않습니다.</CD_Description_Lifespan>
+  <CD_Description_Shade>작물의 그늘 내성을 높입니다. 단계마다 필요한 광량이 줄어듭니다. 빛이 충분하면 밤에도 계속 자라지만, 너무 오래 어두우면 여전히 죽을 수 있습니다.</CD_Description_Shade>
+  <CD_Description_PoorSoil>작물이 토양을 덜 가립니다. 단계마다 최소 비옥도 요구량이 낮아지고, 척박한 토양에서 받는 성장 감소가 줄어듭니다. {0}단계가 되면 수경 재배 적응을 얻어, 나무를 제외한 모든 작물을 수경 재배기에서도 기를 수 있습니다.</CD_Description_PoorSoil>
+  <CD_Description_Hazard>작물이 가혹한 환경을 견디도록 돕습니다. {0}단계가 되기 전까지는 단계마다 마름병에 걸릴 확률과 유독성 낙진으로 죽을 확률이 낮아집니다. {0}단계가 되면 두 가지에 모두 면역이 되고, 기존 마름병이 제거되며, 오염된 토양에서도 자랄 수 있습니다.</CD_Description_Hazard>
+  <CD_Description_Beauty>작물을 보기에 더 즐겁게 만듭니다. 단계마다 현재 미관이 10% 향상되고, 최소 1점이 오릅니다. 실외 미관이 따로 있는 작물도 함께 좋아집니다.</CD_Description_Beauty>
+  <CD_UnlockedRegrowth>{0}의 성장 속도가 {1}단계에 이르러 재생 기능을 얻었습니다. 수확해도 뽑히지 않고 최소 {2} 성장도에서 다시 자랍니다.</CD_UnlockedRegrowth>
+  <CD_UnlockedHydroponic>{0}의 척박한 토양 적응이 {1}단계에 이르러 수경 재배 적응을 얻었습니다. 이제 수경 재배기에서도 기를 수 있습니다(나무 제외).</CD_UnlockedHydroponic>
+  <CD_UnlockedHazardImmunity>{0}의 환경 저항이 {1}단계에 이르렀습니다. 이제 마름병과 유독성 낙진이 해가 되지 않고, 기존 마름병이 제거되며, 오염된 토양에서도 자랄 수 있습니다.</CD_UnlockedHazardImmunity>
+</LanguageData>

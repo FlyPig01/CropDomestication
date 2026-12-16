@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CD_LetterLabel>Mejora disponible: {0}</CD_LetterLabel>
+  <CD_LetterText>{0} ha acumulado suficientes puntos de domesticación. Mejora esta variedad ahora o abre su ventana de variedad más tarde desde una planta o una zona de cultivo.</CD_LetterText>
+  <CD_OpenUpgrades>Mejorar la variedad</CD_OpenUpgrades>
+  <CD_ViewUpgrades>Ver la variedad</CD_ViewUpgrades>
+  <CD_ViewUpgradesDescription>Consulta el progreso de domesticación de este cultivo y gasta puntos para hacerlo más fuerte.</CD_ViewUpgradesDescription>
+  <CD_WindowTitle>Variedad de {0}</CD_WindowTitle>
+  <CD_Progress>Progreso de domesticación: {0} / {1} ({2})</CD_Progress>
+  <CD_ScopeNote>La domesticación cambia los rasgos hereditarios de un cultivo. El polen y las semillas transmiten esos rasgos a sus parientes silvestres, por eso la misma especie también se fortalece en la naturaleza. Solo los cultivos que siembras y cosechas tú mismo otorgan puntos de domesticación.</CD_ScopeNote>
+  <CD_CurrentLevel>{0}: nivel {1}</CD_CurrentLevel>
+  <CD_Upgrade>Mejorar</CD_Upgrade>
+  <CD_ConfirmUpgrade>¿Gastar {0} puntos de domesticación para subir {1} 1 nivel?</CD_ConfirmUpgrade>
+  <CD_SelectUpgrade>Elige una mejora para ver qué cambia.</CD_SelectUpgrade>
+  <CD_BaseColumn>Inicial</CD_BaseColumn>
+  <CD_ListLevel>Niv. {0}</CD_ListLevel>
+  <CD_ListLevelCapped>Niv. {0}/{1}</CD_ListLevelCapped>
+  <CD_CurrentColumn>Actual (niv. {0})</CD_CurrentColumn>
+  <CD_NextColumn>Siguiente (niv. {0})</CD_NextColumn>
+  <CD_MaxColumn>Máximo</CD_MaxColumn>
+  <CD_UpgradeCost>Cuesta {0} puntos de domesticación</CD_UpgradeCost>
+  <CD_PointsShort>Faltan {0} puntos</CD_PointsShort>
+  <CD_UpgradeComplete>Esta mejora ha alcanzado su efecto máximo.</CD_UpgradeComplete>
+  <CD_Upgrade_Temperature>Temperatura</CD_Upgrade_Temperature>
+  <CD_Upgrade_Yield>Rendimiento</CD_Upgrade_Yield>
+  <CD_Upgrade_Growth>Crecimiento</CD_Upgrade_Growth>
+  <CD_Upgrade_Lifespan>Longevidad</CD_Upgrade_Lifespan>
+  <CD_Upgrade_Shade>Sombra</CD_Upgrade_Shade>
+  <CD_Upgrade_PoorSoil>Suelo pobre</CD_Upgrade_PoorSoil>
+  <CD_Upgrade_Hazard>Resistencia ambiental</CD_Upgrade_Hazard>
+  <CD_Upgrade_Beauty>Belleza</CD_Upgrade_Beauty>
+  <CD_StatMinTemp>Temperatura mínima de crecimiento</CD_StatMinTemp>
+  <CD_StatMinOptimalTemp>Temperatura óptima mínima</CD_StatMinOptimalTemp>
+  <CD_StatMaxTemp>Temperatura máxima de crecimiento</CD_StatMaxTemp>
+  <CD_StatMaxOptimalTemp>Temperatura óptima máxima</CD_StatMaxOptimalTemp>
+  <CD_StatHarvestYield>Rendimiento ({0})</CD_StatHarvestYield>
+  <CD_StatLifespan>Edad de inicio del envejecimiento (días)</CD_StatLifespan>
+  <CD_StatGrowthTime>Tiempo de crecimiento (días)</CD_StatGrowthTime>
+  <CD_StatMinGlow>Luz mínima necesaria</CD_StatMinGlow>
+  <CD_StatOptimalGlow>Luz para crecimiento total</CD_StatOptimalGlow>
+  <CD_StatNightRest>Crecimiento nocturno</CD_StatNightRest>
+  <CD_RestsAtNight>Descansa</CD_RestsAtNight>
+  <CD_KeepsGrowing>Crece con suficiente luz</CD_KeepsGrowing>
+  <CD_StatMinFertility>Fertilidad mínima del suelo</CD_StatMinFertility>
+  <CD_StatZeroFertilityGrowth>Crecimiento con fertilidad 0</CD_StatZeroFertilityGrowth>
+  <CD_StatBlightChance>Riesgo de plaga agrícola</CD_StatBlightChance>
+  <CD_StatToxicChance>Riesgo de muerte por lluvia tóxica</CD_StatToxicChance>
+  <CD_FullyImmune>Inmunidad total</CD_FullyImmune>
+  <CD_Stat_Beauty>Belleza</CD_Stat_Beauty>
+  <CD_Stat_BeautyOutdoors>Belleza exterior</CD_Stat_BeautyOutdoors>
+  <CD_Description_Temperature>Hace que un cultivo resista tanto el frío como el calor. Cada nivel baja 10 °C la temperatura mínima de crecimiento y la temperatura óptima mínima, y sube 10 °C la temperatura máxima de crecimiento y la temperatura óptima máxima. La siembra, el crecimiento y la pérdida de hojas por escarcha siguen estos valores.</CD_Description_Temperature>
+  <CD_Description_Yield>Cada nivel aumenta el rendimiento del cultivo un 20 % respecto al nivel anterior; las cantidades fraccionarias se redondean hacia arriba, con un mínimo de 1 adicional. La cosecha final también depende del crecimiento, la salud de la planta, la dificultad y la habilidad Agricultura de quien cosecha.</CD_Description_Yield>
+  <CD_Description_Growth>Hace que el cultivo crezca más rápido: cada nivel reduce un 10 % el tiempo de crecimiento actual. En el nivel {0} obtiene rebrote: al cosechar ya no se arranca la planta, que vuelve a crecer desde al menos {1} de crecimiento para cosechas repetidas.</CD_Description_Growth>
+  <CD_Description_Lifespan>Alarga la vida del cultivo: cada nivel añade un 10 % de la vida útil actual, ignorando los días incompletos pero sumando al menos 1 día. La planta empieza a envejecer más tarde y un crecimiento más rápido nunca acorta esa vida útil.</CD_Description_Lifespan>
+  <CD_Description_Shade>Hace que el cultivo tolere mejor la sombra: cada nivel reduce su necesidad de luz. Con luz suficiente sigue creciendo de noche; la oscuridad prolongada aún puede matarlo.</CD_Description_Shade>
+  <CD_Description_PoorSoil>Hace que el cultivo sea menos exigente con el suelo: cada nivel reduce la fertilidad mínima necesaria y suaviza la ralentización por suelo pobre. En el nivel {0} obtiene adaptación a la hidroponía, de modo que cualquier cultivo salvo los árboles también puede crecer en hidroponía.</CD_Description_PoorSoil>
+  <CD_Description_Hazard>Ayuda al cultivo a resistir condiciones duras: antes del nivel {0}, cada nivel reduce la probabilidad de contagiarse de plaga agrícola y de morir por lluvia tóxica. En el nivel {0}, el cultivo es inmune a ambas cosas, se elimina la plaga agrícola existente y puede crecer en suelo contaminado.</CD_Description_Hazard>
+  <CD_Description_Beauty>Hace que el cultivo sea más agradable a la vista: cada nivel aumenta la belleza actual un 10 %, con al menos 1 punto extra. Los cultivos con una belleza exterior aparte también mejoran.</CD_Description_Beauty>
+  <CD_UnlockedRegrowth>{0} ha alcanzado el nivel {1} de velocidad de crecimiento y ha obtenido rebrote: la cosecha ya no arranca la planta, que vuelve a crecer desde al menos {2} de crecimiento.</CD_UnlockedRegrowth>
+  <CD_UnlockedHydroponic>{0} ha alcanzado el nivel {1} de tolerancia al suelo pobre y ha obtenido adaptación a la hidroponía: ahora puede crecer en hidroponía (se excluyen los árboles).</CD_UnlockedHydroponic>
+  <CD_UnlockedHazardImmunity>{0} ha alcanzado el nivel {1} de resistencia ambiental: la plaga agrícola y la lluvia tóxica ya no pueden dañarlo, se elimina la plaga agrícola existente y puede crecer en suelo contaminado.</CD_UnlockedHazardImmunity>
+</LanguageData>

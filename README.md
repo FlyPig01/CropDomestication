@@ -16,6 +16,8 @@ At Hazard Resistance level 5, a crop is fully immune to blight and toxic fallout
 
 [Steam 创意工坊 · Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850257664) · [中文工坊文案](docs/workshop-zh-CN.txt) · [English Workshop description](docs/workshop-en.txt)
 
+其他语言 · Other languages: [Русский](docs/workshop-ru.txt) · [한국어](docs/workshop-ko.txt) · [日本語](docs/workshop-ja.txt) · [Deutsch](docs/workshop-de.txt) · [Français](docs/workshop-fr.txt) · [Español](docs/workshop-es.txt) · [Português (Brasil)](docs/workshop-pt-BR.txt) · [Polski](docs/workshop-pl.txt) · [Türkçe](docs/workshop-tr.txt) · [繁體中文](docs/workshop-zh-TW.txt)
+
 ## 依赖与构建 · Requirements and build
 
 需要 RimWorld 1.7、Harmony 和 .NET 10 SDK。以下命令在仓库根目录运行。将游戏目录与 Harmony DLL 路径替换为你的安装位置。

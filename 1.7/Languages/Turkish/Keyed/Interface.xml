@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CD_LetterLabel>{0} geliştirilebilir</CD_LetterLabel>
+  <CD_LetterText>{0} yeterli evcilleştirme puanı biriktirdi. Bu çeşidi şimdi geliştir ya da daha sonra bir bitki veya yetiştirme bölgesinden çeşit penceresini aç.</CD_LetterText>
+  <CD_OpenUpgrades>Çeşidi geliştir</CD_OpenUpgrades>
+  <CD_ViewUpgrades>Çeşidi gör</CD_ViewUpgrades>
+  <CD_ViewUpgradesDescription>Bu bitkinin evcilleştirme ilerlemesini gör ve puan harcayarak daha güçlü yap.</CD_ViewUpgradesDescription>
+  <CD_WindowTitle>Çeşit: {0}</CD_WindowTitle>
+  <CD_Progress>Evcilleştirme ilerlemesi: {0} / {1} ({2})</CD_Progress>
+  <CD_ScopeNote>Evcilleştirme, bir bitkinin kalıtsal özelliklerini değiştirir. Polen ve tohum bu özellikleri yabani akrabalara taşır; bu yüzden aynı tür doğada da güçlenir. Evcilleştirme puanı yalnızca kendi ektiğin ve hasat ettiğin bitkilerden kazanılır.</CD_ScopeNote>
+  <CD_CurrentLevel>{0}: seviye {1}</CD_CurrentLevel>
+  <CD_Upgrade>Geliştir</CD_Upgrade>
+  <CD_ConfirmUpgrade>{1} özelliğini 1 seviye yükseltmek için {0} evcilleştirme puanı harcansın mı?</CD_ConfirmUpgrade>
+  <CD_SelectUpgrade>Neyin değişeceğini görmek için bir geliştirme seç.</CD_SelectUpgrade>
+  <CD_BaseColumn>Başlangıç</CD_BaseColumn>
+  <CD_ListLevel>Sv. {0}</CD_ListLevel>
+  <CD_ListLevelCapped>Sv. {0}/{1}</CD_ListLevelCapped>
+  <CD_CurrentColumn>Şu an (sv. {0})</CD_CurrentColumn>
+  <CD_NextColumn>Sonraki (sv. {0})</CD_NextColumn>
+  <CD_MaxColumn>En fazla</CD_MaxColumn>
+  <CD_UpgradeCost>Maliyet: {0} evcilleştirme puanı</CD_UpgradeCost>
+  <CD_PointsShort>{0} puan daha gerekli</CD_PointsShort>
+  <CD_UpgradeComplete>Bu geliştirme en yüksek etkisine ulaştı.</CD_UpgradeComplete>
+  <CD_Upgrade_Temperature>Sıcaklık</CD_Upgrade_Temperature>
+  <CD_Upgrade_Yield>Verim</CD_Upgrade_Yield>
+  <CD_Upgrade_Growth>Büyüme</CD_Upgrade_Growth>
+  <CD_Upgrade_Lifespan>Uzun ömür</CD_Upgrade_Lifespan>
+  <CD_Upgrade_Shade>Gölge</CD_Upgrade_Shade>
+  <CD_Upgrade_PoorSoil>Verimsiz toprak</CD_Upgrade_PoorSoil>
+  <CD_Upgrade_Hazard>Çevresel direnç</CD_Upgrade_Hazard>
+  <CD_Upgrade_Beauty>Güzellik</CD_Upgrade_Beauty>
+  <CD_StatMinTemp>Minimum büyüme sıcaklığı</CD_StatMinTemp>
+  <CD_StatMinOptimalTemp>Minimum ideal sıcaklık</CD_StatMinOptimalTemp>
+  <CD_StatMaxTemp>Maksimum büyüme sıcaklığı</CD_StatMaxTemp>
+  <CD_StatMaxOptimalTemp>Maksimum ideal sıcaklık</CD_StatMaxOptimalTemp>
+  <CD_StatHarvestYield>Verim ({0})</CD_StatHarvestYield>
+  <CD_StatLifespan>Yaşlanmanın başladığı yaş (gün)</CD_StatLifespan>
+  <CD_StatGrowthTime>Büyüme süresi (gün)</CD_StatGrowthTime>
+  <CD_StatMinGlow>Minimum ışık ihtiyacı</CD_StatMinGlow>
+  <CD_StatOptimalGlow>Tam büyüme için ışık</CD_StatOptimalGlow>
+  <CD_StatNightRest>Gece büyümesi</CD_StatNightRest>
+  <CD_RestsAtNight>Dinlenir</CD_RestsAtNight>
+  <CD_KeepsGrowing>Yeterli ışıkta büyür</CD_KeepsGrowing>
+  <CD_StatMinFertility>Minimum toprak verimliliği</CD_StatMinFertility>
+  <CD_StatZeroFertilityGrowth>Verimlilik 0'da büyüme</CD_StatZeroFertilityGrowth>
+  <CD_StatBlightChance>Ekin hastalığı riski</CD_StatBlightChance>
+  <CD_StatToxicChance>Toksik serpintiden ölüm riski</CD_StatToxicChance>
+  <CD_FullyImmune>Tam bağışıklık</CD_FullyImmune>
+  <CD_Stat_Beauty>Güzellik</CD_Stat_Beauty>
+  <CD_Stat_BeautyOutdoors>Dış güzellik</CD_Stat_BeautyOutdoors>
+  <CD_Description_Temperature>Bitkiyi hem soğuğa hem sıcağa dayanıklı yapar. Her seviye minimum büyüme ve minimum ideal sıcaklığı 10 °C düşürür; maksimum büyüme ve maksimum ideal sıcaklığı 10 °C yükseltir. Ekim, büyüme ve donda yaprak kaybı bu değerlere göre işler.</CD_Description_Temperature>
+  <CD_Description_Yield>Her seviye, önceki seviyeye göre verimi %20 artırır; artan miktarın kesirli kısmı yukarı yuvarlanır ve en az 1 eklenir. Son hasat; büyüme, bitki sağlığı, zorluk ve toplayıcının Tarım becerisine de bağlıdır.</CD_Description_Yield>
+  <CD_Description_Growth>Bitkinin daha hızlı büyümesini sağlar: her seviye mevcut büyüme süresini %10 kısaltır. {0}. seviyede yeniden büyüme kazanır — hasat bitkiyi artık sökmez, bitki en az {1} büyümeden yeniden büyür ve tekrar tekrar hasat edilebilir.</CD_Description_Growth>
+  <CD_Description_Lifespan>Bitkinin ömrünü uzatır: her seviye mevcut ömrü %10 uzatır; tamamlanmamış günler yok sayılır ama en az 1 gün eklenir. Bitki daha geç yaşlanmaya başlar ve daha hızlı büyüme bu ömrü kısaltmaz.</CD_Description_Lifespan>
+  <CD_Description_Shade>Bitkinin gölgeye dayanıklılığını artırır: her seviye ışık ihtiyacını düşürür. Yeterli ışıkla gece de büyümeye devam eder; uzun süren karanlık onu yine de öldürebilir.</CD_Description_Shade>
+  <CD_Description_PoorSoil>Bitkiyi toprak seçmeyen hale getirir: her seviye minimum verimlilik ihtiyacını düşürür ve verimsiz toprakta büyüme yavaşlamasını hafifletir. {0}. seviyede hidroponik uyum kazanır; böylece ağaçlar dışındaki her bitki hidroponikte de yetiştirilebilir.</CD_Description_PoorSoil>
+  <CD_Description_Hazard>Bitkinin zorlu koşullara dayanmasına yardımcı olur: {0}. seviyeden önce her seviye ekin hastalığına yakalanma ve toksik serpintiden ölme olasılığını düşürür. {0}. seviyede bitki ikisine de bağışıklık kazanır, mevcut ekin hastalığı temizlenir ve kirlenmiş toprakta büyüyebilir.</CD_Description_Hazard>
+  <CD_Description_Beauty>Bitkiyi bakması daha hoş hale getirir: her seviye mevcut güzelliği %10 artırır, en az 1 puan ekler. Ayrı dış güzellik değeri olan bitkiler de güzelleşir.</CD_Description_Beauty>
+  <CD_UnlockedRegrowth>{0}, Büyüme Hızı {1}. seviyeye ulaştı ve yeniden büyüme kazandı: hasat artık bitkiyi sökmez ve bitki en az {2} büyümeden yeniden büyür.</CD_UnlockedRegrowth>
+  <CD_UnlockedHydroponic>{0}, Verimsiz Toprak Toleransı {1}. seviyeye ulaştı ve hidroponik uyum kazandı: artık hidroponikte büyüyebilir (ağaçlar hariç).</CD_UnlockedHydroponic>
+  <CD_UnlockedHazardImmunity>{0}, Çevresel Direnç {1}. seviyeye ulaştı: ekin hastalığı ve toksik serpinti artık ona zarar veremez, mevcut ekin hastalığı temizlenir ve kirlenmiş toprakta büyüyebilir.</CD_UnlockedHazardImmunity>
+</LanguageData>

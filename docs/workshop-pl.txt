@@ -1,0 +1,62 @@
+Na obrzeżach świata zbiór to przetrwanie. Crop Domestication zamienia każde pole w długofalowy projekt hodowlany: uprawiaj roślinę, zbieraj plony, a jej odmiana będzie mocniejsza — podobnie jak dzikie rośliny tego samego gatunku.
+
+[h2]Aktualizacja 1.1.0[/h2]
+[list]
+[*]Dodano Tempo wzrostu. Odporność na zimno i upał to teraz jedna Temperatura, a odporność na zarazę w uprawach i toksyczny opad to jedna Odporność środowiskowa. Pierwsze ulepszenie kosztuje teraz 50 punktów.
+[*]Na poziomie 5 Odporności środowiskowej uprawa jest całkowicie odporna na zarazę w uprawach i toksyczny opad, istniejąca zaraza zostaje usunięta, a ona może rosnąć na skażonej glebie. To ulepszenie kończy się na poziomie 5.
+[*]Na poziomie 5 tempa wzrostu zbiór nie wyrywa już rośliny. Na poziomie 5 Ubogiej gleby każda uprawa poza drzewami może rosnąć w hydroponice.
+[*]Plon zwiększa się teraz o 20% na poziom, a częściowe jednostki są zaokrąglane w górę, z co najmniej 1 dodatkowym.
+[*]Ulepszone tempo wzrostu, temperatury, plony i inne wartości są teraz wyświetlane bezpośrednio w informacjach o roślinach i menu sadzenia; Nice Plants Menu również je odczytuje.
+[*]Dzikie rośliny tego samego gatunku również korzystają teraz z tych samych ulepszeń. Dlaczego — wyjaśniamy poniżej.
+[/list]
+
+[h3]Poprawki w 1.1.0[/h3]
+[list]
+[*]Po wczytaniu zapisu uprawy z Temperaturą lub Odpornością środowiskową od razu otrzymują ochronę, zamiast zamarzać lub ginąć od skażenia czy toksycznego opadu.
+[*]Tylko Odporność środowiskowa na poziomie 5 usuwa zarazę w uprawach. Zdarzenie zarazy, które nie zarazi żadnej rośliny, nie wysyła już pustego listu.
+[*]Wczytywanie zapisu przypomina teraz o uprawach, które można już ulepszyć, bez powtarzania tej samej ceny przy każdym wczytaniu. Uprawy, które nie potrzebują już światła, kończą ulepszenie Cień na poziomie 1, zamiast proponować kolejne poziomy bez efektu.
+[*]VPE – burak, bakłażan, kasztan wodny i kapusta – przestrzegają teraz Temperatury i Odporności środowiskowej. Prognoza chłodu i uroda na zewnątrz w Nice Plants Menu też uwzględniają ulepszenia. Nieaktualne zapisy zasiewów z porzuconych map są czyszczone.
+[*]Papryka, która po dojrzeniu przechodzi w żółtą paprykę, pozostaje teraz przy tej samej odmianie: nadal zdobywa punkty udomowienia i dziedziczy poziomy, plon, odrost i inne ulepszenia.
+[/list]
+
+[h2]Jak to działa[/h2]
+[list]
+[*]Każdy udany zbiór rośliny, którą sam zasiałeś, daje tej uprawie 1 punkt udomowienia — niezależnie od liczby zebranych sztuk.
+[*]Każda uprawa ma własną odmianę, wspólną dla wszystkich map w zapisie. Wszystkie ulepszenia korzystają z jednej drabiny cen: 50 punktów za pierwsze, potem 100, 150, 200 i tak dalej, aż do 1 000 punktów za ulepszenie. Odporność środowiskowa kończy się na poziomie 5. Inne ulepszenia zwykle można dalej podnosić, ale uprawy, które nie potrzebują już światła, kończą Cień na poziomie 1.
+[*]Gdy uprawę stać na ulepszenie, przychodzi list w grze. Możesz też wybrać zasianą roślinę, strefę uprawy lub hydroponikę i kliknąć „Zobacz odmianę”. Okno zestawia obok siebie wartości początkowe, bieżące i następnego poziomu.
+[/list]
+
+[h2]Osiem sposobów na ulepszenie uprawy[/h2]
+[list]
+[*][b]Temperatura[/b] czyni uprawę odporną zarówno na chłód, jak i na upał. Każdy poziom obniża minimalną temperaturę wzrostu i minimalną optymalną o 10°C oraz podnosi maksymalną temperaturę wzrostu i maksymalną optymalną o 10°C. Siew, wzrost i utrata liści od mrozu zależą od tych wartości.
+[*][b]Plony[/b] rosną o 20% względem poprzedniego poziomu; częściowe jednostki są zaokrąglane w górę, a co najmniej 1 jest dodawane. Ostateczny zbiór zależy też od wzrostu, zdrowia rośliny, trudności oraz umiejętności uprawy zbierającego.
+[*][b]Wzrost[/b] skraca bieżący czas wzrostu o 10% za poziom. Na poziomie 5 roślina zyskuje odrost: zbiór nie wyrywa jej z korzeniami, a ona odrasta od co najmniej 20% wzrostu, umożliwiając wielokrotne zbieranie. Szybszy wzrost nigdy nie skraca życia.
+[*][b]Długowieczność[/b] dodaje 10% bieżącej długości życia za poziom, pomijając niepełne dni, ale dodając co najmniej 1 dzień. Roślina zaczyna starzeć się później.
+[*][b]Cień[/b] obniża zapotrzebowanie na światło za każdy poziom. Przy dostatecznym świetle uprawa rośnie dalej w nocy; dłuższa ciemność może ją nadal zabić. Uprawy, które nie potrzebują już światła (np. nutrifungus), kończą to ulepszenie na poziomie 1.
+[*][b]Uboga gleba[/b] obniża minimalne wymagania dotyczące żyzności gleby i łagodzi spowolnienie wzrostu na ubogiej glebie. Na poziomie 5 zyskuje adaptację do hydroponiki: każda uprawa poza drzewami może rosnąć w hydroponice.
+[*][b]Odporność środowiskowa[/b] na każdym poziomie przed 5 obniża szansę na zarazę w uprawach i śmierć od toksycznego opadu. Na poziomie 5 uprawa jest całkowicie odporna na oba zagrożenia, istniejąca zaraza zostaje usunięta i rośnie na skażonej glebie. Ulepszenie kończy się na poziomie 5.
+[*][b]Uroda[/b] poprawia bieżącą urodę o 10% za poziom, ale co najmniej o 1 punkt. Uprawy z osobną urodą na zewnątrz też ją poprawiają.
+[/list]
+
+[h2]Dlaczego dzikie rośliny tego samego gatunku stają się silniejsze?[/h2]
+Na obrzeżach świata ulepszenie uprawy to więcej niż zachowanie największych nasion. Inżynieria genetyczna, krzyżowanie i selekcja przez wiele pokoleń odgrywają tu swoją rolę. Każdy poziom udomowienia utrwala przydatne cechy — odporność na upał i mróz, wyższy plon, odporność na choroby i tak dalej — w linii dziedzicznej uprawy.
+
+Płoty nie zatrzymają jednak pyłku ani nasion. Wiatr, owady i zwierzęta przenoszą je z roślin uprawnych do dzikich krewnych tego samego gatunku; rośliny uprawne, które uciekły do dziczy, krzyżują się z dzikimi kuzynami. Z pokolenia na pokolenie te cechy przenikają do dzikiej populacji. W realnym świecie ludzie martwią się, że zmodyfikowane genetycznie uprawy mogą skrzyżować się z dzikimi krewnymi i rozprzestrzenić zmodyfikowane geny. Na obrzeżach świata to dobra wiadomość.
+
+Dlatego gdy ulepszasz jedną uprawę, dzikie rośliny tego samego gatunku dostają te same ulepszenia: w grze dzielą jedną odmianę. Dzikie rośliny tylko jednak korzystają z okazji. Nie prowadzą za ciebie hodowli i nigdy nie dają punktów udomowienia. Postęp odmiany zwiększają tylko uprawy, które sam zasiejesz i zbierzesz.
+
+[h2]Wartości i zgodność[/h2]
+Ulepszony czas wzrostu, temperatury, plony, wymagania świetlne i glebowe są wyświetlane bezpośrednio w informacjach o roślinach i menu sadzenia. Jeśli używasz Nice Plants Menu, jego szacunki temperatury i dojrzewania też się zmieniają. Optymalne temperatury można zobaczyć w oknie odmiany i w Nice Plants Menu.
+
+Dla RimWorld 1.7. Wymaga Harmony. Nie wymaga DLC. Obsługuje strefy uprawy wodnej, piaszczystej, kwiatowej i grzybowej z Vanilla Plants Expanded; ich zasady terenu i sadzenia nadal obowiązują. Okno ulepszeń pokazuje tylko opcje pasujące do wybranej uprawy.
+
+[h2]Stare zapisy[/h2]
+Możesz dodać mod do istniejącego zapisu. Punkty zdobywają tylko uprawy zasiane po jego włączeniu; rośliny już rosnące w ziemi i dzikie rośliny ich nie dają. Stare poziomy Chłodu i Upału są łączone w Temperaturę z użyciem wyższej wartości. Stare poziomy zarazy w uprawach stają się Odpornością środowiskową, a wartości powyżej poziomu 5 liczą się jako poziom 5. Punkty są zachowywane. Postęp i poziomy odmiany są zapisywane dla każdego zapisu.
+
+[h2]Inspiracja i podziękowania[/h2]
+Crop Domestication zainspirował [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3049746470]Plant genetics[/url] autorstwa Adamas. Dziękujemy JamEstHamEst za opiekę nad [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3537990347]Plant genetics (Continued)[/url].
+
+Jeśli lubisz selekcję upraw, możesz także wesprzeć Adamas i JamEstHamEst, oceniając ich przedmioty w Warsztacie, dodając je do ulubionych lub zostawiając im komentarz z podziękowaniem.
+
+[h2]Kod źródłowy i licencja[/h2]
+Crop Domestication to otwarty kod źródłowy na licencji MIT. Kod źródłowy, pełna licencja i instrukcje budowania są dostępne w [url=https://github.com/FlyPig01/CropDomestication]repozytorium GitHub[/url].

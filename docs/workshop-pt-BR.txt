@@ -1,0 +1,62 @@
+No limite do mundo, uma colheita é sobrevivência. Crop Domestication transforma cada campo em um projeto de melhoramento de longo prazo: cultive uma planta, colha-a, e sua variedade fica mais forte — assim como as plantas silvestres da mesma espécie.
+
+[h2]Atualização 1.1.0[/h2]
+[list]
+[*]Adicionada a Velocidade de crescimento. A tolerância ao frio e ao calor agora é uma única melhoria, Temperatura, e a resistência à praga das plantações e à chuva tóxica é uma única melhoria, Resistência ambiental. A primeira melhoria agora custa 50 pontos.
+[*]Com Resistência ambiental no nível 5, a cultura fica totalmente imune à praga das plantações e à chuva tóxica, a praga existente é removida e ela pode crescer em terreno contaminado. A melhoria é concluída no nível 5.
+[*]Com Velocidade de crescimento no nível 5, a colheita já não arranca a planta. Com Solo pobre no nível 5, qualquer cultura exceto árvores pode crescer em hidroponia.
+[*]O rendimento agora aumenta 20% por nível, com as frações arredondadas para cima e pelo menos 1 a mais.
+[*]O tempo de crescimento, as temperaturas, o rendimento e outros valores melhorados agora aparecem diretamente nas informações de plantas e nos menus de cultivo do jogo; o Nice Plants Menu também os exibe.
+[*]As plantas silvestres da mesma espécie agora compartilham as melhorias. Veja abaixo o motivo.
+[/list]
+
+[h3]Correções da 1.1.0[/h3]
+[list]
+[*]Ao carregar um save, as culturas com Temperatura ou Resistência ambiental recebem sua proteção imediatamente, em vez de congelar ou morrer por contaminação ou chuva tóxica.
+[*]Somente Resistência ambiental no nível 5 remove a praga das plantações. Um evento de praga das plantações que não infecta nada não envia mais uma carta vazia.
+[*]Ao carregar um save, o jogo lembra das culturas que você já pode melhorar, sem repetir o mesmo custo a cada carregamento. Culturas que já não precisam de luz concluem Sombra no nível 1 em vez de oferecer níveis sem efeito.
+[*]A beterraba, a berinjela, a castanha-d'água e o repolho do VPE agora seguem Temperatura e Resistência ambiental. A previsão de frio e a beleza externa do Nice Plants Menu também incluem as melhorias. Registros de plantio antigos deixados em mapas abandonados são limpos.
+[*]Um pimentão que amadurece como pimentão amarelo agora continua na mesma variedade: continua ganhando pontos de domesticação e herda níveis, rendimento, rebrota e outras melhorias.
+[/list]
+
+[h2]Como funciona[/h2]
+[list]
+[*]Cada colheita bem-sucedida de uma planta que você semeou rende 1 ponto de domesticação para aquela cultura, não importa quantos itens a colheita produza.
+[*]Cada cultura tem sua própria variedade, compartilhada por todos os mapas de um mesmo save. Todas as melhorias usam a mesma escala de preços: 50 pontos pela primeira, depois 100, 150, 200 e assim por diante, até 1.000 pontos por melhoria. Resistência ambiental se completa no nível 5. Outras melhorias geralmente podem continuar subindo, mas culturas que já não precisam de luz concluem Sombra no nível 1.
+[*]Quando uma cultura pode pagar uma melhoria, chega uma carta no jogo. Você também pode selecionar uma planta que semeou, uma zona de cultivo ou um canteiro hidropônico e clicar em Ver a variedade. A janela compara os valores iniciais, atuais e do próximo nível.
+[/list]
+
+[h2]Oito formas de melhorar uma cultura[/h2]
+[list]
+[*][b]Temperatura[/b] torna uma cultura resistente tanto ao frio quanto ao calor. Cada nível reduz em 10 °C a temperatura mínima de crescimento e a temperatura mínima ideal e aumenta em 10 °C a temperatura máxima de crescimento e a temperatura máxima ideal. Plantio, crescimento e perda de folhas pelo frio seguem esses valores.
+[*][b]Rendimento[/b] aumenta 20% por nível em relação ao anterior; as frações são arredondadas para cima e pelo menos 1 é adicionado. A colheita final também depende do crescimento, da saúde da planta, da dificuldade e da habilidade Cultivo de quem colhe.
+[*][b]Crescimento[/b] reduz o tempo de crescimento atual em 10% por nível. No nível 5, a planta ganha rebrota: a colheita não a arranca mais do solo e ela volta a crescer a partir de pelo menos 20% de crescimento, permitindo colheitas repetidas. Um crescimento mais rápido nunca encurta a vida útil.
+[*][b]Longevidade[/b] adiciona 10% da vida útil atual por nível, ignorando dias incompletos mas acrescentando pelo menos 1 dia. A planta começa a envelhecer mais tarde.
+[*][b]Sombra[/b] reduz a necessidade de luz por nível. Com luz suficiente, a cultura continua crescendo à noite; escuridão prolongada ainda pode matá-la. Culturas que já não precisam de luz (como o nutrifungus) concluem esta melhoria no nível 1.
+[*][b]Solo pobre[/b] reduz a fertilidade mínima exigida e suaviza a redução de crescimento em solo pobre. No nível 5, a cultura ganha adaptação à hidroponia: qualquer cultura exceto árvores pode crescer em hidroponia.
+[*][b]Resistência ambiental[/b] reduz, em cada nível antes do 5, a chance de pegar praga das plantações e de morrer por chuva tóxica. No nível 5, a cultura fica totalmente imune aos dois, a praga das plantações existente é removida e ela pode crescer em solo poluído. A melhoria é concluída no nível 5.
+[*][b]Beleza[/b] melhora a beleza atual em 10% por nível, com pelo menos 1 ponto a mais. Culturas com uma beleza externa separada também melhoram essa beleza.
+[/list]
+
+[h2]Por que as plantas silvestres da mesma espécie ficam mais fortes?[/h2]
+No limite do mundo, melhorar uma cultura é mais do que guardar as maiores sementes. Edição genética, cruzamentos e gerações de seleção fazem parte do processo. Cada nível de domesticação fixa traços úteis — tolerância ao calor e ao frio, maior rendimento, resistência a doenças e assim por diante — na linhagem hereditária da cultura.
+
+Mas cercas não seguram pólen nem sementes. O vento, os insetos e os animais os levam de plantas cultivadas a parentes silvestres da mesma espécie; plantas cultivadas que escapam para a natureza cruzam com seus primos silvestres. Geração após geração, esses traços se espalham pela população silvestre. No mundo real, há preocupação de que culturas geneticamente modificadas cruzem com parentes silvestres e espalhem genes modificados. No limite do mundo, isso é uma boa notícia.
+
+Por isso, quando você melhora uma cultura, as plantas silvestres da mesma espécie recebem as mesmas melhorias: no jogo, elas compartilham uma única variedade. Mas as plantas silvestres estão apenas pegando carona. Elas não fazem o melhoramento por você e nunca rendem pontos de domesticação. Só as culturas que você mesmo semeia e colhe preenchem o progresso da variedade.
+
+[h2]Valores e compatibilidade[/h2]
+Tempo de crescimento, temperaturas, rendimento, necessidade de luz e exigência de fertilidade do solo melhorados aparecem diretamente nas informações de plantas e nos menus de cultivo do jogo. Se você usa o Nice Plants Menu, as estimativas de temperatura e maturação também o acompanham. As temperaturas ideais podem ser vistas na janela da variedade e no Nice Plants Menu.
+
+Para RimWorld 1.7. Requer Harmony. Não precisa de DLC. Compatível com as zonas de cultivo aquáticas, de areia, de flores e de cogumelos do Vanilla Plants Expanded; suas regras de terreno e plantio continuam valendo. A janela de melhorias mostra apenas as opções aplicáveis à cultura selecionada.
+
+[h2]Saves antigos[/h2]
+Você pode adicionar o mod a um save existente. Somente culturas semeadas depois de ativá-lo rendem pontos; culturas já plantadas e plantas silvestres não rendem. Os antigos níveis de Frio e Calor se fundem em Temperatura usando o maior valor. Os antigos níveis de praga das plantações passam a Resistência ambiental, e tudo acima do nível 5 conta como nível 5. Os pontos são mantidos. O progresso e os níveis da variedade são armazenados por save.
+
+[h2]Inspiração e créditos[/h2]
+Crop Domestication foi inspirado em [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3049746470]Plant genetics[/url], de Adamas. Obrigado a JamEstHamEst por manter [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3537990347]Plant genetics (Continued)[/url].
+
+Se você gosta de melhorar culturas, também pode apoiar Adamas e JamEstHamEst avaliando ou favoritando seus itens na Oficina, ou deixando um comentário de agradecimento.
+
+[h2]Código-fonte e licença[/h2]
+Crop Domestication é código aberto sob a licença MIT. O código-fonte, a licença completa e as instruções de compilação estão disponíveis no [url=https://github.com/FlyPig01/CropDomestication]repositório do GitHub[/url].

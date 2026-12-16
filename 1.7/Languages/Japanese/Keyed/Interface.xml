@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CD_LetterLabel>{0}を強化できます</CD_LetterLabel>
+  <CD_LetterText>{0}には十分な栽培化ポイントがたまりました。今すぐ強化するか、後で植物や栽培ゾーンから品種ウィンドウを開けます。</CD_LetterText>
+  <CD_OpenUpgrades>品種を強化</CD_OpenUpgrades>
+  <CD_ViewUpgrades>品種を見る</CD_ViewUpgrades>
+  <CD_ViewUpgradesDescription>この作物の栽培化の進み具合を確認し、ポイントを使って強くします。</CD_ViewUpgradesDescription>
+  <CD_WindowTitle>{0}の品種</CD_WindowTitle>
+  <CD_Progress>栽培化の進捗: {0} / {1} ({2})</CD_Progress>
+  <CD_ScopeNote>栽培化は作物の遺伝形質を変えます。花粉や種子がその形質を野生の近縁種に伝えるため、同じ種が野生にも強くなります。栽培化ポイントは、自分で種をまき収穫した作物からしか得られません。</CD_ScopeNote>
+  <CD_CurrentLevel>{0} Lv.{1}</CD_CurrentLevel>
+  <CD_Upgrade>強化</CD_Upgrade>
+  <CD_ConfirmUpgrade>栽培化ポイントを{0}使って、{1}を1レベル上げますか？</CD_ConfirmUpgrade>
+  <CD_SelectUpgrade>強化項目を選ぶと、何が変わるか確認できます。</CD_SelectUpgrade>
+  <CD_BaseColumn>初期</CD_BaseColumn>
+  <CD_ListLevel>Lv.{0}</CD_ListLevel>
+  <CD_ListLevelCapped>Lv.{0}/{1}</CD_ListLevelCapped>
+  <CD_CurrentColumn>現在 (Lv.{0})</CD_CurrentColumn>
+  <CD_NextColumn>次 (Lv.{0})</CD_NextColumn>
+  <CD_MaxColumn>最大</CD_MaxColumn>
+  <CD_UpgradeCost>栽培化ポイント {0} が必要</CD_UpgradeCost>
+  <CD_PointsShort>あと {0} ポイント</CD_PointsShort>
+  <CD_UpgradeComplete>この強化は最大の効果に達しています。</CD_UpgradeComplete>
+  <CD_Upgrade_Temperature>温度耐性</CD_Upgrade_Temperature>
+  <CD_Upgrade_Yield>収量</CD_Upgrade_Yield>
+  <CD_Upgrade_Growth>成長速度</CD_Upgrade_Growth>
+  <CD_Upgrade_Lifespan>寿命</CD_Upgrade_Lifespan>
+  <CD_Upgrade_Shade>耐陰性</CD_Upgrade_Shade>
+  <CD_Upgrade_PoorSoil>痩せ地耐性</CD_Upgrade_PoorSoil>
+  <CD_Upgrade_Hazard>環境耐性</CD_Upgrade_Hazard>
+  <CD_Upgrade_Beauty>美しさ</CD_Upgrade_Beauty>
+  <CD_StatMinTemp>最低成長温度</CD_StatMinTemp>
+  <CD_StatMinOptimalTemp>最低適温</CD_StatMinOptimalTemp>
+  <CD_StatMaxTemp>最高成長温度</CD_StatMaxTemp>
+  <CD_StatMaxOptimalTemp>最高適温</CD_StatMaxOptimalTemp>
+  <CD_StatHarvestYield>収量 ({0})</CD_StatHarvestYield>
+  <CD_StatLifespan>老化開始年齢（日）</CD_StatLifespan>
+  <CD_StatGrowthTime>成長時間（日）</CD_StatGrowthTime>
+  <CD_StatMinGlow>最低必要光量</CD_StatMinGlow>
+  <CD_StatOptimalGlow>最大成長光量</CD_StatOptimalGlow>
+  <CD_StatNightRest>夜間の成長</CD_StatNightRest>
+  <CD_RestsAtNight>休止</CD_RestsAtNight>
+  <CD_KeepsGrowing>光量が十分なら成長</CD_KeepsGrowing>
+  <CD_StatMinFertility>最低土壌肥沃度</CD_StatMinFertility>
+  <CD_StatZeroFertilityGrowth>肥沃度0での成長</CD_StatZeroFertilityGrowth>
+  <CD_StatBlightChance>枯病リスク</CD_StatBlightChance>
+  <CD_StatToxicChance>死の灰による死亡リスク</CD_StatToxicChance>
+  <CD_FullyImmune>完全免疫</CD_FullyImmune>
+  <CD_Stat_Beauty>美しさ</CD_Stat_Beauty>
+  <CD_Stat_BeautyOutdoors>屋外の美しさ</CD_Stat_BeautyOutdoors>
+  <CD_Description_Temperature>作物を寒さと暑さの両方に強くします。レベルごとに最低成長温度と最低適温を10°C下げ、最高成長温度と最高適温を10°C上げます。種まき、成長、霜による落葉はすべてこの値に従います。</CD_Description_Temperature>
+  <CD_Description_Yield>レベルごとに収量が前のレベルより20%増えます。端数は切り上げ、最低1個は増えます。最終的な収量は成長状態、植物の健康、難易度、収穫者の栽培スキルにも影響されます。</CD_Description_Yield>
+  <CD_Description_Growth>作物の成長を速くします。レベルごとに現在の成長時間が10%短くなります。レベル{0}で再生能力を獲得します。収穫しても株を抜かず、成長度{1}以上から再び伸びるので、繰り返し収穫できます。</CD_Description_Growth>
+  <CD_Description_Lifespan>作物の寿命を延ばします。レベルごとに現在の寿命が10%伸びます。端数日は切り捨てますが、最低1日は伸びます。植物が老化を始めるのが遅くなり、成長が速くなっても寿命は縮まりません。</CD_Description_Lifespan>
+  <CD_Description_Shade>作物をより日陰に強くします。レベルごとに必要光量が下がります。光が十分なら夜も成長を続けますが、長く暗い状態が続くと枯れることがあります。</CD_Description_Shade>
+  <CD_Description_PoorSoil>作物が土壌をあまり選ばなくなります。レベルごとに最低肥沃度が下がり、痩せた土壌での成長低下が和らぎます。レベル{0}で水耕栽培に適応し、木を除くあらゆる作物を水耕栽培でも育てられるようになります。</CD_Description_PoorSoil>
+  <CD_Description_Hazard>作物が過酷な環境に耐えるのを助けます。レベル{0}未満の間は、レベルごとに枯病にかかる確率と死の灰で枯れる確率が下がります。レベル{0}で両方への免疫を得て、既存の枯病は取り除かれ、汚染された土壌でも成長できるようになります。</CD_Description_Hazard>
+  <CD_Description_Beauty>作物をより見栄えよくします。レベルごとに現在の美しさが10%上がり、最低1ポイント増えます。屋外の美しさを別に持つ作物も一緒に上がります。</CD_Description_Beauty>
+  <CD_UnlockedRegrowth>{0}が成長速度レベル{1}に到達し、再生能力を獲得しました。収穫しても株は抜かれず、成長度{2}以上から再び伸びます。</CD_UnlockedRegrowth>
+  <CD_UnlockedHydroponic>{0}が痩せ地耐性レベル{1}に到達し、水耕栽培適応を獲得しました。水耕栽培でも育てられます（木を除く）。</CD_UnlockedHydroponic>
+  <CD_UnlockedHazardImmunity>{0}が環境耐性レベル{1}に到達しました。枯病と死の灰に傷つけられなくなり、既存の枯病は取り除かれ、汚染された土壌でも成長できます。</CD_UnlockedHazardImmunity>
+</LanguageData>
