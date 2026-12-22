@@ -25,7 +25,8 @@ internal enum UpgradeKind
     // value so old saves can be read and refunded.
     Temperature,
     Hazard,
-    Growth
+    Growth,
+    Glow
 }
 
 public sealed class DomesticationTuningDef : Def
@@ -42,6 +43,8 @@ public sealed class DomesticationTuningDef : Def
     public float hazardRiskFactorPerLevel = 0.75f;
     public int hazardImmunityLevel = 5;
     public double beautyPerLevel = 0.10;
+    public float glowRadiusInitial = 2.9f;
+    public float glowRadiusPerLevel = 0.6f;
 }
 
 internal static class UpgradeEffects
@@ -52,8 +55,28 @@ internal static class UpgradeEffects
 
     internal static bool IsHazardImmune(int level) => level >= HazardImmunityLevel;
 
+    internal static int GlowMaxLevel
+    {
+        get
+        {
+            float perLevel = Tuning.glowRadiusPerLevel;
+            if (!(perLevel > 0f))
+            {
+                return 1;
+            }
+
+            return 1 + (int)MathF.Ceiling(
+                MathF.Max(0f, GlowGrid.MaxLightRadius - Tuning.glowRadiusInitial) / perLevel);
+        }
+    }
+
     internal static int MaxLevel(ThingDef crop, UpgradeKind kind)
     {
+        if (kind == UpgradeKind.Glow)
+        {
+            return GlowMaxLevel;
+        }
+
         if (kind == UpgradeKind.Hazard)
         {
             return HazardImmunityLevel;
@@ -90,6 +113,8 @@ internal static class UpgradeEffects
             UpgradeKind.PoorSoil => !baseline.CompletelyIgnoreFertility &&
                 (baseline.FertilityMin > 0f || baseline.FertilitySensitivity > 0f),
             UpgradeKind.Hazard => baseline.Blightable || baseline.DieFromToxicFallout,
+            UpgradeKind.Glow => !baseline.HasNativeGlower
+                && (CropDomesticationGameComponent.Current?.GetLevel(crop, UpgradeKind.Shade) ?? 0) > 0,
             UpgradeKind.Temperature or UpgradeKind.Shade or UpgradeKind.Beauty => true,
             _ => false
         };
@@ -154,6 +179,18 @@ internal static class UpgradeEffects
         float maximum = MathF.BitDecrement((float)int.MaxValue);
         return level <= 0 ? original : (float)CompoundIncrease(
             original, Tuning.beautyPerLevel, level, maximum, wholeIncreases: false);
+    }
+
+    internal static float GlowRadius(int level)
+    {
+        if (level <= 0)
+        {
+            return 0f;
+        }
+
+        return MathF.Min(
+            GlowGrid.MaxLightRadius,
+            Tuning.glowRadiusInitial + Tuning.glowRadiusPerLevel * (level - 1));
     }
 
     private static double CompoundCeilIncrease(double current, double rate, int levels, double maximum)

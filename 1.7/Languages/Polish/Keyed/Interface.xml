@@ -25,6 +25,7 @@
   <CD_Upgrade_Yield>Plony</CD_Upgrade_Yield>
   <CD_Upgrade_Lifespan>Długowieczność</CD_Upgrade_Lifespan>
   <CD_Upgrade_Shade>Adaptacja do światła</CD_Upgrade_Shade>
+  <CD_Upgrade_Glow>Poświata</CD_Upgrade_Glow>
   <CD_Upgrade_PoorSoil>Uboga gleba</CD_Upgrade_PoorSoil>
   <CD_Upgrade_Hazard>Odporność środowiskowa</CD_Upgrade_Hazard>
   <CD_Upgrade_Beauty>Uroda</CD_Upgrade_Beauty>
@@ -36,6 +37,8 @@
   <CD_StatLifespan>Wiek rozpoczęcia starzenia (dni)</CD_StatLifespan>
   <CD_StatMinGlow>Minimalne zapotrzebowanie na światło</CD_StatMinGlow>
   <CD_StatOptimalGlow>Światło do pełnego wzrostu</CD_StatOptimalGlow>
+  <CD_StatGlowRadius>Zasięg poświaty</CD_StatGlowRadius>
+  <CD_NoGlow>Brak</CD_NoGlow>
   <CD_StatNightRest>Wzrost nocny</CD_StatNightRest>
   <CD_RestsAtNight>Odpoczywa</CD_RestsAtNight>
   <CD_KeepsGrowing>Rośnie przy dostatecznym świetle</CD_KeepsGrowing>
@@ -50,6 +53,7 @@
   <CD_Description_Yield>Każdy poziom zwiększa plon uprawy o 20% względem poprzedniego; częściowe jednostki są zaokrąglane w górę, przy czym dodaje się co najmniej 1. Ostateczny zbiór zależy też od wzrostu, zdrowia rośliny, trudności i umiejętności uprawy zbierającego.</CD_Description_Yield>
   <CD_Description_Lifespan>Wydłuża życie uprawy: każdy poziom dodaje 10% bieżącej długości życia, pomijając niepełne dni, ale dodając co najmniej 1 dzień. Roślina zaczyna starzeć się później.</CD_Description_Lifespan>
   <CD_Description_Shade>Każdy poziom zmniejsza zapotrzebowanie uprawy na światło. Przy dostatecznym świetle rośnie dalej w nocy; dłuższa ciemność nadal może ją zabić. Uprawy, które giną od światła, od poziomu 1 są odporne na jego uszkodzenia.</CD_Description_Shade>
+  <CD_Description_Glow>Uprawa świeci białym światłem. Każdy poziom zwiększa zasięg poświaty o 0,6 pola, od 2,9 do waniliowego limitu 40 pól. Jasność działa według waniliowych zasad światła i wynosi najwyżej 50% w najjaśniejszym punkcie. Wymaga Adaptacji do światła poziomu 1.</CD_Description_Glow>
   <CD_Description_PoorSoil>Czyni uprawę mniej wymagającą wobec gleby: każdy poziom obniża minimalną wymaganą żyzność i łagodzi spowolnienie wzrostu na ubogiej glebie.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Pomaga uprawie znosić surowe warunki: przed poziomem {0} każdy poziom obniża szansę zarażenia się zarazą w uprawach i śmierci od toksycznego opadu. Na poziomie {0} uprawa jest odporna na oba zagrożenia, istniejąca zaraza w uprawach zostaje usunięta, a ona może rosnąć na skażonej glebie.</CD_Description_Hazard>
   <CD_Description_Beauty>Czyni uprawę przyjemniejszą dla oka: każdy poziom podnosi bieżącą urodę o 10%, a co najmniej o 1 punkt. Uprawy z osobną urodą na zewnątrz też zyskują.</CD_Description_Beauty>

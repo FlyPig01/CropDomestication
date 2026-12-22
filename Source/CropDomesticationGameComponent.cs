@@ -172,6 +172,11 @@ public sealed class CropDomesticationGameComponent : GameComponent
             PlantBeautyPatch.RefreshForCrop(crop);
         }
 
+        if (kind == UpgradeKind.Glow)
+        {
+            PlantGlow.RefreshForCrop(crop);
+        }
+
         NotifyCapabilityUnlocked(crop, kind, level, newLevel);
         return true;
     }
@@ -190,6 +195,11 @@ public sealed class CropDomesticationGameComponent : GameComponent
             if (GetLevel(baseline.Crop, UpgradeKind.Beauty) > 0)
             {
                 PlantBeautyPatch.RefreshForCrop(baseline.Crop);
+            }
+
+            if (GetLevel(baseline.Crop, UpgradeKind.Glow) > 0)
+            {
+                PlantGlow.RefreshForCrop(baseline.Crop);
             }
         }
 

@@ -270,6 +270,12 @@ internal sealed class CropUpgradeWindow : Window
                 new("CD_StatOptimalGlow".Translate(), level => Percent(UpgradeEffects.OptimalGlow(baseline.GrowOptimalGlow, level))),
                 new("CD_StatNightRest".Translate(), level => (level > 0 ? "CD_KeepsGrowing" : "CD_RestsAtNight").Translate())
             ],
+            UpgradeKind.Glow =>
+            [
+                new("CD_StatGlowRadius".Translate(), level => level > 0
+                    ? UpgradeEffects.GlowRadius(level).ToString("0.#")
+                    : (string)"CD_NoGlow".Translate())
+            ],
             UpgradeKind.PoorSoil =>
             [
                 new("CD_StatMinFertility".Translate(), level => Percent(UpgradeEffects.MinimumFertility(baseline.FertilityMin, level))),
@@ -341,6 +347,7 @@ internal static class DomesticationUi
         UpgradeKind.Yield,
         UpgradeKind.Lifespan,
         UpgradeKind.Shade,
+        UpgradeKind.Glow,
         UpgradeKind.PoorSoil,
         UpgradeKind.Hazard,
         UpgradeKind.Beauty

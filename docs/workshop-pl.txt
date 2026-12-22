@@ -5,12 +5,13 @@
 [*]Gdy masz dość punktów, dostajesz list w grze. Możesz od razu ulepszyć albo odłożyć to na później. Możesz też wybrać roślinę, którą sam zasiałeś, strefę uprawy lub hydroponikę i kliknąć „Zobacz odmianę”. Okno zestawia obok siebie efekty początkowe, bieżące i następnego poziomu.
 [/list]
 
-[h2]Siedem sposobów na udomowienie uprawy[/h2]
+[h2]Osiem sposobów na udomowienie uprawy[/h2]
 [list]
 [*][b]Temperatura[/b] czyni uprawę odporną zarówno na chłód, jak i na upał: każdy poziom obniża minimalną temperaturę wzrostu i minimalną optymalną o 10°C oraz podnosi maksymalną temperaturę wzrostu i maksymalną optymalną o 10°C. Siew, wzrost i utrata liści od mrozu zależą od tych wartości.
 [*][b]Plony[/b] rosną o 20% za poziom względem poprzedniego, zaokrąglając w górę. Ostateczny zbiór zależy też od wzrostu, zdrowia rośliny, trudności oraz umiejętności uprawy zbierającego.
 [*][b]Długowieczność[/b] dodaje 10% bieżącej długości życia za poziom, zaokrąglając w dół, ale dodając co najmniej 1 dzień.
 [*][b]Adaptacja do światła[/b] obniża wymagania świetlne za każdy poziom. Przy dostatecznym świetle uprawa rośnie dalej w nocy; dłuższa ciemność nadal może ją zabić. Uprawy, które giną od światła, od poziomu 1 stają się odporne na uszkodzenia świetlne; one i uprawy, które nie potrzebują już światła (np. nutrifungus), kończą to ulepszenie na poziomie 1.
+[*][b]Poświata[/b] sprawia, że uprawa świeci białym światłem. Każdy poziom zwiększa zasięg poświaty o 0,6 pola, od 2,9 do waniliowego limitu 40 pól. Jasność działa według waniliowych zasad światła i wynosi najwyżej 50% w najjaśniejszym punkcie. Wymaga Adaptacji do światła poziomu 1.
 [*][b]Uboga gleba[/b] obniża minimalne wymagania dotyczące żyzności gleby i łagodzi spowolnienie wzrostu na ubogiej glebie.
 [*][b]Odporność środowiskowa[/b] na każdym poziomie przed 5 obniża szansę na zarazę w uprawach i śmierć od toksycznego opadu. Na poziomie 5 uprawa jest całkowicie odporna na oba zagrożenia, istniejąca zaraza zostaje usunięta i rośnie na skażonej glebie.
 [*][b]Uroda[/b] poprawia bieżącą urodę o 10% za poziom, ale co najmniej o 1 punkt; uprawy z osobną urodą na zewnątrz też ją poprawiają.

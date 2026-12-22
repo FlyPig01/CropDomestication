@@ -25,6 +25,7 @@
   <CD_Upgrade_Yield>Yield</CD_Upgrade_Yield>
   <CD_Upgrade_Lifespan>Longevity</CD_Upgrade_Lifespan>
   <CD_Upgrade_Shade>Light adaptation</CD_Upgrade_Shade>
+  <CD_Upgrade_Glow>Glow</CD_Upgrade_Glow>
   <CD_Upgrade_PoorSoil>Poor soil tolerance</CD_Upgrade_PoorSoil>
   <CD_Upgrade_Hazard>Hazard resistance</CD_Upgrade_Hazard>
   <CD_Upgrade_Beauty>Beauty</CD_Upgrade_Beauty>
@@ -36,6 +37,8 @@
   <CD_StatLifespan>Age at deterioration (days)</CD_StatLifespan>
   <CD_StatMinGlow>Minimum light requirement</CD_StatMinGlow>
   <CD_StatOptimalGlow>Light for full growth</CD_StatOptimalGlow>
+  <CD_StatGlowRadius>Glow radius</CD_StatGlowRadius>
+  <CD_NoGlow>None</CD_NoGlow>
   <CD_StatNightRest>Night growth</CD_StatNightRest>
   <CD_RestsAtNight>Rests</CD_RestsAtNight>
   <CD_KeepsGrowing>Grows with enough light</CD_KeepsGrowing>
@@ -50,6 +53,7 @@
   <CD_Description_Yield>Each level makes the crop yield 20% more than the previous level, with partial items rounded up to at least 1. The final harvest still depends on growth, plant health, difficulty, and the harvester's Plants skill.</CD_Description_Yield>
   <CD_Description_Lifespan>Lets the crop live longer: each level adds 10% of the current lifespan, ignoring partial days but adding at least 1 day. The plant starts to age later.</CD_Description_Lifespan>
   <CD_Description_Shade>Lowers the crop's light requirement each level. With enough light it keeps growing at night; prolonged darkness can still kill it. Crops that would die from light become immune to light damage at level 1.</CD_Description_Shade>
+  <CD_Description_Glow>Lets the crop glow white. Each level extends its glow radius by 0.6 tiles, from 2.9 up to the vanilla 40-tile limit. Brightness uses vanilla light rules and is capped at 50% at its brightest. Requires Light adaptation level 1.</CD_Description_Glow>
   <CD_Description_PoorSoil>Makes the crop less picky about soil: each level lowers the minimum fertility requirement and reduces the slowdown from poor soil.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Helps the crop endure harsh conditions: before level {0}, each level lowers the chance of catching blight and being killed by toxic fallout. At level {0}, the crop is immune to both, existing blight is cleared, and it can grow on polluted terrain.</CD_Description_Hazard>
   <CD_Description_Beauty>Makes the crop more pleasant to be around: each level improves current beauty by 10%, with at least 1 extra point. Crops with a separate outdoor beauty value improve it too.</CD_Description_Beauty>

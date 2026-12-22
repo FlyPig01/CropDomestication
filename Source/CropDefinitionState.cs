@@ -33,6 +33,8 @@ internal sealed class CropBaseline
     public bool NeverBlightable;
     public bool IsTree;
     public bool CompletelyIgnoreFertility;
+    public bool HasNativeGlower;
+    public CompProperties_Glower ManagedGlow;
     public List<string> SowTags;
 }
 
@@ -184,6 +186,7 @@ internal static class CropDefinitionState
             NeverBlightable = plant.neverBlightable,
             IsTree = plant.IsTree,
             CompletelyIgnoreFertility = plant.completelyIgnoreFertility,
+            HasNativeGlower = PlantGlow.HasGlower(def),
             SowTags = plant.sowTags != null ? new List<string>(plant.sowTags) : new List<string>()
         };
     }
@@ -234,6 +237,8 @@ internal static class CropDefinitionState
         plant.neverBlightable = baseline.NeverBlightable || hazardImmune;
         plant.dieFromToxicFallout = baseline.DieFromToxicFallout && !hazardImmune;
         plant.pollution = hazardImmune ? Pollution.Any : baseline.Pollution;
+
+        PlantGlow.ApplyDefinition(baseline, GetLevel(state, crop, UpgradeKind.Glow));
     }
 
     private static int GetLevel(CropDomesticationGameComponent state, ThingDef crop, UpgradeKind kind)

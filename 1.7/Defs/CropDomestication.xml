@@ -14,6 +14,8 @@
     <hazardRiskFactorPerLevel>0.75</hazardRiskFactorPerLevel>
     <hazardImmunityLevel>5</hazardImmunityLevel>
     <beautyPerLevel>0.10</beautyPerLevel>
+    <glowRadiusInitial>2.9</glowRadiusInitial>
+    <glowRadiusPerLevel>0.6</glowRadiusPerLevel>
   </CropDomestication.DomesticationTuningDef>
   <LetterDef>
     <defName>CD_CropUpgradeAvailable</defName>

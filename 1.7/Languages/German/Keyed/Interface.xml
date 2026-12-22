@@ -25,6 +25,7 @@
   <CD_Upgrade_Yield>Ertrag</CD_Upgrade_Yield>
   <CD_Upgrade_Lifespan>Langlebigkeit</CD_Upgrade_Lifespan>
   <CD_Upgrade_Shade>Lichtanpassung</CD_Upgrade_Shade>
+  <CD_Upgrade_Glow>Leuchten</CD_Upgrade_Glow>
   <CD_Upgrade_PoorSoil>Karger Boden</CD_Upgrade_PoorSoil>
   <CD_Upgrade_Hazard>Umweltresistenz</CD_Upgrade_Hazard>
   <CD_Upgrade_Beauty>Schönheit</CD_Upgrade_Beauty>
@@ -36,6 +37,8 @@
   <CD_StatLifespan>Alter bei Beginn der Alterung (Tage)</CD_StatLifespan>
   <CD_StatMinGlow>Mindestlichtbedarf</CD_StatMinGlow>
   <CD_StatOptimalGlow>Licht für volles Wachstum</CD_StatOptimalGlow>
+  <CD_StatGlowRadius>Leuchtradius</CD_StatGlowRadius>
+  <CD_NoGlow>Keine</CD_NoGlow>
   <CD_StatNightRest>Nachtwachstum</CD_StatNightRest>
   <CD_RestsAtNight>Ruht</CD_RestsAtNight>
   <CD_KeepsGrowing>Wächst bei genügend Licht</CD_KeepsGrowing>
@@ -50,6 +53,7 @@
   <CD_Description_Yield>Jede Stufe erhöht den Ertrag der Nutzpflanze gegenüber der vorherigen Stufe um 20 %; Bruchteile werden aufgerundet, wobei mindestens 1 zusätzlich hinzukommt. Der endgültige Ertrag hängt außerdem vom Wachstum, der Pflanzengesundheit, der Schwierigkeit und der Fähigkeit „Pflanzen“ des Erntenden ab.</CD_Description_Yield>
   <CD_Description_Lifespan>Verlängert das Leben der Nutzpflanze: Jede Stufe erhöht die aktuelle Lebensdauer um 10 %; angebrochene Tage werden abgerundet, aber mindestens 1 Tag kommt hinzu. Die Pflanze beginnt später zu altern.</CD_Description_Lifespan>
   <CD_Description_Shade>Senkt den Lichtbedarf der Nutzpflanze pro Stufe. Bei genügend Licht wächst sie nachts weiter; dauerhafte Dunkelheit kann sie jedoch noch töten. Nutzpflanzen, die normalerweise am Licht sterben, werden ab Stufe 1 immun gegen Lichtschäden.</CD_Description_Shade>
+  <CD_Description_Glow>Die Nutzpflanze leuchtet weiß. Jede Stufe vergrößert den Leuchtradius um 0,6 Felder, von 2,9 bis zum Vanilla-Limit von 40 Feldern. Die Helligkeit folgt den Vanilla-Lichtregeln und erreicht am hellsten Punkt höchstens 50 %. Erfordert Lichtanpassung Stufe 1.</CD_Description_Glow>
   <CD_Description_PoorSoil>Macht die Nutzpflanze anspruchsloser, was den Boden betrifft: Jede Stufe senkt den Mindestfruchtbarkeitsbedarf und mildert die Wachstumsbremse auf kargem Boden.</CD_Description_PoorSoil>
   <CD_Description_Hazard>Hilft der Nutzpflanze, raue Bedingungen zu überstehen: Vor Stufe {0} senkt jede Stufe das Risiko, sich mit Fäule zu infizieren und durch giftigen Fallout zu sterben. Ab Stufe {0} ist die Pflanze gegen beides immun, bestehende Fäule wird entfernt, und sie kann auf verschmutztem Boden wachsen.</CD_Description_Hazard>
   <CD_Description_Beauty>Macht die Nutzpflanze angenehmer fürs Auge: Jede Stufe erhöht die aktuelle Schönheit um 10 %, mindestens jedoch um 1 Punkt. Nutzpflanzen mit eigenem Schönheitswert im Freien werden ebenfalls schöner.</CD_Description_Beauty>

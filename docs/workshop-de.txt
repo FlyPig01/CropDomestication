@@ -5,12 +5,13 @@
 [*]Wenn du genug Punkte hast, bekommst du einen Brief im Spiel. Du kannst sofort verbessern oder es später tun. Außerdem kannst du eine von dir gesäte Pflanze, eine Anbauzone oder ein Hydrokulturbecken auswählen und auf „Sorte ansehen“ klicken. Das Fenster stellt die Wirkung der Ausgangs-, der aktuellen und der nächsten Stufe gegenüber.
 [/list]
 
-[h2]Sieben Wege, eine Nutzpflanze zu verbessern[/h2]
+[h2]Acht Wege, eine Nutzpflanze zu verbessern[/h2]
 [list]
 [*][b]Temperaturtoleranz[/b] macht eine Nutzpflanze kälte- und hitzebeständiger: Jede Stufe senkt die minimale Wachstumstemperatur und die minimale Optimaltemperatur um 10 °C und erhöht die maximale Wachstumstemperatur und die maximale Optimaltemperatur um 10 °C. Aussaat, Wachstum und Frostschäden an den Blättern richten sich nach diesen Werten.
 [*][b]Ertrag[/b] erhöht den Ertrag pro Stufe um 20 % gegenüber der vorherigen Stufe; Bruchteile werden aufgerundet. Die endgültige Ernte hängt außerdem vom Wachstum, der Pflanzengesundheit, der Schwierigkeit und der Fähigkeit „Pflanzen“ des Erntenden ab.
 [*][b]Langlebigkeit[/b] fügt pro Stufe 10 % der aktuellen Lebensdauer hinzu; angebrochene Tage werden abgerundet, aber mindestens 1 Tag kommt hinzu.
 [*][b]Lichtanpassung[/b] senkt den Lichtbedarf pro Stufe. Bei genügend Licht wächst die Nutzpflanze nachts weiter; dauerhafte Dunkelheit kann sie noch töten. Nutzpflanzen, die am Licht sterben würden, werden ab Stufe 1 immun gegen Lichtschäden; sie und Nutzpflanzen, die ohnehin kein Licht brauchen (etwa der Nährpilz), schließen die Verbesserung auf Stufe 1 ab.
+[*][b]Leuchten[/b] lässt die Nutzpflanze weiß leuchten. Jede Stufe vergrößert den Leuchtradius um 0,6 Felder, von 2,9 bis zum Vanilla-Limit von 40 Feldern. Die Helligkeit folgt den Vanilla-Lichtregeln und erreicht am hellsten Punkt höchstens 50 %. Erfordert Lichtanpassung Stufe 1.
 [*][b]Anpassung an kargen Boden[/b] senkt den Mindestfruchtbarkeitsbedarf und mildert die Wachstumsbremse auf kargem Boden.
 [*][b]Umweltresistenz[/b] senkt auf jeder Stufe vor 5 das Risiko, Fäule zu bekommen und an giftigem Fallout zu sterben. Auf Stufe 5 ist die Nutzpflanze gegen beides vollständig immun, bestehende Fäule wird entfernt und sie kann auf verschmutztem Boden wachsen.
 [*][b]Schönheit[/b] verbessert die aktuelle Schönheit um 10 % pro Stufe, mindestens um 1 Punkt; Nutzpflanzen mit eigenem Schönheitswert im Freien verbessern auch diesen.
