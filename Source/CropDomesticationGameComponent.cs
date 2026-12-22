@@ -16,6 +16,7 @@ internal static class Bootstrap
     {
         var harmony = new Harmony("personal.cropdomestication");
         harmony.PatchAll(typeof(Bootstrap).Assembly);
+        DomesticationUi.PatchOptionalExpandedPlantInspect(harmony);
         BlightLetterPatch.Apply(harmony);
         OptionalCompatibility.Apply(harmony);
     }

@@ -409,9 +409,17 @@ internal static class DomesticationUi
         }
     }
 
-    [HarmonyPatch]
     private static class ExpandedPlantInspect
     {
+        internal static void Apply(Harmony harmony)
+        {
+            MethodInfo postfix = AccessTools.Method(typeof(ExpandedPlantInspect), nameof(Postfix));
+            foreach (MethodBase method in TargetMethods())
+            {
+                harmony.Patch(method, postfix: new HarmonyMethod(postfix));
+            }
+        }
+
         private static IEnumerable<MethodBase> TargetMethods()
         {
             string[] typeNames =
@@ -440,6 +448,11 @@ internal static class DomesticationUi
         {
             AppendPlayerProgress(__instance, CropDomesticationGameComponent.Current, ref __result);
         }
+    }
+
+    internal static void PatchOptionalExpandedPlantInspect(Harmony harmony)
+    {
+        ExpandedPlantInspect.Apply(harmony);
     }
 
     [HarmonyPatch(typeof(Plant), nameof(Plant.GetGizmos))]
