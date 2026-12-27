@@ -152,10 +152,15 @@ internal static class UpgradeEffects
 
     internal static float FertilityMultiplier(ThingDef crop, float fertility, int level)
     {
-        float original = PlantUtility.GrowthRateFactorFor_Fertility(crop, fertility);
-        return original < 1f && level > 0
-            ? 1f - (1f - original) * MathF.Pow(Tuning.fertilityLossFactorPerLevel, level)
-            : original;
+        return ReduceFertilityLoss(
+            PlantUtility.GrowthRateFactorFor_Fertility(crop, fertility), level);
+    }
+
+    internal static float ReduceFertilityLoss(float fertilityFactor, int level)
+    {
+        return fertilityFactor < 1f && level > 0
+            ? 1f - (1f - fertilityFactor) * MathF.Pow(Tuning.fertilityLossFactorPerLevel, level)
+            : fertilityFactor;
     }
 
     internal static float HazardRisk(int level)

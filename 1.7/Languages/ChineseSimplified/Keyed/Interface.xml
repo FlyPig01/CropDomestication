@@ -63,11 +63,11 @@
   <CD_DevPlusOne>+1 级</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>请先把发光降到 0 级。</CD_DevGlowNeedsNoGlow>
   <CD_SettingsCostMultiplier>升级所需点数倍率</CD_SettingsCostMultiplier>
-  <CD_SettingsCostMultiplierDesc>购买升级所需驯化点的倍率。100% 是原价。默认倍率应用于所有作物；勾选下方某种作物即可单独设置，范围 10%–100%。改动只影响之后的购买，并会自动保存。</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsCostMultiplierDesc>购买升级所需驯化点的倍率。100% 是原价。默认倍率应用于所有作物；可在下方为个别作物单独设置（10%–100%）。改动只影响之后的购买，并会自动保存。</CD_SettingsCostMultiplierDesc>
   <CD_SettingsFirstLevelCost>1 级：{0} 点</CD_SettingsFirstLevelCost>
   <CD_SettingsResetDefaults>全部恢复为 100%</CD_SettingsResetDefaults>
   <CD_SettingsDefaultMultiplier>所有作物默认倍率</CD_SettingsDefaultMultiplier>
-  <CD_SettingsCropMultipliers>按作物单独设置（勾选作物后拖动它的滑条）</CD_SettingsCropMultipliers>
+  <CD_SettingsCropMultipliers>按作物单独设置（拖动滑条即单独设置；取消勾选跟随默认）</CD_SettingsCropMultipliers>
   <CD_SettingsSearchCrops>搜索作物</CD_SettingsSearchCrops>
   <CD_SettingsNoMatchingCrops>没有匹配的作物。</CD_SettingsNoMatchingCrops>
 </LanguageData>

@@ -28,7 +28,10 @@ internal static class CultivarSowJobPatch
         }
 
         ThingDef wanted = WorkGiver_Grower.CalculateWantedPlantDef(c, pawn.Map);
-        if (wanted != null && CultivarAliases.Resolve(wanted) == CultivarAliases.Resolve(plant.def))
+        if (wanted != null
+            && !plant.Blighted
+            && !plant.Dying
+            && CultivarAliases.Resolve(wanted) == CultivarAliases.Resolve(plant.def))
         {
             __result = null;
             return false;

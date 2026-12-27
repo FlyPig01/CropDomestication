@@ -63,11 +63,11 @@
   <CD_DevPlusOne>+1 Stufe</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>Senke zuerst Leuchten auf Stufe 0.</CD_DevGlowNeedsNoGlow>
   <CD_SettingsCostMultiplier>Punktkosten-Multiplikator für Verbesserungen</CD_SettingsCostMultiplier>
-  <CD_SettingsCostMultiplierDesc>Multiplikator für die Domestizierungspunkte, die eine Verbesserung kostet. 100 % ist der normale Preis. Der Standard gilt für alle Pflanzen; ein Häkchen bei einer Pflanze unten gibt ihr einen eigenen Wert von 10 % bis 100 %. Änderungen gelten nur für künftige Käufe und werden automatisch gespeichert.</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsCostMultiplierDesc>Multiplikator für die Domestizierungspunkte, die eine Verbesserung kostet. 100 % ist der normale Preis. Der Standard gilt für alle Pflanzen; unten lässt sich für einzelne Pflanzen ein eigener Wert von 10 % bis 100 % festlegen. Änderungen gelten nur für künftige Käufe und werden automatisch gespeichert.</CD_SettingsCostMultiplierDesc>
   <CD_SettingsFirstLevelCost>Stufe 1: {0} Pkt.</CD_SettingsFirstLevelCost>
   <CD_SettingsResetDefaults>Alle auf 100 % zurücksetzen</CD_SettingsResetDefaults>
   <CD_SettingsDefaultMultiplier>Standard für alle Pflanzen</CD_SettingsDefaultMultiplier>
-  <CD_SettingsCropMultipliers>Ausnahmen pro Pflanze (Pflanze anhaken und ihren Regler ziehen)</CD_SettingsCropMultipliers>
+  <CD_SettingsCropMultipliers>Ausnahmen pro Pflanze (Regler ziehen für einen eigenen Wert; Häkchen entfernen für den Standard)</CD_SettingsCropMultipliers>
   <CD_SettingsSearchCrops>Pflanzen suchen</CD_SettingsSearchCrops>
   <CD_SettingsNoMatchingCrops>Keine passenden Pflanzen.</CD_SettingsNoMatchingCrops>
 </LanguageData>

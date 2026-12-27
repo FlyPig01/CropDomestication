@@ -33,6 +33,12 @@ internal static class BlightIncidentGuard
         return activeDepth == 0 && infections == 0;
     }
 
+    internal static void Abort()
+    {
+        activeDepth = 0;
+        infections = 0;
+    }
+
     internal static void RecordInfection()
     {
         if (activeDepth > 0 && infections < int.MaxValue)
@@ -62,6 +68,16 @@ internal static class BlightIncidentScopePatch
         {
             __result = false;
         }
+    }
+
+    private static Exception Finalizer(Exception __exception)
+    {
+        if (__exception != null)
+        {
+            BlightIncidentGuard.Abort();
+        }
+
+        return __exception;
     }
 }
 

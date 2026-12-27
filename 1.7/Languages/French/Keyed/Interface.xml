@@ -63,11 +63,11 @@
   <CD_DevPlusOne>+1 niveau</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>Baisse d'abord Lueur au niveau 0.</CD_DevGlowNeedsNoGlow>
   <CD_SettingsCostMultiplier>Multiplicateur du coût en points des améliorations</CD_SettingsCostMultiplier>
-  <CD_SettingsCostMultiplierDesc>Multiplicateur des points de domestication nécessaires pour acheter une amélioration. 100 % correspond au prix normal. La valeur par défaut s'applique à toutes les plantes ; cochez une plante ci-dessous pour lui donner sa propre valeur, de 10 % à 100 %. Les changements ne s'appliquent qu'aux achats futurs et sont enregistrés automatiquement.</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsCostMultiplierDesc>Multiplicateur des points de domestication nécessaires pour acheter une amélioration. 100 % correspond au prix normal. La valeur par défaut s'applique à toutes les plantes ; vous pouvez définir une valeur de 10 % à 100 % pour une plante ci-dessous. Les changements ne s'appliquent qu'aux achats futurs et sont enregistrés automatiquement.</CD_SettingsCostMultiplierDesc>
   <CD_SettingsFirstLevelCost>Niv. 1 : {0} pts</CD_SettingsFirstLevelCost>
   <CD_SettingsResetDefaults>Tout remettre à 100 %</CD_SettingsResetDefaults>
   <CD_SettingsDefaultMultiplier>Valeur par défaut pour toutes les plantes</CD_SettingsDefaultMultiplier>
-  <CD_SettingsCropMultipliers>Exceptions par plante (cochez une plante, puis réglez son curseur)</CD_SettingsCropMultipliers>
+  <CD_SettingsCropMultipliers>Exceptions par plante (réglez le curseur pour personnaliser ; décochez pour suivre la valeur par défaut)</CD_SettingsCropMultipliers>
   <CD_SettingsSearchCrops>Rechercher une plante</CD_SettingsSearchCrops>
   <CD_SettingsNoMatchingCrops>Aucune plante correspondante.</CD_SettingsNoMatchingCrops>
 </LanguageData>

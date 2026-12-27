@@ -115,6 +115,29 @@ public sealed class CropDomesticationGameComponent : GameComponent
         cropProgress.NotifiedCost = cost;
     }
 
+    internal void ReconcileUpgradeNotifications()
+    {
+        foreach (KeyValuePair<string, CropProgress> entry in progress)
+        {
+            ThingDef crop = DefDatabase<ThingDef>.GetNamedSilentFail(entry.Key);
+            if (crop == null)
+            {
+                continue;
+            }
+
+            int cost = GetNextCost(crop);
+            if (entry.Value.Points < cost)
+            {
+                CropUpgradeLetter.RemoveForCrop(crop);
+                entry.Value.NotifiedCost = 0;
+            }
+            else
+            {
+                NotifyAffordable(crop, entry.Value);
+            }
+        }
+    }
+
     public override void LoadedGame()
     {
         foreach (string key in new List<string>(progress.Keys))
@@ -405,6 +428,10 @@ public sealed class CropDomesticationGameComponent : GameComponent
 
         public void MigrateAfterLoad()
         {
+            // Refund Growth against the pre-merge level count. Legacy Cold/Heat
+            // and Blight/Temperature can collapse into one canonical level, and
+            // that cleanup must not reduce the refund for already-purchased Growth.
+            long totalLevelsBeforeMerge = TotalLevels;
             int temperature = TakeLevel(UpgradeKind.Cold);
             temperature = Math.Max(temperature, TakeLevel(UpgradeKind.Heat));
             if (levels.TryGetValue(UpgradeKind.Temperature, out int existingTemperature))
@@ -437,10 +464,10 @@ public sealed class CropDomesticationGameComponent : GameComponent
                 levels.Remove(UpgradeKind.Hazard);
             }
 
-            RemoveGrowthAndRefund();
+            RemoveGrowthAndRefund(totalLevelsBeforeMerge);
         }
 
-        private void RemoveGrowthAndRefund()
+        private void RemoveGrowthAndRefund(long purchasedLevels)
         {
             if (!levels.TryGetValue(UpgradeKind.Growth, out int growth) || growth <= 0)
             {
@@ -451,10 +478,9 @@ public sealed class CropDomesticationGameComponent : GameComponent
             // Total upgrade cost depends only on the number of levels bought.
             // Refund the last `growth` slots of the ladder, which restores the
             // same balance as if Growth had never been bought.
-            long totalLevels = TotalLevels;
             DomesticationTuningDef tuning = UpgradeEffects.Tuning;
             long refund = 0;
-            for (long level = totalLevels - growth; level < totalLevels; level++)
+            for (long level = purchasedLevels - growth; level < purchasedLevels; level++)
             {
                 long cost = tuning.initialUpgradeCost + tuning.costIncrease * level;
                 refund += Math.Clamp(cost, 1L, Math.Max(1, tuning.maximumUpgradeCost));

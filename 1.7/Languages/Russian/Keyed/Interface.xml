@@ -63,11 +63,11 @@
   <CD_DevPlusOne>+1 уровень</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>Сначала снизьте «Свечение» до 0-го уровня.</CD_DevGlowNeedsNoGlow>
   <CD_SettingsCostMultiplier>Множитель стоимости улучшений в очках</CD_SettingsCostMultiplier>
-  <CD_SettingsCostMultiplierDesc>Множитель очков одомашнивания, необходимых для покупки улучшения. 100% — обычная цена. Значение по умолчанию действует для всех культур; отметьте культуру ниже, чтобы задать ей собственное значение от 10% до 100%. Изменения применяются только к будущим покупкам и сохраняются автоматически.</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsCostMultiplierDesc>Множитель очков одомашнивания, необходимых для покупки улучшения. 100% — обычная цена. Значение по умолчанию действует для всех культур; ниже можно задать отдельной культуре собственное значение от 10% до 100%. Изменения применяются только к будущим покупкам и сохраняются автоматически.</CD_SettingsCostMultiplierDesc>
   <CD_SettingsFirstLevelCost>Ур. 1: {0} очк.</CD_SettingsFirstLevelCost>
   <CD_SettingsResetDefaults>Сбросить всё до 100%</CD_SettingsResetDefaults>
   <CD_SettingsDefaultMultiplier>Значение по умолчанию для всех культур</CD_SettingsDefaultMultiplier>
-  <CD_SettingsCropMultipliers>Отдельные значения для культур (отметьте культуру и переместите её ползунок)</CD_SettingsCropMultipliers>
+  <CD_SettingsCropMultipliers>Отдельные значения для культур (переместите ползунок, чтобы задать своё значение; снимите флажок, чтобы вернуть значение по умолчанию)</CD_SettingsCropMultipliers>
   <CD_SettingsSearchCrops>Поиск культур</CD_SettingsSearchCrops>
   <CD_SettingsNoMatchingCrops>Подходящих культур нет.</CD_SettingsNoMatchingCrops>
 </LanguageData>

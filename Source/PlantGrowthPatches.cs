@@ -1,6 +1,7 @@
 // SPDX-FileCopyrightText: 2026 chenyifei
 // SPDX-License-Identifier: MIT
 
+using System;
 using System.Collections.Generic;
 using System.Reflection.Emit;
 using HarmonyLib;
@@ -60,8 +61,7 @@ internal static class PlantGrowthPatches
             int level = CropDomesticationGameComponent.Current?.GetLevel(__instance.def, UpgradeKind.PoorSoil) ?? 0;
             if (level > 0)
             {
-                __result = UpgradeEffects.FertilityMultiplier(__instance.def,
-                    __instance.Map.fertilityGrid.FertilityAt(__instance.Position), level);
+                __result = UpgradeEffects.ReduceFertilityLoss(__result, level);
             }
         }
     }
@@ -112,6 +112,16 @@ internal static class PlantGrowthPatches
             {
                 plantDef.plant.cavePlant = true;
             }
+        }
+
+        private static Exception Finalizer(ThingDef plantDef, bool __state, Exception __exception)
+        {
+            if (__state && plantDef?.plant != null)
+            {
+                plantDef.plant.cavePlant = true;
+            }
+
+            return __exception;
         }
     }
 

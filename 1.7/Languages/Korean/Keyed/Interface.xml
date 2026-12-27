@@ -63,11 +63,11 @@
   <CD_DevPlusOne>+1단계</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>먼저 발광을 0단계로 낮추세요.</CD_DevGlowNeedsNoGlow>
   <CD_SettingsCostMultiplier>강화 필요 포인트 배율</CD_SettingsCostMultiplier>
-  <CD_SettingsCostMultiplierDesc>강화를 구매하는 데 필요한 재배화 포인트의 배율입니다. 100%가 원래 가격입니다. 기본값은 모든 작물에 적용되며, 아래에서 작물을 선택하면 10%–100% 범위에서 따로 설정할 수 있습니다. 변경은 이후 구매에만 반영되고 자동으로 저장됩니다.</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsCostMultiplierDesc>강화를 구매하는 데 필요한 재배화 포인트의 배율입니다. 100%가 원래 가격입니다. 기본값은 모든 작물에 적용되며, 아래에서 작물별로 10%–100% 범위에서 따로 설정할 수 있습니다. 변경은 이후 구매에만 반영되고 자동으로 저장됩니다.</CD_SettingsCostMultiplierDesc>
   <CD_SettingsFirstLevelCost>1단계: {0}포인트</CD_SettingsFirstLevelCost>
   <CD_SettingsResetDefaults>모두 100%로 되돌리기</CD_SettingsResetDefaults>
   <CD_SettingsDefaultMultiplier>모든 작물 기본 배율</CD_SettingsDefaultMultiplier>
-  <CD_SettingsCropMultipliers>작물별 개별 설정 (작물을 선택한 뒤 슬라이더를 조절하세요)</CD_SettingsCropMultipliers>
+  <CD_SettingsCropMultipliers>작물별 개별 설정 (슬라이더를 움직이면 개별 설정이 되고, 체크를 해제하면 기본값을 따릅니다)</CD_SettingsCropMultipliers>
   <CD_SettingsSearchCrops>작물 검색</CD_SettingsSearchCrops>
   <CD_SettingsNoMatchingCrops>일치하는 작물이 없습니다.</CD_SettingsNoMatchingCrops>
 </LanguageData>

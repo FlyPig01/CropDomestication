@@ -31,6 +31,21 @@ public sealed class CropUpgradeLetter : ChoiceLetter
         stack.ReceiveLetter(letter);
     }
 
+    internal static void RemoveForCrop(ThingDef crop)
+    {
+        LetterStack stack = Find.LetterStack;
+        if (stack == null || crop == null)
+        {
+            return;
+        }
+
+        foreach (CropUpgradeLetter letter in stack.LettersListForReading
+                     .OfType<CropUpgradeLetter>().Where(letter => letter.crop == crop).ToList())
+        {
+            stack.RemoveLetter(letter);
+        }
+    }
+
     public override IEnumerable<DiaOption> Choices
     {
         get

@@ -63,11 +63,11 @@
   <CD_DevPlusOne>+1 レベル</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>先に発光をレベル0にしてください。</CD_DevGlowNeedsNoGlow>
   <CD_SettingsCostMultiplier>強化に必要なポイント倍率</CD_SettingsCostMultiplier>
-  <CD_SettingsCostMultiplierDesc>強化の購入に必要な栽培化ポイントの倍率です。100% が通常価格です。既定値はすべての作物に適用され、下で作物にチェックを入れると 10%～100% の範囲で個別に設定できます。変更は以後の購入にのみ反映され、自動で保存されます。</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsCostMultiplierDesc>強化の購入に必要な栽培化ポイントの倍率です。100% が通常価格です。既定値はすべての作物に適用され、下で作物ごとに 10%～100% の範囲で個別に設定できます。変更は以後の購入にのみ反映され、自動で保存されます。</CD_SettingsCostMultiplierDesc>
   <CD_SettingsFirstLevelCost>Lv.1：{0} ポイント</CD_SettingsFirstLevelCost>
   <CD_SettingsResetDefaults>すべて 100% に戻す</CD_SettingsResetDefaults>
   <CD_SettingsDefaultMultiplier>すべての作物の既定倍率</CD_SettingsDefaultMultiplier>
-  <CD_SettingsCropMultipliers>作物ごとの個別設定（作物にチェックを入れ、スライダーを動かします）</CD_SettingsCropMultipliers>
+  <CD_SettingsCropMultipliers>作物ごとの個別設定（スライダーを動かすと個別設定になり、チェックを外すと既定値に従います）</CD_SettingsCropMultipliers>
   <CD_SettingsSearchCrops>作物を検索</CD_SettingsSearchCrops>
   <CD_SettingsNoMatchingCrops>該当する作物はありません。</CD_SettingsNoMatchingCrops>
 </LanguageData>

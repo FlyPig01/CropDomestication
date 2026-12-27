@@ -26,6 +26,12 @@ public sealed class CropDomesticationMod : Mod
         Settings = GetSettings<CropDomesticationSettings>();
     }
 
+    public override void WriteSettings()
+    {
+        base.WriteSettings();
+        CropDomesticationGameComponent.Current?.ReconcileUpgradeNotifications();
+    }
+
     public override string SettingsCategory() => Content.Name;
 
     private List<ThingDef> Crops

@@ -63,11 +63,11 @@
   <CD_DevPlusOne>+1 seviye</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>Önce Parıltı seviyesini 0'a düşürün.</CD_DevGlowNeedsNoGlow>
   <CD_SettingsCostMultiplier>Yükseltme puan maliyeti çarpanı</CD_SettingsCostMultiplier>
-  <CD_SettingsCostMultiplierDesc>Bir yükseltmeyi satın almak için gereken evcilleştirme puanlarının çarpanı. %100 normal fiyattır. Varsayılan tüm bitkilere uygulanır; aşağıda bir bitkiyi işaretleyerek ona %10 ila %100 arasında kendi değerini verebilirsiniz. Değişiklikler yalnızca sonraki alımlara uygulanır ve otomatik kaydedilir.</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsCostMultiplierDesc>Bir yükseltmeyi satın almak için gereken evcilleştirme puanlarının çarpanı. %100 normal fiyattır. Varsayılan tüm bitkilere uygulanır; aşağıda bir bitkiye %10 ila %100 arasında kendi değerini verebilirsiniz. Değişiklikler yalnızca sonraki alımlara uygulanır ve otomatik kaydedilir.</CD_SettingsCostMultiplierDesc>
   <CD_SettingsFirstLevelCost>Sv. 1: {0} puan</CD_SettingsFirstLevelCost>
   <CD_SettingsResetDefaults>Tümünü %100'e sıfırla</CD_SettingsResetDefaults>
   <CD_SettingsDefaultMultiplier>Tüm bitkiler için varsayılan</CD_SettingsDefaultMultiplier>
-  <CD_SettingsCropMultipliers>Bitki bazında istisnalar (bitkiyi işaretleyip sürgüsünü ayarlayın)</CD_SettingsCropMultipliers>
+  <CD_SettingsCropMultipliers>Bitki bazında istisnalar (özel değer için sürgüyü çekin; varsayılana dönmek için işareti kaldırın)</CD_SettingsCropMultipliers>
   <CD_SettingsSearchCrops>Bitki ara</CD_SettingsSearchCrops>
   <CD_SettingsNoMatchingCrops>Eşleşen bitki yok.</CD_SettingsNoMatchingCrops>
 </LanguageData>

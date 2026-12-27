@@ -63,11 +63,11 @@
   <CD_DevPlusOne>+1 poziom</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>Najpierw obniż Poświatę do poziomu 0.</CD_DevGlowNeedsNoGlow>
   <CD_SettingsCostMultiplier>Mnożnik kosztu punktowego ulepszeń</CD_SettingsCostMultiplier>
-  <CD_SettingsCostMultiplierDesc>Mnożnik punktów udomowienia potrzebnych na ulepszenie. 100% to normalna cena. Wartość domyślna dotyczy wszystkich roślin; zaznacz roślinę poniżej, aby nadać jej własną wartość od 10% do 100%. Zmiany dotyczą tylko przyszłych zakupów i są zapisywane automatycznie.</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsCostMultiplierDesc>Mnożnik punktów udomowienia potrzebnych na ulepszenie. 100% to normalna cena. Wartość domyślna dotyczy wszystkich roślin; poniżej możesz nadać pojedynczej roślinie własną wartość od 10% do 100%. Zmiany dotyczą tylko przyszłych zakupów i są zapisywane automatycznie.</CD_SettingsCostMultiplierDesc>
   <CD_SettingsFirstLevelCost>Poz. 1: {0} pkt</CD_SettingsFirstLevelCost>
   <CD_SettingsResetDefaults>Przywróć wszystko do 100%</CD_SettingsResetDefaults>
   <CD_SettingsDefaultMultiplier>Wartość domyślna dla wszystkich roślin</CD_SettingsDefaultMultiplier>
-  <CD_SettingsCropMultipliers>Wyjątki dla roślin (zaznacz roślinę i przesuń jej suwak)</CD_SettingsCropMultipliers>
+  <CD_SettingsCropMultipliers>Wyjątki dla roślin (przesuń suwak, aby ustawić własną wartość; odznacz, aby użyć wartości domyślnej)</CD_SettingsCropMultipliers>
   <CD_SettingsSearchCrops>Szukaj roślin</CD_SettingsSearchCrops>
   <CD_SettingsNoMatchingCrops>Brak pasujących roślin.</CD_SettingsNoMatchingCrops>
 </LanguageData>
