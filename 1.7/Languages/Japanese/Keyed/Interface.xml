@@ -6,7 +6,7 @@
   <CD_ViewUpgrades>品種を見る</CD_ViewUpgrades>
   <CD_ViewUpgradesDescription>この作物の栽培化の進み具合を確認し、ポイントを使って強くします。</CD_ViewUpgradesDescription>
   <CD_WindowTitle>{0}の品種</CD_WindowTitle>
-  <CD_Progress>栽培化の進捗: {0} / {1} ({2})</CD_Progress>
+  <CD_Progress>栽培化ポイント：{0}</CD_Progress>
   <CD_ScopeNote>このMODは品種の定義を直接書き換えるので、ゲーム本来の情報表示と一致したまま、同じ種の野生の作物も強化されます。栽培化ポイントは自分で種をまき収穫した作物からしか得られません。</CD_ScopeNote>
   <CD_CurrentLevel>{0} Lv.{1}</CD_CurrentLevel>
   <CD_Upgrade>強化</CD_Upgrade>
@@ -62,4 +62,8 @@
   <CD_DevMinusOne>-1 レベル</CD_DevMinusOne>
   <CD_DevPlusOne>+1 レベル</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>先に発光をレベル0にしてください。</CD_DevGlowNeedsNoGlow>
+  <CD_SettingsCostMultiplier>強化に必要なポイント倍率</CD_SettingsCostMultiplier>
+  <CD_SettingsCostMultiplierDesc>各強化の購入に必要な栽培化ポイントの倍率です。100% が通常価格で、変更した系統だけに適用されます。変更は以後の購入に反映され、自動で保存されます。</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsFirstLevelCost>Lv.1：{0} ポイント</CD_SettingsFirstLevelCost>
+  <CD_SettingsResetDefaults>すべて 100% に戻す</CD_SettingsResetDefaults>
 </LanguageData>

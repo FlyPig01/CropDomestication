@@ -6,7 +6,7 @@
   <CD_ViewUpgrades>품종 보기</CD_ViewUpgrades>
   <CD_ViewUpgradesDescription>이 작물의 재배화 진행 상황을 보고, 포인트를 써서 더 강하게 만듭니다.</CD_ViewUpgradesDescription>
   <CD_WindowTitle>{0} 품종</CD_WindowTitle>
-  <CD_Progress>재배화 진행: {0} / {1} ({2})</CD_Progress>
+  <CD_Progress>재배화 포인트: {0}</CD_Progress>
   <CD_ScopeNote>이 모드는 품종 정의를 직접 수정하므로 게임의 정보 표시와 값이 일치하고, 같은 종의 야생 식물도 강화됩니다. 재배화 포인트는 직접 심고 수확한 작물에서만 얻습니다.</CD_ScopeNote>
   <CD_CurrentLevel>{0} {1}단계</CD_CurrentLevel>
   <CD_Upgrade>강화</CD_Upgrade>
@@ -62,4 +62,8 @@
   <CD_DevMinusOne>-1단계</CD_DevMinusOne>
   <CD_DevPlusOne>+1단계</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>먼저 발광을 0단계로 낮추세요.</CD_DevGlowNeedsNoGlow>
+  <CD_SettingsCostMultiplier>강화 필요 포인트 배율</CD_SettingsCostMultiplier>
+  <CD_SettingsCostMultiplierDesc>각 강화를 구매하는 데 필요한 재배화 포인트의 배율입니다. 100%가 원래 가격이며, 바꾼 방향에만 적용됩니다. 변경은 이후 구매부터 반영되고 자동으로 저장됩니다.</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsFirstLevelCost>1단계: {0}포인트</CD_SettingsFirstLevelCost>
+  <CD_SettingsResetDefaults>모두 100%로 되돌리기</CD_SettingsResetDefaults>
 </LanguageData>

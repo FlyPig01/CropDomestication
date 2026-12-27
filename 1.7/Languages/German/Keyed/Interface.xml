@@ -6,7 +6,7 @@
   <CD_ViewUpgrades>Sorte ansehen</CD_ViewUpgrades>
   <CD_ViewUpgradesDescription>Sieh dir den Domestizierungsfortschritt dieser Nutzpflanze an und gib Punkte aus, um sie stärker zu machen.</CD_ViewUpgradesDescription>
   <CD_WindowTitle>Sorte: {0}</CD_WindowTitle>
-  <CD_Progress>Domestizierungsfortschritt: {0} / {1} ({2})</CD_Progress>
+  <CD_Progress>Domestizierungspunkte: {0}</CD_Progress>
   <CD_ScopeNote>Die Mod ändert den ganzen Kultivar direkt, damit die eigenen Informationsanzeigen des Spiels synchron bleiben und wilde Pflanzen derselben Art die Verbesserungen ebenfalls erhalten. Domestizierungspunkte gibt es nur für Pflanzen, die du selbst säst und erntest.</CD_ScopeNote>
   <CD_CurrentLevel>{0}: Stufe {1}</CD_CurrentLevel>
   <CD_Upgrade>Verbessern</CD_Upgrade>
@@ -62,4 +62,8 @@
   <CD_DevMinusOne>-1 Stufe</CD_DevMinusOne>
   <CD_DevPlusOne>+1 Stufe</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>Senke zuerst Leuchten auf Stufe 0.</CD_DevGlowNeedsNoGlow>
+  <CD_SettingsCostMultiplier>Punktkosten-Multiplikatoren für Verbesserungen</CD_SettingsCostMultiplier>
+  <CD_SettingsCostMultiplierDesc>Multiplikator für die Domestizierungspunkte, die eine Verbesserung kostet. 100 % ist der normale Preis; nur geänderte Richtungen sind betroffen. Änderungen gelten für künftige Käufe und werden automatisch gespeichert.</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsFirstLevelCost>Stufe 1: {0} Pkt.</CD_SettingsFirstLevelCost>
+  <CD_SettingsResetDefaults>Alle auf 100 % zurücksetzen</CD_SettingsResetDefaults>
 </LanguageData>

@@ -6,7 +6,7 @@
   <CD_ViewUpgrades>Ver la variedad</CD_ViewUpgrades>
   <CD_ViewUpgradesDescription>Consulta el progreso de domesticación de este cultivo y gasta puntos para hacerlo más fuerte.</CD_ViewUpgradesDescription>
   <CD_WindowTitle>Variedad de {0}</CD_WindowTitle>
-  <CD_Progress>Progreso de domesticación: {0} / {1} ({2})</CD_Progress>
+  <CD_Progress>Puntos de domesticación: {0}</CD_Progress>
   <CD_ScopeNote>El mod modifica directamente el cultivar completo, para que las pantallas de información del juego sigan coincidiendo y las plantas silvestres de la misma especie también reciban las mejoras. Solo los cultivos que siembras y cosechas tú mismo otorgan puntos de domesticación.</CD_ScopeNote>
   <CD_CurrentLevel>{0}: nivel {1}</CD_CurrentLevel>
   <CD_Upgrade>Mejorar</CD_Upgrade>
@@ -62,4 +62,8 @@
   <CD_DevMinusOne>-1 nivel</CD_DevMinusOne>
   <CD_DevPlusOne>+1 nivel</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>Baja primero Resplandor a nivel 0.</CD_DevGlowNeedsNoGlow>
+  <CD_SettingsCostMultiplier>Multiplicadores del coste en puntos de las mejoras</CD_SettingsCostMultiplier>
+  <CD_SettingsCostMultiplierDesc>Multiplicador de los puntos de domesticación necesarios para comprar una mejora. 100 % es el precio normal; solo cambian las direcciones que modifiques. Los cambios se aplican a compras futuras y se guardan automáticamente.</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsFirstLevelCost>Nivel 1: {0} pts</CD_SettingsFirstLevelCost>
+  <CD_SettingsResetDefaults>Restablecer todo al 100 %</CD_SettingsResetDefaults>
 </LanguageData>

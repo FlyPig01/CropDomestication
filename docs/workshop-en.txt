@@ -3,6 +3,7 @@
 [*]Each successful harvest of a crop you sowed earns that crop 1 domestication point.
 [*]Each crop has its own cultivar: the first upgrade costs 50 points, then 100, 150, 200, and so on, up to 1,000 points per level. Hazard resistance is complete at level 5. Other upgrades can usually keep climbing; crops that already need no light finish Light adaptation at level 1.
 [*]When you have enough points, you get an in-game letter. You can upgrade right away or put it off. You can also select a plant you sowed, a growing zone, or a hydroponics basin and click View cultivar. The window compares the initial, current, and next-level effects side by side.
+[*]The point-cost multiplier defaults to 100%. You can adjust it per upgrade direction in the mod settings.
 [/list]
 
 [h2]Eight ways to domesticate a crop[/h2]

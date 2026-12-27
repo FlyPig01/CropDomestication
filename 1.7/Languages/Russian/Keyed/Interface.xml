@@ -6,7 +6,7 @@
   <CD_ViewUpgrades>Открыть сорт</CD_ViewUpgrades>
   <CD_ViewUpgradesDescription>Посмотреть прогресс одомашнивания этой культуры и потратить очки, чтобы сделать её сильнее.</CD_ViewUpgradesDescription>
   <CD_WindowTitle>Сорт: {0}</CD_WindowTitle>
-  <CD_Progress>Прогресс одомашнивания: {0} / {1} ({2})</CD_Progress>
+  <CD_Progress>Очки одомашнивания: {0}</CD_Progress>
   <CD_ScopeNote>Мод напрямую меняет сорт целиком, чтобы значения совпадали с информационными панелями игры, а дикие растения того же вида тоже получали улучшения. Очки одомашнивания приносят только посеянные и собранные вами культуры.</CD_ScopeNote>
   <CD_CurrentLevel>{0}: уровень {1}</CD_CurrentLevel>
   <CD_Upgrade>Улучшить</CD_Upgrade>
@@ -62,4 +62,8 @@
   <CD_DevMinusOne>-1 уровень</CD_DevMinusOne>
   <CD_DevPlusOne>+1 уровень</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>Сначала снизьте «Свечение» до 0-го уровня.</CD_DevGlowNeedsNoGlow>
+  <CD_SettingsCostMultiplier>Множители стоимости улучшений в очках</CD_SettingsCostMultiplier>
+  <CD_SettingsCostMultiplierDesc>Множитель очков одомашнивания, необходимых для покупки улучшения. 100% — обычная цена; меняются только выбранные направления. Изменения применяются к будущим покупкам и сохраняются автоматически.</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsFirstLevelCost>Ур. 1: {0} очк.</CD_SettingsFirstLevelCost>
+  <CD_SettingsResetDefaults>Сбросить всё до 100%</CD_SettingsResetDefaults>
 </LanguageData>

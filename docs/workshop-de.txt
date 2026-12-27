@@ -3,6 +3,7 @@
 [*]Jede erfolgreiche Ernte einer selbst gesäten Nutzpflanze bringt dieser 1 Domestizierungspunkt ein.
 [*]Jede Nutzpflanze hat ihre eigene Sorte: Die erste Verbesserung kostet 50 Punkte, dann 100, 150, 200 und so weiter, bis zu 1.000 Punkte pro Stufe. Umweltresistenz ist auf Stufe 5 abgeschlossen. Andere Verbesserungen lassen sich meist weiter steigern; Nutzpflanzen, die ohnehin kein Licht brauchen, schließen die Lichtanpassung auf Stufe 1 ab.
 [*]Wenn du genug Punkte hast, bekommst du einen Brief im Spiel. Du kannst sofort verbessern oder es später tun. Außerdem kannst du eine von dir gesäte Pflanze, eine Anbauzone oder ein Hydrokulturbecken auswählen und auf „Sorte ansehen“ klicken. Das Fenster stellt die Wirkung der Ausgangs-, der aktuellen und der nächsten Stufe gegenüber.
+[*]Der Punktkostenmultiplikator beträgt standardmäßig 100 %. In den Mod-Einstellungen lässt er sich pro Verbesserungsrichtung ändern.
 [/list]
 
 [h2]Acht Wege, eine Nutzpflanze zu verbessern[/h2]

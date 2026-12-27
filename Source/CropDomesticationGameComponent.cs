@@ -73,12 +73,10 @@ public sealed class CropDomesticationGameComponent : GameComponent
     internal long GetPoints(ThingDef crop) => FindProgress(crop)?.Points ?? 0;
     internal int GetLevel(ThingDef crop, UpgradeKind kind) => FindProgress(crop)?.GetLevel(kind) ?? 0;
 
-    internal int GetNextCost(ThingDef crop)
+    internal int GetNextCost(ThingDef crop, UpgradeKind kind)
     {
-        DomesticationTuningDef tuning = UpgradeEffects.Tuning;
         long totalLevels = FindProgress(crop)?.TotalLevels ?? 0;
-        long cost = tuning.initialUpgradeCost + tuning.costIncrease * totalLevels;
-        return (int)Math.Clamp(cost, 1L, Math.Max(1, tuning.maximumUpgradeCost));
+        return UpgradeEffects.UpgradeCost(totalLevels, kind);
     }
 
     internal void OnSuccessfulHarvest(Plant plant)
@@ -107,14 +105,36 @@ public sealed class CropDomesticationGameComponent : GameComponent
             return;
         }
 
-        int cost = GetNextCost(crop);
-        if (cropProgress.Points < cost || cropProgress.NotifiedCost == cost)
+        int cost = GetCheapestNextCost(crop);
+        if (cost == int.MaxValue || cropProgress.Points < cost || cropProgress.NotifiedCost == cost)
         {
             return;
         }
 
         CropUpgradeLetter.Send(crop);
         cropProgress.NotifiedCost = cost;
+    }
+
+    private int GetCheapestNextCost(ThingDef crop)
+    {
+        long totalLevels = FindProgress(crop)?.TotalLevels ?? 0;
+        int cheapest = int.MaxValue;
+        foreach (UpgradeKind kind in DomesticationUi.Kinds)
+        {
+            if (!UpgradeEffects.IsAvailable(crop, kind)
+                || GetLevel(crop, kind) >= UpgradeEffects.MaxLevel(crop, kind))
+            {
+                continue;
+            }
+
+            int cost = UpgradeEffects.UpgradeCost(totalLevels, kind);
+            if (cost < cheapest)
+            {
+                cheapest = cost;
+            }
+        }
+
+        return cheapest;
     }
 
     public override void LoadedGame()
@@ -149,7 +169,7 @@ public sealed class CropDomesticationGameComponent : GameComponent
             return false;
         }
 
-        int cost = GetNextCost(crop);
+        int cost = GetNextCost(crop, kind);
         if (cropProgress.Points < cost || !cropProgress.IncreaseLevel(kind))
         {
             return false;

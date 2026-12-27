@@ -6,7 +6,7 @@
   <CD_ViewUpgrades>查看品系</CD_ViewUpgrades>
   <CD_ViewUpgradesDescription>查看这种作物的驯化进度，并用驯化点让它变得更强。</CD_ViewUpgradesDescription>
   <CD_WindowTitle>{0}品系</CD_WindowTitle>
-  <CD_Progress>驯化进度 {0} / {1}（{2}）</CD_Progress>
+  <CD_Progress>驯化点：{0}</CD_Progress>
   <CD_ScopeNote>为了与游戏原有的信息显示保持兼容，模组直接修改整个作物品系。同种的野生作物也会一起变强；驯化点只来自你亲手播种并收获的作物。</CD_ScopeNote>
   <CD_CurrentLevel>{0} {1} 级</CD_CurrentLevel>
   <CD_Upgrade>升级</CD_Upgrade>
@@ -62,4 +62,8 @@
   <CD_DevMinusOne>-1 级</CD_DevMinusOne>
   <CD_DevPlusOne>+1 级</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>请先把发光降到 0 级。</CD_DevGlowNeedsNoGlow>
+  <CD_SettingsCostMultiplier>升级所需点数倍率</CD_SettingsCostMultiplier>
+  <CD_SettingsCostMultiplierDesc>每项升级购买所需驯化点的倍率。100% 是原价；只调低某个方向，就只影响这个方向。改动只影响之后的购买，并会自动保存。</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsFirstLevelCost>1 级：{0} 点</CD_SettingsFirstLevelCost>
+  <CD_SettingsResetDefaults>全部恢复为 100%</CD_SettingsResetDefaults>
 </LanguageData>

@@ -193,6 +193,16 @@ internal static class UpgradeEffects
             Tuning.glowRadiusInitial + Tuning.glowRadiusPerLevel * (level - 1));
     }
 
+    internal static int UpgradeCost(long totalLevels, UpgradeKind kind)
+    {
+        DomesticationTuningDef tuning = Tuning;
+        long baseCost = tuning.initialUpgradeCost + tuning.costIncrease * totalLevels;
+        baseCost = Math.Clamp(baseCost, 1L, Math.Max(1L, tuning.maximumUpgradeCost));
+        float multiplier = CropDomesticationMod.Settings?.GetCostMultiplier(kind) ?? 1f;
+        double scaled = Math.Ceiling(baseCost * (double)multiplier);
+        return scaled >= int.MaxValue ? int.MaxValue : (int)Math.Max(1d, scaled);
+    }
+
     private static double CompoundCeilIncrease(double current, double rate, int levels, double maximum)
     {
         if (current >= maximum)

@@ -6,7 +6,7 @@
   <CD_ViewUpgrades>Çeşidi gör</CD_ViewUpgrades>
   <CD_ViewUpgradesDescription>Bu bitkinin evcilleştirme ilerlemesini gör ve puan harcayarak daha güçlü yap.</CD_ViewUpgradesDescription>
   <CD_WindowTitle>Çeşit: {0}</CD_WindowTitle>
-  <CD_Progress>Evcilleştirme ilerlemesi: {0} / {1} ({2})</CD_Progress>
+  <CD_Progress>Evcilleştirme puanı: {0}</CD_Progress>
   <CD_ScopeNote>Mod, bütün kültivarı doğrudan değiştirdiğinden değerler oyunun bilgi ekranlarıyla eşleşir ve aynı türün yabani bitkileri de geliştirmeleri alır. Evcilleştirme puanı yalnızca kendi ektiğin ve hasat ettiğin bitkilerden kazanılır.</CD_ScopeNote>
   <CD_CurrentLevel>{0}: seviye {1}</CD_CurrentLevel>
   <CD_Upgrade>Geliştir</CD_Upgrade>
@@ -62,4 +62,8 @@
   <CD_DevMinusOne>-1 seviye</CD_DevMinusOne>
   <CD_DevPlusOne>+1 seviye</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>Önce Parıltı seviyesini 0'a düşürün.</CD_DevGlowNeedsNoGlow>
+  <CD_SettingsCostMultiplier>Yükseltme puan maliyeti çarpanları</CD_SettingsCostMultiplier>
+  <CD_SettingsCostMultiplierDesc>Her yükseltmeyi satın almak için gereken evcilleştirme puanlarının çarpanı. %100 normal fiyattır; yalnızca değiştirdiğiniz yönler etkilenir. Değişiklikler sonraki alımlara uygulanır ve otomatik kaydedilir.</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsFirstLevelCost>Sv. 1: {0} puan</CD_SettingsFirstLevelCost>
+  <CD_SettingsResetDefaults>Tümünü %100'e sıfırla</CD_SettingsResetDefaults>
 </LanguageData>

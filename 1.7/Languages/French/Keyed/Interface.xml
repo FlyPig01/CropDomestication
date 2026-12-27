@@ -6,7 +6,7 @@
   <CD_ViewUpgrades>Voir le cultivar</CD_ViewUpgrades>
   <CD_ViewUpgradesDescription>Voir la progression de la domestication de cette culture et dépenser des points pour la renforcer.</CD_ViewUpgradesDescription>
   <CD_WindowTitle>Cultivar : {0}</CD_WindowTitle>
-  <CD_Progress>Progression de la domestication : {0} / {1} ({2})</CD_Progress>
+  <CD_Progress>Points de domestication : {0}</CD_Progress>
   <CD_ScopeNote>Le mod modifie directement le cultivar entier, afin de rester compatible avec les affichages d'information du jeu et que les plantes sauvages de la même espèce bénéficient aussi des améliorations. Seules les cultures que vous semez et récoltez vous-même rapportent des points de domestication.</CD_ScopeNote>
   <CD_CurrentLevel>{0} : niveau {1}</CD_CurrentLevel>
   <CD_Upgrade>Améliorer</CD_Upgrade>
@@ -62,4 +62,8 @@
   <CD_DevMinusOne>-1 niveau</CD_DevMinusOne>
   <CD_DevPlusOne>+1 niveau</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>Baisse d'abord Lueur au niveau 0.</CD_DevGlowNeedsNoGlow>
+  <CD_SettingsCostMultiplier>Multiplicateurs du coût en points des améliorations</CD_SettingsCostMultiplier>
+  <CD_SettingsCostMultiplierDesc>Multiplicateur des points de domestication nécessaires à l'achat d'une amélioration. 100 % correspond au prix normal ; seules les directions modifiées sont concernées. Les changements s'appliquent aux achats futurs et sont enregistrés automatiquement.</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsFirstLevelCost>Niv. 1 : {0} pts</CD_SettingsFirstLevelCost>
+  <CD_SettingsResetDefaults>Tout remettre à 100 %</CD_SettingsResetDefaults>
 </LanguageData>

@@ -6,7 +6,7 @@
   <CD_ViewUpgrades>Ver a variedade</CD_ViewUpgrades>
   <CD_ViewUpgradesDescription>Veja o progresso de domesticação desta cultura e gaste pontos para deixá-la mais forte.</CD_ViewUpgradesDescription>
   <CD_WindowTitle>Variedade de {0}</CD_WindowTitle>
-  <CD_Progress>Progresso de domesticação: {0} / {1} ({2})</CD_Progress>
+  <CD_Progress>Pontos de domesticação: {0}</CD_Progress>
   <CD_ScopeNote>O mod altera diretamente o cultivar inteiro, para que as telas de informação do jogo continuem batendo e as plantas silvestres da mesma espécie também recebam as melhorias. Só rendem pontos de domesticação as culturas que você mesmo semeia e colhe.</CD_ScopeNote>
   <CD_CurrentLevel>{0}: nível {1}</CD_CurrentLevel>
   <CD_Upgrade>Melhorar</CD_Upgrade>
@@ -62,4 +62,8 @@
   <CD_DevMinusOne>-1 nível</CD_DevMinusOne>
   <CD_DevPlusOne>+1 nível</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>Primeiro reduza Brilho para o nível 0.</CD_DevGlowNeedsNoGlow>
+  <CD_SettingsCostMultiplier>Multiplicadores de custo em pontos das melhorias</CD_SettingsCostMultiplier>
+  <CD_SettingsCostMultiplierDesc>Multiplicador dos pontos de domesticação necessários para comprar cada melhoria. 100% é o preço normal; só as direções alteradas são afetadas. As mudanças valem para compras futuras e são salvas automaticamente.</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsFirstLevelCost>Nv. 1: {0} pts</CD_SettingsFirstLevelCost>
+  <CD_SettingsResetDefaults>Redefinir tudo para 100%</CD_SettingsResetDefaults>
 </LanguageData>

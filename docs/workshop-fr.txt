@@ -3,6 +3,7 @@
 [*]Chaque récolte réussie d'une plante que vous avez semée rapporte 1 point de domestication à cette culture.
 [*]Chaque culture a son propre cultivar : la première amélioration coûte 50 points, puis 100, 150, 200, etc., jusqu'à 1 000 points par niveau. La Résistance environnementale s'achève au niveau 5. Les autres améliorations peuvent généralement continuer ; les cultures qui n'ont pas besoin de lumière arrêtent l'Adaptation à la lumière au niveau 1.
 [*]Quand vous avez assez de points, vous recevez une lettre dans le jeu. Vous pouvez améliorer tout de suite ou remettre à plus tard. Vous pouvez aussi sélectionner une plante que vous avez semée, une zone de culture ou un bac hydroponique et cliquer sur Voir le cultivar. La fenêtre compare côte à côte les effets initiaux, actuels et du niveau suivant.
+[*]Le multiplicateur de coût en points est de 100 % par défaut. Il peut être réglé par direction d'amélioration dans les paramètres du mod.
 [/list]
 
 [h2]Huit façons de domestiquer une culture[/h2]

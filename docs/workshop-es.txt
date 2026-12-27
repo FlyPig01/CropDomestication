@@ -3,6 +3,7 @@
 [*]Cada cosecha exitosa de una planta que sembraste da a ese cultivo 1 punto de domesticación.
 [*]Cada cultivo tiene su propia variedad: la primera mejora cuesta 50 puntos y las siguientes 100, 150, 200, etc., hasta 1,000 puntos por nivel. La Resistencia ambiental se completa en el nivel 5. Las demás mejoras suelen poder seguir subiendo; los cultivos que ya no necesitan luz terminan Adaptación a la luz en el nivel 1.
 [*]Cuando tengas suficientes puntos, recibirás una carta en el juego. Puedes mejorar en ese momento o dejarlo para después. También puedes seleccionar una planta que sembraste, una zona de cultivo o un lecho de hidroponía y hacer clic en Ver la variedad. La ventana compara los efectos iniciales, actuales y del siguiente nivel.
+[*]El multiplicador de coste en puntos es del 100 % por defecto. Se puede ajustar por dirección de mejora en los ajustes del mod.
 [/list]
 
 [h2]Ocho formas de domesticar un cultivo[/h2]

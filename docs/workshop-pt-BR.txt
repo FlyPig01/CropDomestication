@@ -3,6 +3,7 @@
 [*]Cada colheita bem-sucedida de uma planta que você semeou rende 1 ponto de domesticação para aquela cultura.
 [*]Cada cultura tem sua própria variedade: a primeira melhoria custa 50 pontos, depois 100, 150, 200 e assim por diante, até 1.000 pontos por nível. A Resistência ambiental é concluída no nível 5. As outras melhorias geralmente podem continuar subindo; culturas que já não precisam de luz terminam a Adaptação à luz no nível 1.
 [*]Quando você tiver pontos suficientes, recebe uma carta no jogo. Você pode melhorar na hora ou deixar para depois. Também pode selecionar uma planta que semeou, uma zona de cultivo ou um canteiro hidropônico e clicar em Ver a variedade. A janela compara os efeitos iniciais, atuais e do próximo nível.
+[*]O multiplicador de custo em pontos é 100% por padrão. Ele pode ser ajustado por direção de melhoria nas configurações do mod.
 [/list]
 
 [h2]Oito formas de domesticar uma cultura[/h2]

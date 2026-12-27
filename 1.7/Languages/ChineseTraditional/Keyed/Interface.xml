@@ -6,7 +6,7 @@
   <CD_ViewUpgrades>查看品系</CD_ViewUpgrades>
   <CD_ViewUpgradesDescription>查看這種作物的馴化進度，並用馴化點讓它變得更強。</CD_ViewUpgradesDescription>
   <CD_WindowTitle>{0}品系</CD_WindowTitle>
-  <CD_Progress>馴化進度 {0} / {1}（{2}）</CD_Progress>
+  <CD_Progress>馴化點：{0}</CD_Progress>
   <CD_ScopeNote>為了與遊戲原有的資訊顯示保持相容，模組直接修改整個作物品系。同種的野生作物也會一起變強；馴化點只來自你親手播種並收穫的作物。</CD_ScopeNote>
   <CD_CurrentLevel>{0} {1} 級</CD_CurrentLevel>
   <CD_Upgrade>升級</CD_Upgrade>
@@ -62,4 +62,8 @@
   <CD_DevMinusOne>-1 級</CD_DevMinusOne>
   <CD_DevPlusOne>+1 級</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>請先把發光降到 0 級。</CD_DevGlowNeedsNoGlow>
+  <CD_SettingsCostMultiplier>升級所需點數倍率</CD_SettingsCostMultiplier>
+  <CD_SettingsCostMultiplierDesc>每項升級購買所需馴化點的倍率。100% 是原價；只調低某個方向，就只影響這個方向。改動只影響之後的購買，並會自動儲存。</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsFirstLevelCost>1 級：{0} 點</CD_SettingsFirstLevelCost>
+  <CD_SettingsResetDefaults>全部回復為 100%</CD_SettingsResetDefaults>
 </LanguageData>

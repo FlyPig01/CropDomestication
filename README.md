@@ -10,6 +10,8 @@
 
 发光是第八个方向，需要先有 1 级光照适应。1 级让作物发出白色光，之后每级把发光半径扩大 0.6 格，最高到原版的 40 格上限；亮度按原版光照规则逐格计算，最亮处封顶 50%。
 
+默认 100% 倍率时，第一次升级需要 50 点；每级按总等级增加 50，原价封顶 1,000 点。在「选项 → 模组设置 → 作物驯化」里可以给每个升级方向单独设置「升级所需点数倍率」（25%–400%，默认 100%）。它只改变之后购买该方向时需要的驯化点，不改等级、每级效果、已有驯化点或开发者按钮；设置会自动保存。
+
 开启游戏开发者模式后，品系窗口会多出「-1 级」「+1 级」按钮：它们免费调整当前选中的等级，不扣也不退驯化点；等级仍会计入之后的正常升级价格，并随存档保存。关闭开发者模式只会隐藏按钮，不会回滚改动。
 
 RimWorld 1.7 mod for breeding your own crop cultivars. Every successful harvest of a player-sown plant earns 1 domestication point for that crop. Spend points to improve temperature tolerance, yield, longevity, light adaptation, glow, poor-soil tolerance, hazard resistance, and beauty. Each crop grows its own cultivar, shared by all maps in a save. The first upgrade costs 50 points; each later upgrade costs more, up to 1,000 points per upgrade.
@@ -19,6 +21,8 @@ For compatibility and convenience, the mod changes the whole cultivar definition
 At Hazard Resistance level 5, a crop is fully immune to blight and toxic fallout, clears existing blight, and can grow on polluted terrain. At Light Adaptation level 1, crops that would die from light become immune to light damage. Upgraded temperatures, yield, and other values show up directly in the game's plant info and growing menus; Nice Plants Menu picks them up as well.
 
 Glow is the eighth direction and requires Light adaptation level 1. Level 1 makes a crop glow white; each level extends its glow radius by 0.6 tiles, up to the vanilla 40-tile limit. Brightness follows the vanilla light rules and peaks at 50%.
+
+At the default 100% multiplier, the first upgrade costs 50 points; each later level adds 50, up to a base cap of 1,000. In Options → Mod settings → Crop Domestication, you can set a separate point-cost multiplier for each upgrade direction (25%–400%, default 100%). It changes only the points needed for future purchases of that direction; levels, per-level effects, existing points and the developer buttons are unchanged. Settings are saved automatically.
 
 With RimWorld's developer mode enabled, the cultivar window also shows "-1 level" and "+1 level" buttons. They change the selected level for free: no domestication points are spent or refunded, but the level still counts toward future normal upgrade prices and is saved. Turning developer mode off hides the buttons without undoing the changes.
 

@@ -6,7 +6,7 @@
   <CD_ViewUpgrades>Zobacz odmianę</CD_ViewUpgrades>
   <CD_ViewUpgradesDescription>Zobacz postęp udomowienia tej uprawy i wydaj punkty, aby ją wzmocnić.</CD_ViewUpgradesDescription>
   <CD_WindowTitle>Odmiana: {0}</CD_WindowTitle>
-  <CD_Progress>Postęp udomowienia: {0} / {1} ({2})</CD_Progress>
+  <CD_Progress>Punkty udomowienia: {0}</CD_Progress>
   <CD_ScopeNote>Mod bezpośrednio zmienia całą odmianę, dzięki czemu wartości zgadzają się z panelami informacji gry, a dzikie rośliny tego samego gatunku też otrzymują ulepszenia. Punkty udomowienia zdobywasz tylko z upraw, które sam zasiejesz i zbierzesz.</CD_ScopeNote>
   <CD_CurrentLevel>{0}: poziom {1}</CD_CurrentLevel>
   <CD_Upgrade>Ulepsz</CD_Upgrade>
@@ -62,4 +62,8 @@
   <CD_DevMinusOne>-1 poziom</CD_DevMinusOne>
   <CD_DevPlusOne>+1 poziom</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>Najpierw obniż Poświatę do poziomu 0.</CD_DevGlowNeedsNoGlow>
+  <CD_SettingsCostMultiplier>Mnożniki kosztu punktowego ulepszeń</CD_SettingsCostMultiplier>
+  <CD_SettingsCostMultiplierDesc>Mnożnik punktów udomowienia potrzebnych na ulepszenie. 100% to normalna cena; zmiana dotyczy tylko wybranych kierunków. Zmiany obowiązują przy kolejnych zakupach i są zapisywane automatycznie.</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsFirstLevelCost>Poz. 1: {0} pkt</CD_SettingsFirstLevelCost>
+  <CD_SettingsResetDefaults>Przywróć wszystko do 100%</CD_SettingsResetDefaults>
 </LanguageData>
