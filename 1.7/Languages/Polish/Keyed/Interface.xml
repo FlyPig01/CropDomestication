@@ -58,4 +58,8 @@
   <CD_Description_Hazard>Pomaga uprawie znosić surowe warunki: przed poziomem {0} każdy poziom obniża szansę zarażenia się zarazą w uprawach i śmierci od toksycznego opadu. Na poziomie {0} uprawa jest odporna na oba zagrożenia, istniejąca zaraza w uprawach zostaje usunięta, a ona może rosnąć na skażonej glebie.</CD_Description_Hazard>
   <CD_Description_Beauty>Czyni uprawę przyjemniejszą dla oka: każdy poziom podnosi bieżącą urodę o 10%, a co najmniej o 1 punkt. Uprawy z osobną urodą na zewnątrz też zyskują.</CD_Description_Beauty>
   <CD_UnlockedHazardImmunity>Uprawa „{0}” osiągnęła poziom {1} odporności środowiskowej: zaraza w uprawach i toksyczny opad nie mogą już jej zaszkodzić, istniejąca zaraza w uprawach zostaje usunięta, a ona może rosnąć na skażonej glebie.</CD_UnlockedHazardImmunity>
+  <CD_DevFreeAdjust>Deweloper (za darmo)</CD_DevFreeAdjust>
+  <CD_DevMinusOne>-1 poziom</CD_DevMinusOne>
+  <CD_DevPlusOne>+1 poziom</CD_DevPlusOne>
+  <CD_DevGlowNeedsNoGlow>Najpierw obniż Poświatę do poziomu 0.</CD_DevGlowNeedsNoGlow>
 </LanguageData>

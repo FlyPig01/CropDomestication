@@ -58,4 +58,8 @@
   <CD_Description_Hazard>让作物更能熬过恶劣环境：在达到 {0} 级之前，每级都会降低感染枯萎病和被有毒尘埃杀死的概率；达到 {0} 级后，作物完全不受枯萎病和有毒尘埃伤害，已有的枯萎病会被清除，还能在污染土地上生长。</CD_Description_Hazard>
   <CD_Description_Beauty>让作物更赏心悦目：每级把当前美观度提高 10%，至少提高 1 点；有独立室外美观度的作物也会一并提升。</CD_Description_Beauty>
   <CD_UnlockedHazardImmunity>{0}的环境抗性达到 {1} 级：枯萎病和有毒尘埃再也伤不到它，已经染上的枯萎病会被清除，今后还能在污染土地上生长。</CD_UnlockedHazardImmunity>
+  <CD_DevFreeAdjust>开发者（免费）</CD_DevFreeAdjust>
+  <CD_DevMinusOne>-1 级</CD_DevMinusOne>
+  <CD_DevPlusOne>+1 级</CD_DevPlusOne>
+  <CD_DevGlowNeedsNoGlow>请先把发光降到 0 级。</CD_DevGlowNeedsNoGlow>
 </LanguageData>

@@ -58,4 +58,8 @@
   <CD_Description_Hazard>작물이 가혹한 환경을 견디도록 돕습니다. {0}단계가 되기 전까지는 단계마다 마름병에 걸릴 확률과 유독성 낙진으로 죽을 확률이 낮아집니다. {0}단계가 되면 두 가지에 모두 면역이 되고, 기존 마름병이 제거되며, 오염된 토양에서도 자랄 수 있습니다.</CD_Description_Hazard>
   <CD_Description_Beauty>작물을 보기에 더 즐겁게 만듭니다. 단계마다 현재 미관이 10% 향상되고, 최소 1점이 오릅니다. 실외 미관이 따로 있는 작물도 함께 좋아집니다.</CD_Description_Beauty>
   <CD_UnlockedHazardImmunity>{0}의 환경 저항이 {1}단계에 이르렀습니다. 이제 마름병과 유독성 낙진이 해가 되지 않고, 기존 마름병이 제거되며, 오염된 토양에서도 자랄 수 있습니다.</CD_UnlockedHazardImmunity>
+  <CD_DevFreeAdjust>개발자(무료)</CD_DevFreeAdjust>
+  <CD_DevMinusOne>-1단계</CD_DevMinusOne>
+  <CD_DevPlusOne>+1단계</CD_DevPlusOne>
+  <CD_DevGlowNeedsNoGlow>먼저 발광을 0단계로 낮추세요.</CD_DevGlowNeedsNoGlow>
 </LanguageData>

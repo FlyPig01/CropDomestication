@@ -58,4 +58,8 @@
   <CD_Description_Hazard>Ayuda al cultivo a resistir condiciones duras: antes del nivel {0}, cada nivel reduce la probabilidad de contagiarse de plaga agrícola y de morir por lluvia tóxica. En el nivel {0}, el cultivo es inmune a ambas cosas, se elimina la plaga agrícola existente y puede crecer en suelo contaminado.</CD_Description_Hazard>
   <CD_Description_Beauty>Hace que el cultivo sea más agradable a la vista: cada nivel aumenta la belleza actual un 10 %, con al menos 1 punto extra. Los cultivos con una belleza exterior aparte también mejoran.</CD_Description_Beauty>
   <CD_UnlockedHazardImmunity>{0} ha alcanzado el nivel {1} de resistencia ambiental: la plaga agrícola y la lluvia tóxica ya no pueden dañarlo, se elimina la plaga agrícola existente y puede crecer en suelo contaminado.</CD_UnlockedHazardImmunity>
+  <CD_DevFreeAdjust>Desarrollador (gratis)</CD_DevFreeAdjust>
+  <CD_DevMinusOne>-1 nivel</CD_DevMinusOne>
+  <CD_DevPlusOne>+1 nivel</CD_DevPlusOne>
+  <CD_DevGlowNeedsNoGlow>Baja primero Resplandor a nivel 0.</CD_DevGlowNeedsNoGlow>
 </LanguageData>

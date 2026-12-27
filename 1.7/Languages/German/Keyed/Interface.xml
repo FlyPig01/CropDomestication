@@ -58,4 +58,8 @@
   <CD_Description_Hazard>Hilft der Nutzpflanze, raue Bedingungen zu überstehen: Vor Stufe {0} senkt jede Stufe das Risiko, sich mit Fäule zu infizieren und durch giftigen Fallout zu sterben. Ab Stufe {0} ist die Pflanze gegen beides immun, bestehende Fäule wird entfernt, und sie kann auf verschmutztem Boden wachsen.</CD_Description_Hazard>
   <CD_Description_Beauty>Macht die Nutzpflanze angenehmer fürs Auge: Jede Stufe erhöht die aktuelle Schönheit um 10 %, mindestens jedoch um 1 Punkt. Nutzpflanzen mit eigenem Schönheitswert im Freien werden ebenfalls schöner.</CD_Description_Beauty>
   <CD_UnlockedHazardImmunity>{0} hat Stufe {1} der Umweltresistenz erreicht: Fäule und giftiger Fallout können ihr nicht mehr schaden, bestehende Fäule wird entfernt, und sie kann auf verschmutztem Boden wachsen.</CD_UnlockedHazardImmunity>
+  <CD_DevFreeAdjust>Entwickler (kostenlos)</CD_DevFreeAdjust>
+  <CD_DevMinusOne>-1 Stufe</CD_DevMinusOne>
+  <CD_DevPlusOne>+1 Stufe</CD_DevPlusOne>
+  <CD_DevGlowNeedsNoGlow>Senke zuerst Leuchten auf Stufe 0.</CD_DevGlowNeedsNoGlow>
 </LanguageData>

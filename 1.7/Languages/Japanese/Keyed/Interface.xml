@@ -58,4 +58,8 @@
   <CD_Description_Hazard>作物が過酷な環境に耐えるのを助けます。レベル{0}未満の間は、レベルごとに枯病にかかる確率と死の灰で枯れる確率が下がります。レベル{0}で両方への免疫を得て、既存の枯病は取り除かれ、汚染された土壌でも成長できるようになります。</CD_Description_Hazard>
   <CD_Description_Beauty>作物をより見栄えよくします。レベルごとに現在の美しさが10%上がり、最低1ポイント増えます。屋外の美しさを別に持つ作物も一緒に上がります。</CD_Description_Beauty>
   <CD_UnlockedHazardImmunity>{0}が環境耐性レベル{1}に到達しました。枯病と死の灰に傷つけられなくなり、既存の枯病は取り除かれ、汚染された土壌でも成長できます。</CD_UnlockedHazardImmunity>
+  <CD_DevFreeAdjust>開発者（無料）</CD_DevFreeAdjust>
+  <CD_DevMinusOne>-1 レベル</CD_DevMinusOne>
+  <CD_DevPlusOne>+1 レベル</CD_DevPlusOne>
+  <CD_DevGlowNeedsNoGlow>先に発光をレベル0にしてください。</CD_DevGlowNeedsNoGlow>
 </LanguageData>

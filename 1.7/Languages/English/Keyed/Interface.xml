@@ -58,4 +58,8 @@
   <CD_Description_Hazard>Helps the crop endure harsh conditions: before level {0}, each level lowers the chance of catching blight and being killed by toxic fallout. At level {0}, the crop is immune to both, existing blight is cleared, and it can grow on polluted terrain.</CD_Description_Hazard>
   <CD_Description_Beauty>Makes the crop more pleasant to be around: each level improves current beauty by 10%, with at least 1 extra point. Crops with a separate outdoor beauty value improve it too.</CD_Description_Beauty>
   <CD_UnlockedHazardImmunity>{0} reached Hazard Resistance level {1}: blight and toxic fallout can no longer harm it, existing blight is cleared, and it can grow on polluted terrain.</CD_UnlockedHazardImmunity>
+  <CD_DevFreeAdjust>Developer (free)</CD_DevFreeAdjust>
+  <CD_DevMinusOne>-1 level</CD_DevMinusOne>
+  <CD_DevPlusOne>+1 level</CD_DevPlusOne>
+  <CD_DevGlowNeedsNoGlow>Lower Glow to level 0 first.</CD_DevGlowNeedsNoGlow>
 </LanguageData>

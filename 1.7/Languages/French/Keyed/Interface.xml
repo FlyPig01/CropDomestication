@@ -58,4 +58,8 @@
   <CD_Description_Hazard>Aide la culture à supporter des conditions difficiles : avant le niveau {0}, chaque niveau réduit le risque d'attraper le mildiou et de mourir d'une pluie toxique. Au niveau {0}, la culture est immunisée contre les deux, le mildiou existant est éliminé et elle pousse sur un sol pollué.</CD_Description_Hazard>
   <CD_Description_Beauty>Rend la culture plus agréable à regarder : chaque niveau augmente la beauté actuelle de 10 %, avec au moins 1 point supplémentaire. Les cultures ayant une beauté extérieure distincte s'améliorent aussi.</CD_Description_Beauty>
   <CD_UnlockedHazardImmunity>{0} a atteint le niveau {1} de résistance environnementale : le mildiou et la pluie toxique ne peuvent plus la blesser, le mildiou existant est éliminé et elle peut pousser sur un sol pollué.</CD_UnlockedHazardImmunity>
+  <CD_DevFreeAdjust>Développeur (gratuit)</CD_DevFreeAdjust>
+  <CD_DevMinusOne>-1 niveau</CD_DevMinusOne>
+  <CD_DevPlusOne>+1 niveau</CD_DevPlusOne>
+  <CD_DevGlowNeedsNoGlow>Baisse d'abord Lueur au niveau 0.</CD_DevGlowNeedsNoGlow>
 </LanguageData>

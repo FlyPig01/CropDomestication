@@ -58,4 +58,8 @@
   <CD_Description_Hazard>Ajuda a cultura a suportar condições severas: antes do nível {0}, cada nível reduz a chance de pegar praga das plantações e de morrer por chuva tóxica. No nível {0}, a cultura fica imune às duas coisas, a praga das plantações existente é removida e ela pode crescer em solo poluído.</CD_Description_Hazard>
   <CD_Description_Beauty>Deixa a cultura mais agradável de se olhar: cada nível aumenta a beleza atual em 10%, com pelo menos 1 ponto a mais. Culturas com uma beleza externa separada também melhoram.</CD_Description_Beauty>
   <CD_UnlockedHazardImmunity>{0} alcançou o nível {1} de resistência ambiental: praga das plantações e chuva tóxica não podem mais feri-la, a praga das plantações existente é removida e ela pode crescer em solo poluído.</CD_UnlockedHazardImmunity>
+  <CD_DevFreeAdjust>Desenvolvedor (grátis)</CD_DevFreeAdjust>
+  <CD_DevMinusOne>-1 nível</CD_DevMinusOne>
+  <CD_DevPlusOne>+1 nível</CD_DevPlusOne>
+  <CD_DevGlowNeedsNoGlow>Primeiro reduza Brilho para o nível 0.</CD_DevGlowNeedsNoGlow>
 </LanguageData>

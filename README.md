@@ -10,6 +10,8 @@
 
 发光是第八个方向，需要先有 1 级光照适应。1 级让作物发出白色光，之后每级把发光半径扩大 0.6 格，最高到原版的 40 格上限；亮度按原版光照规则逐格计算，最亮处封顶 50%。
 
+开启游戏开发者模式后，品系窗口会多出「-1 级」「+1 级」按钮：它们免费调整当前选中的等级，不扣也不退驯化点；等级仍会计入之后的正常升级价格，并随存档保存。关闭开发者模式只会隐藏按钮，不会回滚改动。
+
 RimWorld 1.7 mod for breeding your own crop cultivars. Every successful harvest of a player-sown plant earns 1 domestication point for that crop. Spend points to improve temperature tolerance, yield, longevity, light adaptation, glow, poor-soil tolerance, hazard resistance, and beauty. Each crop grows its own cultivar, shared by all maps in a save. The first upgrade costs 50 points; each later upgrade costs more, up to 1,000 points per upgrade.
 
 For compatibility and convenience, the mod changes the whole cultivar definition directly, so the game's existing info displays read the upgraded values without maintaining error-prone per-plant state. Wild plants of the same species share that definition and get stronger too, but only crops you sow and harvest earn domestication points.
@@ -17,6 +19,8 @@ For compatibility and convenience, the mod changes the whole cultivar definition
 At Hazard Resistance level 5, a crop is fully immune to blight and toxic fallout, clears existing blight, and can grow on polluted terrain. At Light Adaptation level 1, crops that would die from light become immune to light damage. Upgraded temperatures, yield, and other values show up directly in the game's plant info and growing menus; Nice Plants Menu picks them up as well.
 
 Glow is the eighth direction and requires Light adaptation level 1. Level 1 makes a crop glow white; each level extends its glow radius by 0.6 tiles, up to the vanilla 40-tile limit. Brightness follows the vanilla light rules and peaks at 50%.
+
+With RimWorld's developer mode enabled, the cultivar window also shows "-1 level" and "+1 level" buttons. They change the selected level for free: no domestication points are spent or refunded, but the level still counts toward future normal upgrade prices and is saved. Turning developer mode off hides the buttons without undoing the changes.
 
 [Steam 创意工坊 · Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850257664) · [中文工坊文案](docs/workshop-zh-CN.txt) · [English Workshop description](docs/workshop-en.txt)
 

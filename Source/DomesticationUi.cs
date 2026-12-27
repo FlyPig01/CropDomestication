@@ -71,15 +71,20 @@ internal sealed class CropUpgradeWindow : Window
     private static readonly Color MutedColor = new(0.72f, 0.77f, 0.78f);
 
     private readonly ThingDef crop;
-    private readonly UpgradeKind[] available;
+    private UpgradeKind[] available;
     private UpgradeKind? selected;
 
     internal CropUpgradeWindow(ThingDef crop)
     {
         this.crop = CultivarAliases.Resolve(crop);
-        available = DomesticationUi.Kinds.Where(kind => UpgradeEffects.IsAvailable(this.crop, kind)).ToArray();
+        RefreshAvailable();
         doCloseX = true;
         absorbInputAroundWindow = true;
+    }
+
+    private void RefreshAvailable()
+    {
+        available = DomesticationUi.Kinds.Where(kind => UpgradeEffects.IsAvailable(crop, kind)).ToArray();
     }
 
     public override Vector2 InitialSize => new(900f, 640f);
@@ -169,6 +174,11 @@ internal sealed class CropUpgradeWindow : Window
         DrawComparison(comparison, metrics, level, next, complete);
 
         float footerY = area.yMax - 35f;
+        if (Prefs.DevMode)
+        {
+            DrawDeveloperControls(area, kind, level, max, footerY);
+        }
+
         Widgets.DrawBoxSolid(new Rect(area.x, footerY - 10f, area.width, 1f), DividerColor);
         if (complete)
         {
@@ -186,6 +196,36 @@ internal sealed class CropUpgradeWindow : Window
             {
                 Confirm(kind, name, cost);
             }
+        }
+    }
+
+    private void DrawDeveloperControls(Rect area, UpgradeKind kind, int level, int max, float footerY)
+    {
+        const float height = 30f;
+        Rect row = new(area.x, footerY - 46f, area.width, height);
+        bool blocked = kind == UpgradeKind.Shade && level == 1
+            && (CropDomesticationGameComponent.Current?.GetLevel(crop, UpgradeKind.Glow) ?? 0) > 0;
+        string caption = blocked ? "CD_DevGlowNeedsNoGlow".Translate() : "CD_DevFreeAdjust".Translate();
+        Label(new Rect(row.x, row.y, row.width - 170f, row.height), caption,
+            new Color(0.96f, 0.78f, 0.45f), GameFont.Tiny);
+
+        Rect minus = new(row.xMax - 166f, row.y, 78f, row.height);
+        Rect plus = new(row.xMax - 84f, row.y, 78f, row.height);
+        bool canMinus = level > 0 && !blocked;
+        bool canPlus = level < max;
+
+        if (Widgets.ButtonText(minus, (string)"CD_DevMinusOne".Translate(), active: canMinus)
+            && canMinus
+            && CropDomesticationGameComponent.Current?.TryDevAdjustLevel(crop, kind, -1) == true)
+        {
+            RefreshAvailable();
+        }
+
+        if (Widgets.ButtonText(plus, (string)"CD_DevPlusOne".Translate(), active: canPlus)
+            && canPlus
+            && CropDomesticationGameComponent.Current?.TryDevAdjustLevel(crop, kind, 1) == true)
+        {
+            RefreshAvailable();
         }
     }
 

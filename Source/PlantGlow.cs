@@ -51,7 +51,6 @@ internal static class PlantGlow
             if (baseline.ManagedGlow != null)
             {
                 baseline.Crop.comps?.Remove(baseline.ManagedGlow);
-                baseline.ManagedGlow = null;
             }
 
             return;
@@ -64,19 +63,23 @@ internal static class PlantGlow
                 glowRadius = radius,
                 glowColor = White
             };
-            baseline.Crop.comps ??= new List<CompProperties>();
-            baseline.Crop.comps.Add(baseline.ManagedGlow);
         }
         else
         {
             baseline.ManagedGlow.glowRadius = radius;
         }
+
+        baseline.Crop.comps ??= new List<CompProperties>();
+        if (!baseline.Crop.comps.Contains(baseline.ManagedGlow))
+        {
+            baseline.Crop.comps.Add(baseline.ManagedGlow);
+        }
     }
 
     /// <summary>
-    /// Adds the glower to plants that already exist, or refreshes its radius
-    /// after a Glow level purchase. Newly spawned plants get the glower from
-    /// their ThingDef without a scan.
+    /// Adds the glower to plants that already exist, refreshes its radius, or
+    /// removes our glower when the Glow level was lowered to zero. Newly spawned
+    /// plants get the glower from their ThingDef without a scan.
     /// </summary>
     internal static void RefreshForCrop(ThingDef crop)
     {
@@ -93,13 +96,21 @@ internal static class PlantGlow
                 continue;
             }
 
+            bool active = baseline.Crop.comps?.Contains(baseline.ManagedGlow) == true;
             foreach (Map map in Find.Maps)
             {
                 foreach (Thing thing in map.listerThings.ThingsOfDef(cultivarDef))
                 {
                     if (thing is Plant { Spawned: true } plant)
                     {
-                        EnsurePlantGlow(plant, baseline.ManagedGlow);
+                        if (active)
+                        {
+                            EnsurePlantGlow(plant, baseline.ManagedGlow);
+                        }
+                        else
+                        {
+                            RemovePlantGlow(plant, baseline.ManagedGlow);
+                        }
                     }
                 }
             }
@@ -134,5 +145,20 @@ internal static class PlantGlow
 
         comps.Add(glower);
         glower.PostSpawnSetup(false);
+    }
+
+    private static void RemovePlantGlow(Plant plant, CompProperties_Glower props)
+    {
+        CompGlower glower = plant.GetComp<CompGlower>();
+        if (glower == null || !ReferenceEquals(glower.Props, props))
+        {
+            return;
+        }
+
+        plant.Map.glowGrid.DeRegisterGlower(glower);
+        if (CompsField.GetValue(plant) is List<ThingComp> comps)
+        {
+            comps.Remove(glower);
+        }
     }
 }

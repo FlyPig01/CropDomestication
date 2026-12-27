@@ -160,10 +160,65 @@ public sealed class CropDomesticationGameComponent : GameComponent
         // marker for this purchase ensures the next affordable level notifies again.
         cropProgress.NotifiedCost = 0;
         int newLevel = level + 1;
+        ApplyLevelChange(crop, kind, level, newLevel);
+        NotifyCapabilityUnlocked(crop, kind, level, newLevel);
+        return true;
+    }
+
+    /// <summary>
+    /// Developer-only ±1 level adjustment that never spends or refunds points.
+    /// Availability and the Glow prerequisite still apply so the state remains
+    /// a valid cultivar.
+    /// </summary>
+    internal bool TryDevAdjustLevel(ThingDef crop, UpgradeKind kind, int delta)
+    {
+        if (!Prefs.DevMode || (delta != 1 && delta != -1))
+        {
+            return false;
+        }
+
+        crop = CultivarAliases.Resolve(crop);
+        if (crop == null || Array.IndexOf(DomesticationUi.Kinds, kind) < 0)
+        {
+            return false;
+        }
+
+        int level = GetLevel(crop, kind);
+        if (delta > 0)
+        {
+            if (level >= UpgradeEffects.MaxLevel(crop, kind) || !UpgradeEffects.IsAvailable(crop, kind))
+            {
+                return false;
+            }
+        }
+        else
+        {
+            if (level <= 0)
+            {
+                return false;
+            }
+
+            if (kind == UpgradeKind.Shade && level == 1
+                && GetLevel(crop, UpgradeKind.Glow) > 0)
+            {
+                return false;
+            }
+        }
+
+        CropProgress cropProgress = GetOrCreateProgress(crop);
+        int newLevel = level + delta;
+        cropProgress.SetLevel(kind, newLevel);
+        cropProgress.NotifiedCost = 0;
+        ApplyLevelChange(crop, kind, level, newLevel);
+        return true;
+    }
+
+    private void ApplyLevelChange(ThingDef crop, UpgradeKind kind, int oldLevel, int newLevel)
+    {
         CropDefinitionState.Apply(this, crop);
 
         if (kind == UpgradeKind.Hazard
-            && UpgradeEffects.IsHazardImmune(newLevel) && !UpgradeEffects.IsHazardImmune(level))
+            && UpgradeEffects.IsHazardImmune(newLevel) && !UpgradeEffects.IsHazardImmune(oldLevel))
         {
             CropDefinitionState.ClearExistingBlight(crop);
         }
@@ -177,9 +232,6 @@ public sealed class CropDomesticationGameComponent : GameComponent
         {
             PlantGlow.RefreshForCrop(crop);
         }
-
-        NotifyCapabilityUnlocked(crop, kind, level, newLevel);
-        return true;
     }
 
     public override void FinalizeInit()
@@ -339,6 +391,18 @@ public sealed class CropDomesticationGameComponent : GameComponent
 
             levels[kind] = level + 1;
             return true;
+        }
+
+        public void SetLevel(UpgradeKind kind, int level)
+        {
+            if (level <= 0)
+            {
+                levels.Remove(kind);
+            }
+            else
+            {
+                levels[kind] = level;
+            }
         }
 
         public void MigrateAfterLoad()

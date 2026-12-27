@@ -58,4 +58,8 @@
   <CD_Description_Hazard>讓作物更能熬過惡劣環境：在達到 {0} 級之前，每級都會降低感染枯萎病和被毒霧霾殺死的機率；達到 {0} 級後，作物完全不受枯萎病和毒霧霾傷害，已有的枯萎病會被清除，還能在污染土地上生長。</CD_Description_Hazard>
   <CD_Description_Beauty>讓作物更賞心悅目：每級把目前美觀度提高 10%，至少提高 1 點；有獨立室外美觀度的作物也會一併提升。</CD_Description_Beauty>
   <CD_UnlockedHazardImmunity>{0}的環境抗性達到 {1} 級：枯萎病和毒霧霾再也傷不到它，已經染上的枯萎病會被清除，今後還能在污染土地上生長。</CD_UnlockedHazardImmunity>
+  <CD_DevFreeAdjust>開發者（免費）</CD_DevFreeAdjust>
+  <CD_DevMinusOne>-1 級</CD_DevMinusOne>
+  <CD_DevPlusOne>+1 級</CD_DevPlusOne>
+  <CD_DevGlowNeedsNoGlow>請先把發光降到 0 級。</CD_DevGlowNeedsNoGlow>
 </LanguageData>

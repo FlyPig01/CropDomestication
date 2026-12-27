@@ -58,4 +58,8 @@
   <CD_Description_Hazard>Bitkinin zorlu koşullara dayanmasına yardımcı olur: {0}. seviyeden önce her seviye ekin hastalığına yakalanma ve toksik serpintiden ölme olasılığını düşürür. {0}. seviyede bitki ikisine de bağışıklık kazanır, mevcut ekin hastalığı temizlenir ve kirlenmiş toprakta büyüyebilir.</CD_Description_Hazard>
   <CD_Description_Beauty>Bitkiyi bakması daha hoş hale getirir: her seviye mevcut güzelliği %10 artırır, en az 1 puan ekler. Ayrı dış güzellik değeri olan bitkiler de güzelleşir.</CD_Description_Beauty>
   <CD_UnlockedHazardImmunity>{0}, Çevresel Direnç {1}. seviyeye ulaştı: ekin hastalığı ve toksik serpinti artık ona zarar veremez, mevcut ekin hastalığı temizlenir ve kirlenmiş toprakta büyüyebilir.</CD_UnlockedHazardImmunity>
+  <CD_DevFreeAdjust>Geliştirici (ücretsiz)</CD_DevFreeAdjust>
+  <CD_DevMinusOne>-1 seviye</CD_DevMinusOne>
+  <CD_DevPlusOne>+1 seviye</CD_DevPlusOne>
+  <CD_DevGlowNeedsNoGlow>Önce Parıltı seviyesini 0'a düşürün.</CD_DevGlowNeedsNoGlow>
 </LanguageData>
