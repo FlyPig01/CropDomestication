@@ -73,10 +73,10 @@ public sealed class CropDomesticationGameComponent : GameComponent
     internal long GetPoints(ThingDef crop) => FindProgress(crop)?.Points ?? 0;
     internal int GetLevel(ThingDef crop, UpgradeKind kind) => FindProgress(crop)?.GetLevel(kind) ?? 0;
 
-    internal int GetNextCost(ThingDef crop, UpgradeKind kind)
+    internal int GetNextCost(ThingDef crop)
     {
         long totalLevels = FindProgress(crop)?.TotalLevels ?? 0;
-        return UpgradeEffects.UpgradeCost(totalLevels, kind);
+        return UpgradeEffects.UpgradeCost(crop, totalLevels);
     }
 
     internal void OnSuccessfulHarvest(Plant plant)
@@ -105,36 +105,14 @@ public sealed class CropDomesticationGameComponent : GameComponent
             return;
         }
 
-        int cost = GetCheapestNextCost(crop);
-        if (cost == int.MaxValue || cropProgress.Points < cost || cropProgress.NotifiedCost == cost)
+        int cost = GetNextCost(crop);
+        if (cropProgress.Points < cost || cropProgress.NotifiedCost == cost)
         {
             return;
         }
 
         CropUpgradeLetter.Send(crop);
         cropProgress.NotifiedCost = cost;
-    }
-
-    private int GetCheapestNextCost(ThingDef crop)
-    {
-        long totalLevels = FindProgress(crop)?.TotalLevels ?? 0;
-        int cheapest = int.MaxValue;
-        foreach (UpgradeKind kind in DomesticationUi.Kinds)
-        {
-            if (!UpgradeEffects.IsAvailable(crop, kind)
-                || GetLevel(crop, kind) >= UpgradeEffects.MaxLevel(crop, kind))
-            {
-                continue;
-            }
-
-            int cost = UpgradeEffects.UpgradeCost(totalLevels, kind);
-            if (cost < cheapest)
-            {
-                cheapest = cost;
-            }
-        }
-
-        return cheapest;
     }
 
     public override void LoadedGame()
@@ -169,7 +147,7 @@ public sealed class CropDomesticationGameComponent : GameComponent
             return false;
         }
 
-        int cost = GetNextCost(crop, kind);
+        int cost = GetNextCost(crop);
         if (cropProgress.Points < cost || !cropProgress.IncreaseLevel(kind))
         {
             return false;

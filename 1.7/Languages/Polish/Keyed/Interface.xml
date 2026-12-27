@@ -6,7 +6,7 @@
   <CD_ViewUpgrades>Zobacz odmianę</CD_ViewUpgrades>
   <CD_ViewUpgradesDescription>Zobacz postęp udomowienia tej uprawy i wydaj punkty, aby ją wzmocnić.</CD_ViewUpgradesDescription>
   <CD_WindowTitle>Odmiana: {0}</CD_WindowTitle>
-  <CD_Progress>Punkty udomowienia: {0}</CD_Progress>
+  <CD_Progress>Postęp udomowienia: {0} / {1} ({2})</CD_Progress>
   <CD_ScopeNote>Mod bezpośrednio zmienia całą odmianę, dzięki czemu wartości zgadzają się z panelami informacji gry, a dzikie rośliny tego samego gatunku też otrzymują ulepszenia. Punkty udomowienia zdobywasz tylko z upraw, które sam zasiejesz i zbierzesz.</CD_ScopeNote>
   <CD_CurrentLevel>{0}: poziom {1}</CD_CurrentLevel>
   <CD_Upgrade>Ulepsz</CD_Upgrade>
@@ -62,8 +62,12 @@
   <CD_DevMinusOne>-1 poziom</CD_DevMinusOne>
   <CD_DevPlusOne>+1 poziom</CD_DevPlusOne>
   <CD_DevGlowNeedsNoGlow>Najpierw obniż Poświatę do poziomu 0.</CD_DevGlowNeedsNoGlow>
-  <CD_SettingsCostMultiplier>Mnożniki kosztu punktowego ulepszeń</CD_SettingsCostMultiplier>
-  <CD_SettingsCostMultiplierDesc>Mnożnik punktów udomowienia potrzebnych na ulepszenie. 100% to normalna cena; zmiana dotyczy tylko wybranych kierunków. Zmiany obowiązują przy kolejnych zakupach i są zapisywane automatycznie.</CD_SettingsCostMultiplierDesc>
+  <CD_SettingsCostMultiplier>Mnożnik kosztu punktowego ulepszeń</CD_SettingsCostMultiplier>
+  <CD_SettingsCostMultiplierDesc>Mnożnik punktów udomowienia potrzebnych na ulepszenie. 100% to normalna cena. Wartość domyślna dotyczy wszystkich roślin; zaznacz roślinę poniżej, aby nadać jej własną wartość od 10% do 100%. Zmiany dotyczą tylko przyszłych zakupów i są zapisywane automatycznie.</CD_SettingsCostMultiplierDesc>
   <CD_SettingsFirstLevelCost>Poz. 1: {0} pkt</CD_SettingsFirstLevelCost>
   <CD_SettingsResetDefaults>Przywróć wszystko do 100%</CD_SettingsResetDefaults>
+  <CD_SettingsDefaultMultiplier>Wartość domyślna dla wszystkich roślin</CD_SettingsDefaultMultiplier>
+  <CD_SettingsCropMultipliers>Wyjątki dla roślin (zaznacz roślinę i przesuń jej suwak)</CD_SettingsCropMultipliers>
+  <CD_SettingsSearchCrops>Szukaj roślin</CD_SettingsSearchCrops>
+  <CD_SettingsNoMatchingCrops>Brak pasujących roślin.</CD_SettingsNoMatchingCrops>
 </LanguageData>

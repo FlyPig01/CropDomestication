@@ -3,7 +3,7 @@
 [*]Kendi ektiğiniz bir bitkinin başarılı her hasadı o bitkiye 1 evcilleştirme puanı kazandırır.
 [*]Her bitkinin kendi çeşidi vardır: ilk geliştirme 50 puan, sonrakiler 100, 150, 200 ve böyle devam eder; seviye başına en fazla 1.000 puan. Çevresel direnç 5. seviyede tamamlanır. Diğer geliştirmeler genellikle yükseltilebilir; ışığa zaten ihtiyaç duymayan bitkiler Işığa uyum geliştirmesini 1. seviyede tamamlar.
 [*]Yeterince puanın olduğunda oyunda bir mektup gelir. Hemen geliştirebilir ya da erteleyebilirsin. Ayrıca ektiğin bir bitkiyi, yetiştirme bölgesini veya hidroponik yatağı seçip Çeşidi gör düğmesine basabilirsin. Pencere başlangıç, güncel ve sonraki seviye etkilerini yan yana karşılaştırır.
-[*]Puan maliyeti çarpanı varsayılan olarak %100’dür. Mod ayarlarında her yükseltme yönü için ayrı ayrı değiştirilebilir.
+[*]Puan maliyeti çarpanı varsayılan olarak %100’dür. Mod ayarlarında tüm bitkiler için ortak bir değer belirleyip bunu bitki başına %10–%100 aralığında değiştirebilirsiniz.
 [/list]
 
 [h2]Bir bitkiyi evcilleştirmenin sekiz yolu[/h2]

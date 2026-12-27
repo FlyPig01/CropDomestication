@@ -3,7 +3,7 @@
 [*]Każdy udany zbiór rośliny, którą sam zasiałeś, daje tej uprawie 1 punkt udomowienia.
 [*]Każda uprawa ma własną odmianę: pierwsze ulepszenie kosztuje 50 punktów, potem 100, 150, 200…, aż do maksymalnie 1 000 punktów za poziom. Odporność środowiskowa kończy się na poziomie 5. Inne ulepszenia zwykle można podnosić dalej; uprawy, które nie potrzebują światła, kończą Adaptację do światła na poziomie 1.
 [*]Gdy masz dość punktów, dostajesz list w grze. Możesz od razu ulepszyć albo odłożyć to na później. Możesz też wybrać roślinę, którą sam zasiałeś, strefę uprawy lub hydroponikę i kliknąć „Zobacz odmianę”. Okno zestawia obok siebie efekty początkowe, bieżące i następnego poziomu.
-[*]Domyślny mnożnik kosztu w punktach to 100%. Można go zmieniać oddzielnie dla każdego kierunku ulepszania w ustawieniach moda.
+[*]Domyślny mnożnik kosztu w punktach to 100%. W ustawieniach moda można ustalić wartość dla wszystkich roślin i nadpisać ją dla pojedynczej rośliny (10%–100%).
 [/list]
 
 [h2]Osiem sposobów na udomowienie uprawy[/h2]

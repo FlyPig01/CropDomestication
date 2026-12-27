@@ -193,14 +193,23 @@ internal static class UpgradeEffects
             Tuning.glowRadiusInitial + Tuning.glowRadiusPerLevel * (level - 1));
     }
 
-    internal static int UpgradeCost(long totalLevels, UpgradeKind kind)
+    internal static int UpgradeCost(ThingDef crop, long totalLevels)
+    {
+        float multiplier = CropDomesticationMod.Settings?.GetCostMultiplier(crop) ?? 1f;
+        return UpgradeCost(totalLevels, multiplier);
+    }
+
+    internal static int UpgradeCost(long totalLevels, float multiplier)
     {
         DomesticationTuningDef tuning = Tuning;
         long baseCost = tuning.initialUpgradeCost + tuning.costIncrease * totalLevels;
         baseCost = Math.Clamp(baseCost, 1L, Math.Max(1L, tuning.maximumUpgradeCost));
-        float multiplier = CropDomesticationMod.Settings?.GetCostMultiplier(kind) ?? 1f;
-        double scaled = Math.Ceiling(baseCost * (double)multiplier);
-        return scaled >= int.MaxValue ? int.MaxValue : (int)Math.Max(1d, scaled);
+        // Settings are stored in 5% steps. Convert to an integer percentage before
+        // ceiling so binary float noise cannot turn an exact price such as 5 into 6.
+        int percent = Math.Clamp(
+            (int)Math.Round(multiplier * 100d, MidpointRounding.AwayFromZero), 1, 100);
+        long scaled = (baseCost * percent + 99L) / 100L;
+        return scaled >= int.MaxValue ? int.MaxValue : (int)Math.Max(1L, scaled);
     }
 
     private static double CompoundCeilIncrease(double current, double rate, int levels, double maximum)

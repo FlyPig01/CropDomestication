@@ -97,6 +97,7 @@ internal sealed class CropUpgradeWindow : Window
             return;
         }
 
+        int cost = state.GetNextCost(crop);
         long points = state.GetPoints(crop);
         Widgets.DefIcon(new Rect(0f, 4f, 42f, 42f), crop);
         Label(new Rect(54f, 0f, inRect.width - 84f, 36f), "CD_WindowTitle".Translate(crop.LabelCap), Color.white, GameFont.Medium);
@@ -104,6 +105,11 @@ internal sealed class CropUpgradeWindow : Window
         Label(new Rect(55f, 62f, inRect.width - 85f, 38f), "CD_ScopeNote".Translate(), MutedColor, GameFont.Tiny,
             TextAnchor.UpperLeft);
         Widgets.DrawBoxSolid(new Rect(0f, 102f, inRect.width, 3f), DividerColor);
+        float progressWidth = inRect.width * (float)Math.Clamp(points / (double)cost, 0d, 1d);
+        if (progressWidth > 0f)
+        {
+            Widgets.DrawBoxSolid(new Rect(0f, 102f, progressWidth, 3f), AccentColor);
+        }
 
         const float bodyTop = 114f;
         float listWidth = inRect.width * 0.34f;
@@ -113,8 +119,7 @@ internal sealed class CropUpgradeWindow : Window
 
         if (selected is UpgradeKind kind)
         {
-            DrawPreview(details.ContractedBy(17f), kind, state.GetLevel(crop, kind),
-                state.GetNextCost(crop, kind), points);
+            DrawPreview(details.ContractedBy(17f), kind, state.GetLevel(crop, kind), cost, points);
         }
         else
         {
@@ -403,7 +408,9 @@ internal static class DomesticationUi
     internal static string Progress(ThingDef crop, CropDomesticationGameComponent state)
     {
         long points = state.GetPoints(crop);
-        return "CD_Progress".Translate(points.ToString("N0"));
+        int cost = state.GetNextCost(crop);
+        return "CD_Progress".Translate(points.ToString("N0"), cost.ToString("N0"),
+            Math.Min(1d, points / (double)cost).ToString("P0"));
     }
 
     private static string AppendProgress(string original, ThingDef crop, CropDomesticationGameComponent state)
